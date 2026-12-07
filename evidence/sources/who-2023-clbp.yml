@@ -1,0 +1,24 @@
+id: who-2023-clbp
+title: "WHO guideline for non-surgical management of chronic primary low back pain in adults in primary and community care settings"
+authors: [World Health Organization]
+year: 2023
+venue: "World Health Organization, Geneva. ISBN 978-92-4-008178-9; NCBI Bookshelf NBK599212"
+doi: null
+pmid: null
+url: https://www.who.int/publications/i/item/9789240081789
+design: guideline
+population: "Adults, including older people, with chronic primary low back pain, in primary and community care"
+sample: {studies: null, participants: null}
+read_level: secondary
+licence: {spdx: CC-BY-NC-SA-3.0-IGO, reuse: summarise}
+findings:
+  - claim: "WHO's guideline gives recommendations on non-surgical interventions for chronic primary low back pain that can be delivered in primary and community care; surgical, other invasive and workplace interventions are out of scope."
+    effect: "Scope statement; recommendation strengths and certainty are in the guideline text"
+    grade: convention
+    caveats: "Spinal Tap's card lists conditional recommendations for education, structured exercise, needling, spinal manipulation, massage and CBT, recommendations against braces, traction, TENS and opioids, and mostly low or very-low certainty. Not re-read in this run; checked in step E2."
+limitations:
+  - "Only WHO's publication page (overview) was read in this run; NCBI Bookshelf and WHO IRIS returned bot checks."
+  - "Licence carried over from sources.yml (CC BY-NC-SA 3.0 IGO, WHO's usual licence); NonCommercial, so summarise rather than copy."
+topics: [low-back-pain/guidelines]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml. Title, scope and ISBN read from who.int/publications/i/item/9789240081789 on 2026-12-07. Guideline text not reachable from this environment."}

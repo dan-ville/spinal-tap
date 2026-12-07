@@ -46,7 +46,7 @@ a step is done only when `main`'s copy of this table says `done`.
 
 | id | Step | Issue | needs | gate | status |
 |---|---|---|---|---|---|
-| E1 | Extend the record format (`licence`, new `design` values, `findings[].certainty`) in `@freeweights/evidence`, with tests. Create or extend records for Spinal Tap sources 1–25 of `apps/spinal-tap/src/content/sources/sources.yml`. | #8 | | ci | todo |
+| E1 | Extend the record format (`licence`, new `design` values, `findings[].certainty`) in `@freeweights/evidence`, with tests. Create or extend records for Spinal Tap sources 1–25 of `apps/spinal-tap/src/content/sources/sources.yml`. | #8 | | ci | done |
 | E2 | Records for sources 26–51. Map the 24 evidence cards (`apps/spinal-tap/src/content/evidence/`) onto their records' findings, converting Spinal Tap's own certainty judgements to grades and noting it in `checked`. | #8 | E1 | ci | todo |
 | E3 | Spinal Tap joins the npm workspace; `<Source>` and `<Evidence>` read through `@freeweights/evidence`; remove `sources.yml`, the evidence-card collection and `check-sources.mjs`. The site must build with no visible change except citation links, and the Vercel preview must pass. Close #8. | #8 | E2 | ci | todo |
 | X1 | Read the 14 published corrections and update records where a correction changes a number or claim used (issue #12, item 1). | #12 | | ci | todo |
@@ -60,4 +60,19 @@ a step is done only when `main`'s copy of this table says `done`.
 ## Log
 
 Runs add one line here in their PR: date, step, PR, result.
-- 2026-12-07, E1, in progress on `claude/research-E1`.
+- 2026-12-07, E1, PR on `claude/research-E1`: schema tests and docs; 25 records for sources 1-25 (23 new, `foster-2018-lbp-treatment` split out, `belavy-2017-running-disc` extended); four wrong identifiers and one wrong licence found in `sources.yml`.
+
+## Notes for later steps
+
+- **Ids that change (E3 rewrites the citations):** `adams-dolan` → `adams-2005-spine-biomechanics`,
+  `callaghan-mcgill` → `callaghan-2001-disc-herniation`, `resorption-2025-review` →
+  `xie-2024-disc-resorption`, `belavy-2017` → `belavy-2017-running-disc`. The Lancet series id stays on
+  its first paper; its treatment claims now have `foster-2018-lbp-treatment`. Every other Spinal Tap id
+  is kept as the record id.
+- **For E2 (cards):** cards whose text E1 could not check or found out of date: `nice-ng59` (NICE
+  removed recommendations 1.2.13 and 1.2.14, on psychological therapy, in July 2026), `kent-2023-restore`
+  (card says -4.7, the abstract -4.6), `who-2023-clbp` and `jospt-2021-lbp-cpg` (guideline text not
+  reachable here; the recommendation grades are unchecked), `adams-dolan`, `mcgill-1999-endurance-norms`
+  (full-text numbers).
+- **For the owner:** OpenStax *Anatomy and Physiology 2e* is CC BY-NC-SA 4.0, not CC BY 4.0.
+  Spinal Tap's prose is CC BY-SA 4.0, so any text or figure adapted from it needs checking.

@@ -1,0 +1,35 @@
+id: nice-ng59
+title: "Low back pain and sciatica in over 16s: assessment and management (NICE guideline NG59)"
+authors: [National Institute for Health and Care Excellence]
+year: 2016
+venue: "NICE guideline NG59; published 30 November 2016, last updated 29 July 2026"
+doi: null
+pmid: null
+url: https://www.nice.org.uk/guidance/ng59
+design: guideline
+population: "People aged 16 and over with low back pain with or without sciatica, in NHS settings"
+sample: {studies: null, participants: null}
+read_level: full-text
+licence: {spdx: "NICE terms: free to read, reuse needs permission", reuse: summarise}
+findings:
+  - claim: "Do not routinely offer imaging in a non-specialist setting; in specialist settings consider imaging only if the result is likely to change management."
+    effect: "Recommendations 1.1.4 and 1.1.6 [2016]"
+    grade: established
+  - claim: "Give tailored self-management advice and information at every step, including advice to continue normal activities; consider a group exercise programme (biomechanical, aerobic, mind-body or a combination)."
+    effect: "Recommendations 1.2.1 and 1.2.2 [2016]"
+    grade: established
+  - claim: "Consider manual therapy (manipulation, mobilisation, soft-tissue techniques such as massage) only as part of a treatment package that includes exercise."
+    effect: "Recommendation 1.2.7 [2016, amended 2026]"
+    grade: promising
+  - claim: "Do not offer belts or corsets, foot orthotics, rocker-sole shoes, traction, acupuncture, ultrasound, PENS, TENS or interferential therapy for low back pain with or without sciatica."
+    effect: "Recommendations 1.2.3-1.2.6 and 1.2.8-1.2.12 [2016]"
+    grade: established
+  - claim: "Do not offer paracetamol alone, opioids for chronic low back pain, or gabapentinoids or antiepileptics for low back pain; consider oral NSAIDs at the lowest effective dose for the shortest time."
+    effect: "Recommendations 1.2.22-1.2.30 [2016, amended 2020]"
+    grade: established
+limitations:
+  - "The July 2026 surveillance update removed recommendations 1.2.13 (psychological therapy) and 1.2.14 (combined physical and psychological programmes) as possibly out of date, without replacing them. Spinal Tap's card, written earlier, still describes psychological therapy within a package; check this in step E2."
+  - "NICE grades evidence with GRADE in its evidence reviews but does not print a certainty next to each recommendation; certainty is left out here."
+topics: [low-back-pain/guidelines]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml. Recommendations page read in full on 2026-12-07 (Published 30 Nov 2016, Last updated 29 Jul 2026). Grades are provisional until research/METHODS.md defines the rubric (step M2)."}

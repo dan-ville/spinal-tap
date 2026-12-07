@@ -1,0 +1,23 @@
+id: openstax-ap-2e
+title: "Anatomy and Physiology 2e"
+authors: [Betts JG, Young KA, Wise JA, Johnson E, Poe B, Kruse DH, Korol O, Johnson JE, Womble M, DeSaix P]
+year: 2022
+venue: "OpenStax, Rice University, Houston TX"
+doi: null
+pmid: null
+url: https://openstax.org/details/books/anatomy-and-physiology-2e
+design: textbook
+population: "Not a study: introductory human anatomy and physiology textbook (chapters 7, 9-11 and 13 used for the spine, joints, muscles and nervous system)"
+sample: {studies: null, participants: null}
+read_level: secondary
+licence: {spdx: CC-BY-NC-SA-4.0, reuse: summarise}
+findings:
+  - claim: "Reference for settled descriptive anatomy of the vertebral column, intervertebral joints, trunk and hip muscles and spinal nerves."
+    effect: "Descriptive anatomy; no effect size"
+    grade: convention
+limitations:
+  - "Introductory textbook: simplifies, and is not a source for clinical or training claims."
+  - "Licence is CC BY-NC-SA 4.0 (OpenStax's own listing), not CC BY 4.0 as Spinal Tap's sources.yml said. NonCommercial terms are not compatible with Spinal Tap's CC BY-SA 4.0 prose, so its text and figures should be summarised and cited, not copied or adapted."
+topics: [anatomy/spine]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml (tier A). Authors, edition date (2022-04-20) and licence read from the OpenStax book listing (openstax.org CMS API) on 2026-12-07. Licence corrected from CC-BY-4.0 to CC-BY-NC-SA-4.0; the owner should check whether any Spinal Tap text or figure was adapted from this book. Book text not re-read in this run."}

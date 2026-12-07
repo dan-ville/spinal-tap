@@ -1,0 +1,22 @@
+id: overley-2016
+title: "Return to Play in Elite Athletes After Lumbar Microdiscectomy: A Meta-analysis"
+authors: [Overley SC, McAnany SJ, Andelman S, Patterson DC, Cho SK, Qureshi SA, Hsu WK, Hecht AC]
+year: 2016
+venue: "Spine (Phila Pa 1976) 41(8):713-718"
+doi: "10.1097/BRS.0000000000001325"
+pmid: "26641847"
+url: https://pubmed.ncbi.nlm.nih.gov/26641847/
+design: meta-analysis
+population: "Elite athletes with lumbar disc herniation treated with single-level microdiscectomy"
+sample: {studies: 9, participants: 558}
+read_level: abstract
+licence: {spdx: "publisher: abstract free, full text paywalled", reuse: link}
+findings:
+  - claim: "About five in six elite athletes returned to competition after a single-level lumbar microdiscectomy, and return-to-play rates did not differ between operative and nonoperative treatment."
+    effect: "Pooled RTP 83.5% (95% CI 79.7% to 88.0%); operative vs nonoperative OR 1.13 (0.37-5.90), 4 studies"
+    grade: promising
+limitations:
+  - "Observational studies only; the operative-vs-nonoperative comparison rests on four studies."
+topics: [low-back-pain/return-to-sport]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml, which gave PMID 26571176: that PMID is an unrelated paper (rhBMP-2 in degenerative spondylolisthesis). Corrected to 26641847 by DOI lookup in PubMed. Abstract read from PubMed."}

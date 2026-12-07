@@ -1,0 +1,24 @@
+id: shelton-exercise-science
+title: "Introduction to Exercise Science for Fitness Professionals"
+authors: [Shelton]
+year: 2021
+venue: "Pressbooks (open textbook)"
+doi: null
+pmid: null
+url: https://pressbooks.pub/exercisescience/
+design: textbook
+population: "Not a study: introductory exercise-science textbook for fitness professionals"
+sample: {studies: null, participants: null}
+read_level: secondary
+licence: {spdx: CC-BY-4.0, reuse: copy}
+findings:
+  - claim: "Textbook account that intra-abdominal pressure produces a trunk extension moment that unloads the back extensors during lifting."
+    effect: "Textbook explanation; no effect size"
+    grade: contested
+    caveats: "Spinal Tap cites this as 'the textbook account' and then questions it; the in-vivo evidence that IAP itself does useful extensor work is disputed."
+limitations:
+  - "Introductory textbook; not a primary source for biomechanical claims."
+  - "Author's full name and the licence could not be re-read in this run (the site returned a bot check); both carried over from sources.yml."
+topics: [biomechanics/bracing]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml (tier A). Book page blocked by a Cloudflare check on 2026-12-07, so author, year and licence are unconfirmed; licence kept as sources.yml stated. The finding records how Spinal Tap uses it (src/content, IAP article), not a re-reading."}

@@ -1,0 +1,23 @@
+id: wikimedia-anatomy
+title: "Wikimedia Commons anatomy illustrations and MRI/CT images"
+authors: [Wikimedia Commons contributors]
+year: 2026
+venue: "Wikimedia Commons, Category:Anatomy"
+doi: null
+pmid: null
+url: https://commons.wikimedia.org/wiki/Category:Anatomy
+design: media
+population: "Not a study: a collection of anatomy illustrations and medical images, each with its own author and licence"
+sample: {studies: null, participants: null}
+read_level: secondary
+licence: {spdx: "per file: CC-BY-4.0, CC-BY-SA-4.0 or public domain", reuse: copy}
+findings:
+  - claim: "Source of reusable anatomy illustrations and example MRI and CT images."
+    effect: "Images; no effect size"
+    grade: convention
+limitations:
+  - "Licence and attribution differ per file: check each file page and credit its author. CC BY-SA files make the adapted image CC BY-SA."
+  - "Image captions are user-contributed and unreviewed."
+topics: [anatomy/spine]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml (tier A). Not cited by any Spinal Tap article on 2026-12-07 (no <Source id=\"wikimedia-anatomy\">)."}

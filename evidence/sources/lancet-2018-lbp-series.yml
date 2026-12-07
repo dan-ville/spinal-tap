@@ -1,0 +1,29 @@
+id: lancet-2018-lbp-series
+title: "What low back pain is and why we need to pay attention"
+authors: [Hartvigsen J, Hancock MJ, Kongsted A, Louw Q, Ferreira ML, Genevay S, Hoy D, Karppinen J, Pransky G, Sieper J, Smeets RJ, Underwood M, Lancet Low Back Pain Series Working Group]
+year: 2018
+venue: "Lancet 391(10137):2356-2367"
+doi: "10.1016/S0140-6736(18)30480-X"
+pmid: "29573870"
+url: https://pubmed.ncbi.nlm.nih.gov/29573870/
+design: narrative-review
+population: "Global: people of all ages with low back pain, from Global Burden of Disease and epidemiological studies"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: "publisher: free to read with registration, all rights reserved", reuse: summarise}
+findings:
+  - claim: "Low back pain is the leading cause of disability worldwide; years lived with disability from it rose by 54% between 1990 and 2015, mainly through population growth and ageing."
+    effect: "YLDs +54%, 1990-2015"
+    grade: established
+  - claim: "For nearly all people with low back pain no specific nociceptive cause can be identified; only a small proportion have a well-understood pathological cause such as fracture, malignancy or infection."
+    effect: "Proportion not given in the abstract"
+    grade: established
+  - claim: "Most new episodes recover quickly, but recurrence is common and a small proportion become persistent and disabling; high initial pain, psychological distress and pain at several body sites raise that risk."
+    effect: "Narrative; no pooled estimate in the abstract"
+    grade: promising
+limitations:
+  - "First paper of a three-paper Lancet series. Spinal Tap's id stands for the series; its treatment claims come from the second paper (foster-2018-lbp-treatment). The third paper (Buchbinder 2018, a viewpoint) has no record."
+  - "Narrative review, not a systematic review."
+topics: [low-back-pain/epidemiology]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml, which described the whole series under this paper's DOI. Abstract read from PubMed 29573870. Grades provisional until the M2 rubric."}

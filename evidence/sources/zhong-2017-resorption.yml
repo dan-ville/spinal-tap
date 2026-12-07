@@ -1,0 +1,23 @@
+id: zhong-2017-resorption
+title: "Incidence of Spontaneous Resorption of Lumbar Disc Herniation: A Meta-Analysis"
+authors: [Zhong M, Liu JT, Jiang H, Mo W, Yu PF, Li XC, Xue RR]
+year: 2017
+venue: "Pain Physician 20(1):E45-E52"
+doi: null
+pmid: "28072796"
+url: https://pubmed.ncbi.nlm.nih.gov/28072796/
+design: meta-analysis
+population: "Patients with lumbar disc herniation treated conservatively, with repeat CT or MRI; cohort studies 1990-2015"
+sample: {studies: 11, participants: null}
+read_level: abstract
+licence: {spdx: "publisher: free to read, no open licence", reuse: summarise}
+findings:
+  - claim: "About two-thirds of lumbar disc herniations treated conservatively show spontaneous resorption on repeat imaging."
+    effect: "Pooled incidence 66.66% (95% CI as reported: 51% to 69%)"
+    grade: promising
+    caveats: "The reported CI (51% to 69%) does not sit around the point estimate and the UK subgroup CI exceeds 100%; treat the number as approximate."
+limitations:
+  - "11 cohort studies, no RCTs; selection of patients who get repeat imaging; the reported confidence intervals are internally inconsistent."
+topics: [low-back-pain/disc-herniation]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 28072796. No DOI in PubMed; X2 (find missing DOIs) may cover it."}

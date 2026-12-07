@@ -1,0 +1,26 @@
+id: mcgill-1999-endurance-norms
+title: "Endurance times for low back stabilization exercises: clinical targets for testing and training from a normal database"
+authors: [McGill SM, Childs A, Liebenson C]
+year: 1999
+venue: "Arch Phys Med Rehabil 80(8):941-944"
+doi: "10.1016/S0003-9993(99)90087-4"
+pmid: "10453772"
+url: https://pubmed.ncbi.nlm.nih.gov/10453772/
+design: cross-sectional
+population: "Young healthy adults (31 men, 44 women)"
+sample: {studies: null, participants: 75}
+read_level: abstract
+licence: {spdx: "publisher: abstract free, full text paywalled", reuse: link}
+findings:
+  - claim: "Healthy young men and women have different torso endurance profiles; women held torso extension longer than men but not flexion or the side bridge."
+    effect: "Side bridge as % of extensor / flexor time: men 65% / 99%; women 39% / 79%"
+    grade: promising
+    caveats: "Normative ratios from 75 healthy students; no evidence here that meeting these ratios prevents or treats back pain."
+  - claim: "The four endurance tests were highly reliable."
+    effect: "Reliability coefficients > 0.97 (5 consecutive days and 8 weeks later)"
+    grade: promising
+limitations:
+  - "Small healthy sample; the absolute hold times are in the full text, not the abstract."
+topics: [low-back-pain/assessment]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 10453772. The absolute endurance times Spinal Tap uses must come from the full text and were not checked in this run."}

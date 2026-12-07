@@ -1,0 +1,22 @@
+id: brinjikji-2015-degeneration
+title: "Systematic literature review of imaging features of spinal degeneration in asymptomatic populations"
+authors: [Brinjikji W, Luetmer PH, Comstock B, Bresnahan BW, Chen LE, Deyo RA, Halabi S, Turner JA, Avins AL, James K, Wald JT, Kallmes DF, Jarvik JG]
+year: 2015
+venue: "AJNR Am J Neuroradiol 36(4):811-816"
+doi: "10.3174/ajnr.A4173"
+pmid: "25430861"
+url: https://pubmed.ncbi.nlm.nih.gov/25430861/
+design: systematic-review
+population: "Asymptomatic adults aged 20-80+ with CT or MRI of the spine"
+sample: {studies: 33, participants: 3110}
+read_level: abstract
+licence: {spdx: "publisher: free to read (bronze OA; author manuscript PMC4464797), no open licence", reuse: summarise}
+findings:
+  - claim: "Imaging signs of spinal degeneration are common in people without back pain and become more common with age."
+    effect: "Modelled prevalence at age 20 vs 80: disc degeneration 37% to 96%; disc bulge 30% to 84%; disc protrusion 29% to 43%; annular fissure 19% to 29%"
+    grade: established
+limitations:
+  - "Prevalence estimates are modelled across studies with different imaging methods and definitions; English-language studies to April 2014."
+topics: [low-back-pain/imaging]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 25430861. Grade provisional until the M2 rubric."}
