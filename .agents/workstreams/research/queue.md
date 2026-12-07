@@ -1,0 +1,62 @@
+# Research queue
+
+**Set up:** 2026-12-07, with the owner. **Goal:** finish the research behind Spinal Tap before the
+owner's training program is rebuilt from it. The [training program](../training-program/checkpoint.md)
+is paused until step P1.
+
+A scheduled task fires every 2 hours and starts a fresh session. Each session does **exactly one step**
+from the table below, following the runner rules, and stops. This file is the single source of truth:
+a step is done only when `main`'s copy of this table says `done`.
+
+## Runner rules
+
+1. **Setup.** Clone or update `dan-ville/spinal-tap`, check out `main` and pull. Read this file, then
+   `docs/design/suite.md`, `.agents/workstreams/free-weights/checkpoint.md` and the issue named in the
+   step. Follow `research/METHODS.md` once it exists.
+2. **Pick a step.** List remote branches named `claude/research-<id>` and open PRs from them. Take the
+   first step in the table whose status is `todo`, whose `needs` are all `done`, and which is not taken:
+   - **Taken, in progress:** its branch exists, it has no PR, and its last commit is less than 3 hours
+     old. Skip it.
+   - **Taken, stale:** the branch exists, there is no PR, and the last commit is 3 or more hours old.
+     Resume it on that branch.
+   - **Waiting for the owner:** it has an open PR and the step's gate is `owner`, or a gate-`ci` PR
+     whose checks are green but whose merge was refused. Skip it.
+   - **PR open, gate `ci`:** finish that PR first (see rule 5), then stop.
+   If nothing can be taken, report what is blocked and on whom, and stop. If every step is `done`,
+   turn this scheduled task off with `update_trigger` (`enabled: false`) and report that the queue is
+   finished.
+3. **Claim it.** Create `claude/research-<id>` from `main`. Push a first commit within the first few
+   minutes (notes or a stub of the output), so the next run sees the step as taken.
+4. **Do the step**, within its scope, yourself: no subagents or workflows. Keep evidence records valid
+   (`npx freeweights-evidence check`). Never commit personal training data (see the training-program
+   checkpoint). If the step cannot be finished in one run, push what is done, note where it stopped in
+   the PR description or a `progress` line in the step's output, and let a later run resume it.
+5. **Finish.** In the same branch, set the step's status here to `done` and add any follow-on steps the
+   step creates. Open a PR to `main` that links the issue.
+   - Gate `ci`: merge it once every check is green. Never merge on red or missing checks. If a check
+     fails and the cause is not yours to fix (Vercel settings, for example), leave the PR open, say so
+     in it, and treat the step as gate `owner`.
+   - Gate `owner`: leave the PR open for the owner. Their merge is the approval.
+   - If the session refuses the merge, leave the PR open, say in the report that it is ready to merge,
+     and stop. Do not try another way. Until the owner merges it, the next run treats the step as
+     waiting for the owner, and steps that do not need it can still run.
+6. **Report** in two or three lines: the step, the PR, and anything the owner must do.
+
+## Steps
+
+| id | Step | Issue | needs | gate | status |
+|---|---|---|---|---|---|
+| E1 | Extend the record format (`licence`, new `design` values, `findings[].certainty`) in `@freeweights/evidence`, with tests. Create or extend records for Spinal Tap sources 1–25 of `apps/spinal-tap/src/content/sources/sources.yml`. | #8 | | ci | todo |
+| E2 | Records for sources 26–51. Map the 24 evidence cards (`apps/spinal-tap/src/content/evidence/`) onto their records' findings, converting Spinal Tap's own certainty judgements to grades and noting it in `checked`. | #8 | E1 | ci | todo |
+| E3 | Spinal Tap joins the npm workspace; `<Source>` and `<Evidence>` read through `@freeweights/evidence`; remove `sources.yml`, the evidence-card collection and `check-sources.mjs`. The site must build with no visible change except citation links, and the Vercel preview must pass. Close #8. | #8 | E2 | ci | todo |
+| X1 | Read the 14 published corrections and update records where a correction changes a number or claim used (issue #12, item 1). | #12 | | ci | todo |
+| X2 | Find DOIs for the 8 records without one and re-check `kong-2025-sleep-deprivation` (issue #12, item 2). | #12 | | ci | todo |
+| M1 | Focused literature pass on GRADE and its adaptations for exercise and sports science, and PRISMA-style reporting for non-Cochrane reviews. Notes and evidence records under `research/method/`. | #6 | | ci | todo |
+| M2 | Write `research/METHODS.md` (the ten steps in the design doc, with the grading rubric and worked examples from existing records) and `research/templates/protocol.md`. Point `research/README.md` and `evidence/README.md` to them. | #6 | M1 | owner | todo |
+| A1 | List the abstract-only records behind the claims the owner's program relies on: dose, effort and frequency, range of motion and stretching, tendon and connective tissue, concurrent training, recovery and nutrition (thesis chapters 3, 5, 6, 8, 9, 10, 12). Run `oa-lookup` on them. Add one step per batch of about 20 records (A2, A3, ...) to this table. | #12 | X2 | ci | todo |
+| R1 | Write `research/theses/spinal-rehab/protocol.md` from the METHODS template: the questions Spinal Tap's plan and articles need answered (including its phases, exit gates, axial budget, RPE cap, regression ladders and McGill ratios), population, outcomes, inclusion rules, databases, date window and chapter plan. Add the round's steps to this table: per chapter, search and notes, then a separate verification step, then writing; then synthesis, an evidence audit, and a list of Spinal Tap claims that change. Give the synthesis step gate `owner`. | #11 | M2, E3 | owner | todo |
+| P1 | When every other step is done: set this to `done` in a PR (gate `ci`), turn this scheduled task off, and report that the research is ready. The owner's program is then rebuilt with the owner in a normal session, not by this task. | | all others | ci | todo |
+
+## Log
+
+Runs add one line here in their PR: date, step, PR, result.

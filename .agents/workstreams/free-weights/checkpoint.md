@@ -42,6 +42,10 @@ All are recorded in the design doc. In short:
 
 ## Open issues, in suggested order
 
+> **Since 2026-12-07** a scheduled task works through #8, #6, #12 and #11 one step at a time, in the
+> order set by [`.agents/workstreams/research/queue.md`](../research/queue.md). Check that file before
+> picking up any of these issues by hand.
+
 | Issue | Phase | State | Notes |
 |---|---|---|---|
 | #8 | 2: merge Spinal Tap's 51 sources and 24 evidence cards into `evidence/` | **next**, not started | First Spinal Tap change. Spinal Tap joins the workspace here: check that its Vercel install still works. The Astro content loader was deferred from phase 1 to here. |
