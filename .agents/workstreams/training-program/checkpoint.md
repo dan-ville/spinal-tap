@@ -6,6 +6,7 @@
 > below is in use, including the baseline week. The [research queue](../research/queue.md) runs first;
 > its last step hands back here. The program is then rebuilt from the finished research, with the owner,
 > keeping the owner's decisions recorded below (day zero, no bodyweight, no personal data in the repo).
+
 **Read first:** this file, then the program page (link below).
 This workstream applies the repository's research to the owner's own training. It is personal and
 separate from the [Free Weights](../free-weights/checkpoint.md) build-out.
@@ -144,7 +145,17 @@ Saturday change to "Upper Body 45" (`mrmx9ol6dpi7wu`) needs `update_routine`. Ex
   two Phase 1 bodyweight gates were replaced as above. Phase 2 targets (the plan's 1.5× bodyweight
   squat and deadlift) must also be written from the owner's own numbers at the block review.
 
-## Next steps
+## Loose ends (2026-12-07)
+
+- **Old branch with lift history:** `claude/eloquent-carson-07scas` still holds the first version of
+  this workstream (commit `9307531`), which included the owner's lift history. Sessions are refused
+  branch deletes; the owner deletes it on GitHub. After that, GitHub may serve the commit by its id
+  for a while; a full purge needs GitHub Support.
+- **The page:** the live version shows a "paused" banner and holds no lift history. Its earlier
+  versions on claude.ai (before `1796623157-32d2`) still include the history chart and findings.
+- **openGym:** nothing saved. The routine previews below are out of date until the program is rebuilt.
+
+## Next steps (once the research queue is finished)
 
 1. Re-run the Lower B dry run with the back squat, show the previews, and save the routines only after
    the owner agrees, ideally before the first load-finding session on Wed Dec 9.
