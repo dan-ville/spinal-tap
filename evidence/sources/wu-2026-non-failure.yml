@@ -7,15 +7,22 @@ doi: 10.1186/s13102-026-01861-z
 pmid: '42410632'
 url: https://pubmed.ncbi.nlm.nih.gov/42410632/
 design: meta-analysis
-population: Healthy adults in RCTs
+population: Healthy adults 19-68 y in RCTs; mostly recreationally active, 21 trained
 sample: {studies: 20, participants: 556}
-read_level: abstract
+read_level: full-text
+licence: {spdx: CC-BY-NC-ND-4.0, reuse: summarise}
 findings:
 - claim: Non-failure training gave slightly greater dynamic strength gains than failure training, with no difference in hypertrophy, isometric strength, endurance or power.
   effect: Dynamic strength SMD 0.24 (95% CI 0.06 to 0.42), p = 0.01, favouring non-failure
   grade: contested
+  certainty: moderate
+  caveats: "Hypertrophy SMD -0.15 (-0.39 to 0.09), isometric -0.12, endurance -0.02, power 0.02, all I2 0-31%. The strength advantage was in trained participants (SMD 0.38, 0.09 to 0.66), not untrained (0.09)."
 limitations:
-- Abstract only; pairwise categorical comparison without control of volume or actual proximity; overlaps heavily with earlier meta-analyses.
+- Pairwise categorical comparison without control of volume or actual proximity; overlaps heavily with earlier meta-analyses.
+- "Untrained subgroup CI differs between the table (-0.07 to 0.25) and the text (-0.08 to 0.41)."
 topics: [strength/proximity-to-failure, hypertrophy/proximity-to-failure]
 cited_in: [research/theses/strength-and-mobility/chapters/03-dose-response.md, research/theses/strength-and-mobility/notes/dose-response.md]
-checked: {date: 2026-11-24, by: chapter 3 literature researcher, notes: ''}
+checked:
+  date: 2026-12-07
+  by: research step A2 (full-text read)
+  notes: "A2: full text read (Europe PMC XML, PMC13377779). Dynamic strength SMD 0.24 (0.06 to 0.42), I2 0%, confirmed. The authors rate every outcome moderate certainty with GRADE (source-reported, so recorded as certainty)."

@@ -44,7 +44,7 @@ sensors are not identified in humans; candidates such as the elastic protein tit
 
 **Tension on fibres, not load on the bar.** From about 30% of one-repetition maximum (1RM) upward,
 the load matters little when sets are taken close to failure. In 49 trained men, sets of 20–25
-repetitions at ~30–50% 1RM to failure grew muscle as much as heavier sets† [@morton-2016-load-trained].
+repetitions at ~30–50% 1RM to failure grew muscle as much as heavier sets [@morton-2016-load-trained].
 This is established in untrained people and promising in trained people. The usual explanation is fatigue. As a
 light set approaches failure, higher-threshold motor units are recruited, and as their fibres slow
 down they experience high tension (the force–velocity relationship). This explanation is
@@ -213,7 +213,7 @@ Reviews agree that its hypertrophy does not consistently exceed traditional trai
 
 **Flywheel (isoinertial) training** stores energy in a spinning disc during the lift and returns it
 on the way down. It grows muscle about as well as conventional training; its distinctive benefit is
-power and jumping (power SMD 0.47†, 0.10 to 0.84) [@hu-2024-flywheel] (promising). Claims of superior growth rest on
+power and jumping (power SMD 0.47, 0.10 to 0.84) [@hu-2024-flywheel] (promising). Claims of superior growth rest on
 small, unmatched comparisons [@maroto-izquierdo-2017] and pre-post effect sizes [@petre-2018].
 
 **Isometrics.** Holds at long muscle lengths grew more muscle per week than holds at short lengths

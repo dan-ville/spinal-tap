@@ -9,16 +9,18 @@ url: https://doi.org/10.1101/2025.09.22.25336351
 design: preprint
 population: Resistance-trained males (>=1 y)
 sample: {studies: 6, participants: null}
-read_level: abstract
+read_level: full-text
+licence: {spdx: CC-BY-4.0, reuse: copy}
 findings:
 - claim: In trained men, longer rest modestly favoured strength while hypertrophy differences were trivial.
-  effect: Strength SMD -0.74 (favouring longer rest per authors' sign convention); hypertrophy SMD 0.08; no CIs given in abstract
+  effect: "Strength SMD -0.74 (95% CI -1.19 to -0.29), 3 studies (90); hypertrophy SMD 0.08 (-0.28 to 0.44), 2 studies (125). Stated convention: negative favours longer rest; the results text calls the strength effect an advantage for shorter rest"
+  caveats: The authors rate both outcomes moderate certainty with GRADE; with two or three studies, no heterogeneity statistics and a contradictory sign, this project does not carry that rating over.
   grade: speculative
 limitations:
-- Preprint, six studies, no CIs in abstract, inconsistent sign conventions; low weight.
+- Preprint (not peer reviewed), six studies, at most three per outcome; I2 not computed; contradictory sign descriptions; low weight.
 topics: [strength/rest-interval, hypertrophy/rest-interval]
 cited_in: [research/theses/strength-and-mobility/chapters/03-dose-response.md, research/theses/strength-and-mobility/notes/dose-response.md]
 checked:
-  date: 2026-11-24
-  by: verification pass
-  notes: "Ch3 verification (spot check): medRxiv abstract (v2, 2 Oct 2025) re-read; 6 studies, strength SMD -0.74, hypertrophy 0.08. Confirmed. | Earlier check by chapter 3 literature researcher"
+  date: 2026-12-07
+  by: research step A2 (full-text read)
+  notes: "A2: full text read (medRxiv v1 PDF). CIs and per-outcome study counts added from the results and GRADE table. The direction of the strength effect is ambiguous in the source itself."

@@ -8,8 +8,9 @@ pmid: '33497853'
 url: https://pubmed.ncbi.nlm.nih.gov/33497853/
 design: meta-analysis
 population: Young adults, trained and untrained
-sample: {studies: 15, participants: null}
-read_level: abstract
+sample: {studies: 15, participants: 394}
+read_level: full-text
+licence: {spdx: CC-BY-NC-ND-4.0, reuse: summarise}
 findings:
 - claim: Failure and non-failure training produce similar strength and hypertrophy overall.
   effect: Strength ES -0.09 (95% CI -0.22 to 0.05); hypertrophy ES 0.22 (95% CI -0.11 to 0.55)
@@ -17,11 +18,13 @@ findings:
 - claim: When volume was not equated, non-failure training gave more strength; in trained participants, failure gave slightly more hypertrophy.
   effect: Non-equated strength ES -0.32 (95% CI -0.57 to -0.07); trained hypertrophy ES 0.15 (95% CI 0.03 to 0.26)
   grade: contested
+  caveats: The trained hypertrophy subgroup is two studies; in most non-equated studies the non-failure group did more sets.
 limitations:
 - Heterogeneous 'failure' definitions; small subgroup sizes.
+- "Hypertrophy pooled from 7 studies (219 participants); only 6 strength and 2 hypertrophy studies used trained participants. Five studies did not report adherence."
 topics: [strength/proximity-to-failure, hypertrophy/proximity-to-failure]
 cited_in: [research/theses/strength-and-mobility/chapters/03-dose-response.md, research/theses/strength-and-mobility/notes/dose-response.md]
 checked:
-  date: 2026-11-24
-  by: verification pass
-  notes: "Ch3 verification: PubMed abstract re-read; strength ES -0.09 (-0.22 to 0.05), non-equated -0.32 (-0.57 to -0.07), hypertrophy 0.22 (-0.11 to 0.55), trained-subgroup hypertrophy 0.15 (0.03-0.26), 15 studies, all young adults. Confirmed. Full text is on PMC (PMC9068575). | Earlier check by chapter 3 literature researcher"
+  date: 2026-12-07
+  by: research step A2 (full-text read)
+  notes: "A2: full text read (Europe PMC XML, PMC9068575). All effects confirmed (strength p = 0.198, non-equated p = 0.025, hypertrophy p = 0.152, trained hypertrophy p = 0.039). 394 participants (265 men, 129 women) for strength; 219 for hypertrophy."

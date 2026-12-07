@@ -22,18 +22,19 @@ population: Resistance-trained men (23 y); 12 wk whole-body RT to volitional fai
 sample:
   studies: null
   participants: 49
-read_level: abstract
+read_level: full-text
+licence: {spdx: CC-BY-3.0, reuse: copy}
 findings:
 - claim: In trained men training to failure, light and heavy loads produced similar lean mass and type I/II fibre
     growth; only bench press 1RM favoured heavy loads.
-  effect: Bench press 1RM change HR 9 +/- 1 vs LR 14 +/- 1 kg (P = 0.012); no group differences in lean mass or fibre
-    CSA
+  effect: "Bench press 1RM change, light-load (high-rep) 9 +/- 1 vs heavy-load (low-rep) 14 +/- 1 kg (P = 0.012); no group differences in leg press, knee extension or shoulder press 1RM, fat- and bone-free mass or fibre CSA"
   grade: promising
 - claim: Acute post-exercise rises in systemic hormones were not related to gains in muscle or strength.
   effect: No significant correlations between acute hormone responses and changes in strength or hypertrophy
   grade: established
 limitations:
 - Both groups trained to failure and performed 1RM testing; DXA lean mass is an indirect hypertrophy measure.
+- "Whole-body programme 4 days/wk, 3 sets per exercise to failure in supersets with 1 min rest; 7 of 56 dropped out; men only."
 topics:
 - hypertrophy/load
 - strength/load
@@ -45,10 +46,6 @@ cited_in:
 - research/theses/strength-and-mobility/notes/dose-response.md
 - research/theses/strength-and-mobility/notes/hypertrophy-methods.md
 checked:
-  date: '2026-11-24'
-  by: verification pass
-  notes: 'Ch5 verification: PubMed abstract re-read; loads were ~30-50% 1RM (not ~30%), outcomes DXA lean mass and
-    biopsy fibre CSA (no imaging of muscle size). Confirmed. | Ch3 verification: PubMed abstract re-read; 49 trained
-    men, ~30-50% vs ~75-90% 1RM to volitional failure, 12 wk, no lean-mass or fibre-CSA difference, bench 1RM +9 +/-
-    1 vs +14 +/- 1 kg (P = 0.012) confirmed. Full text is on PMC (PMC4967245). | Earlier check by chapter 3 literature
-    researcher'
+  date: 2026-12-07
+  by: research step A2 (full-text read)
+  notes: "A2: full text read (Europe PMC XML, PMC4967245). 49 trained men (4 +/- 2 y of training) completed; all effects confirmed. Means are +/- SE. Hormone AUC had no significant correlation with any strength or mass change."

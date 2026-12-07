@@ -212,8 +212,8 @@ Pelland's own reading is no clear plateau within the data and nothing knowable a
 The ACSM panel, citing Pelland, reads "diminishing returns beyond ~2-3 sets/exercise for strength and
 ~18-20 weekly sets for hypertrophy" [@currier-2026-acsm-position-stand] (contested as a reading).
 Baz-Valle and colleagues, reviewing trained men only, found that more than 20 weekly sets did not
-beat 12 to 20 for the quadriceps (p = 0.19†) or biceps (p = 0.59†) but did for the triceps
-(p = 0.01†), and recommend 12 to 20 [@baz-valle-2022-volume] (contested). The divergence is mainly
+beat 12 to 20 for the quadriceps (p = 0.19) or biceps (p = 0.59) but did for the triceps
+(p = 0.01), and recommend 12 to 20 [@baz-valle-2022-volume] (contested). The divergence is mainly
 interpretive (what counts as a "meaningful" return) plus differences in set counting; the triceps
 exception may itself reflect uncounted indirect pressing. None of the readings is wrong about the
 data. They disagree about where on a flattening curve to draw a line.
@@ -239,10 +239,10 @@ volume added no growth (0.022 cm† at the 50% site, 95% CI −0.096 to 0.140†
 maintenance, though only 29 of 55 randomised participants finished [@barsuhn-2025-volume-increase].
 In 27 strength-trained male athletes, 1.5 times normal volume (toward about 60 sets per week) for
 seven weeks neither increased muscle thickness nor "rescued" earlier poor responders
-[@rantila-2026-high-volume] (all promising; abstract level). Buckner and colleagues give these nulls
+[@rantila-2026-high-volume] (all promising; Moreno at abstract level). Buckner and colleagues give these nulls
 an intellectual home, arguing that trials showing a volume effect in trained people report
-implausibly large growth (quadriceps thickness gains of 0.6 to 0.72 cm† against a typical 0.1 to
-0.25 cm†) [@buckner-2023-volume-doubts] (contested).
+implausibly large growth (quadriceps thickness gains of 0.6 to 0.72 cm against a typical 0.1 to
+0.25 cm) [@buckner-2023-volume-doubts] (contested).
 
 The verification pass graded the sceptical claim **contested**, and that is the honest grade. A
 reconciliation is possible but inferential. If returns above about 10 to 20 sets per week are
@@ -297,9 +297,9 @@ about 2.25; from five onward, additional sets "do not consistently enhance stren
 The weekly PUOS was about 3 sets‡ [@remmert-2025-per-session-volume].
 
 Older syntheses agree in direction and modesty. High weekly set volume gave slightly larger strength
-gains than low (effect size difference 0.18†, 95% CI 0.06 to 0.30†), but for 1RM in the trained
-exercise only 0.14† (−0.01 to 0.29†), with the split at about five sets per exercise per week
-[@ralston-2017-volume-strength]. Across 295 studies, average sets per session had a small positive
+gains than low (effect size difference 0.18, 95% CI 0.06 to 0.30), but for 1RM in the trained
+exercise only 0.14 (−0.01 to 0.29), with the split at about five sets per exercise per week, in
+nine studies of men only [@ralston-2017-volume-strength]. Across 295 studies, average sets per session had a small positive
 coefficient (SMD 0.05, 95% CrI 0.03 to 0.07) [@swinton-2024-dose-response]. The ACSM panel judged
 strength enhanced by more sets (7 reviews, n = 5,633, quality score 71%)
 [@currier-2026-acsm-position-stand].
@@ -308,10 +308,12 @@ Trials in trained people show the flatness directly. Squat and bench press 1RM g
 between 1, 3 and 5 sets per exercise (P = 0.22 and 0.15; Bayes factors favouring no difference), so
 13-minute sessions gained as much strength as sessions five times longer
 [@schoenfeld-2019-volume-trained]. Doubling volume in Robinson's trial added 3.48 kg† (95% HDI −5.1 to
-12.15†), only an 80% probability of any benefit [@robinson-2025-volume-individual]. The group that
-kept its habitual volume had the greatest overall 1RM gain in Barsuhn's trial†
-[@barsuhn-2025-volume-increase], and in Rantila's athletes deadlift strength favoured the *lower*
-volume (P = 0.043†) [@rantila-2026-high-volume] (speculative).
+12.15†), only an 80% probability of any benefit [@robinson-2025-volume-individual]. In Barsuhn's
+trial, adding 30% or 60% to habitual sets gave no larger squat 1RM gain than keeping habitual volume
+(the reported group effect reflects the maintenance group's higher 1RM at both tests, not a larger
+gain) [@barsuhn-2025-volume-increase], and in Rantila's athletes deadlift strength favoured the
+*lower* volume (P = 0.043; effect size 0.69, 95% CI −0.17 to 1.56) [@rantila-2026-high-volume]
+(speculative).
 
 Two author qualifications belong with the headline. The 3.96% threshold "may be greater than what
 some deem practically relevant", and sets beyond about four "may produce additional strength gains,
@@ -359,7 +361,7 @@ are repetition-maximum bins, and the often-quoted "30-85% 1RM" range has no sour
 interaction with training status (P = 0.033) in a corpus where 21 of 28 studies were untrained. In
 trained people the case rests mainly on Morton and colleagues' trial: 49 trained men training to
 failure for 12 weeks at about 30% to 50% or 75% to 90% of 1RM showed no difference in lean mass or in
-type I or type II fibre growth [@morton-2016-load-trained]†. The claim is **established** for mostly
+type I or type II fibre growth [@morton-2016-load-trained]. The claim is **established** for mostly
 untrained samples and **promising** for trained ones.
 
 ### 3.5.2 There is a floor
@@ -390,7 +392,7 @@ Across 295 studies, strength rose monotonically with percentage of 1RM, with an 
 beyond which each extra unit of load added less [@swinton-2024-dose-response]. The ACSM panel judged
 loads of at least 80% of 1RM to enhance strength (6 reviews, n = 6,574, quality score 79%)
 [@currier-2026-acsm-position-stand]. Even in Morton's trained men, bench press 1RM rose more with
-heavy loads (14 ± 1† vs 9 ± 1† kg) [@morton-2016-load-trained]. Load-dependence of 1RM gains is
+heavy loads (14 ± 1 vs 9 ± 1 kg) [@morton-2016-load-trained]. Load-dependence of 1RM gains is
 **established**.
 
 ### 3.5.4 Why load matters for strength but not for size
@@ -431,15 +433,15 @@ Robinson and colleagues estimated the RIR of every condition in 55 studies and m
 against it (243 effects). The slope was essentially flat: 0.003 standardised mean change per RIR
 (95% CI −0.012 to 0.018), with a response-ratio model and sensitivity analyses agreeing
 [@robinson-2024-proximity-failure] (read from the preprint, whose conclusions match the published
-abstract). Failure and non-failure training gave similar strength (effect size −0.09†, 95% CI −0.22
-to 0.05†), and when volume was not equated, non-failure was *better* (−0.32†, −0.57 to −0.07†)
+abstract). Failure and non-failure training gave similar strength (effect size −0.09, 95% CI −0.22
+to 0.05), and when volume was not equated, non-failure was *better* (−0.32, −0.57 to −0.07)
 [@grgic-2022-failure]. In velocity-based training, where a set ends once bar speed has fallen by a
 chosen percentage (the **velocity-loss threshold**), the threshold did not affect strength gains
 [@jukic-2023-velocity-loss]. A 2026 meta-analysis of 20 trials found slightly more dynamic strength
-with non-failure training (SMD 0.24†, 95% CI 0.06 to 0.42†) [@wu-2026-non-failure] (contested; not
-re-checked). The ACSM panel found failure did not enhance strength (3 reviews, n = 1,371, quality
+with non-failure training (SMD 0.24, 95% CI 0.06 to 0.42; I² = 0%), confined to trained participants
+(0.38, 0.09 to 0.66, against 0.09 in the untrained) [@wu-2026-non-failure] (contested). The ACSM panel found failure did not enhance strength (3 reviews, n = 1,371, quality
 score 83%) [@currier-2026-acsm-position-stand]. In two small within-participant trials in trained
-people, 1 to 3 RIR matched failure for 1RM: 0.588 kg† (85% HDI −0.491 to 1.66†) for the elbow flexors
+people, 1 to 3 RIR matched failure for 1RM: 0.588 kg (95% HDI −0.491 to 1.66) for the elbow flexors
 and 0.198 kg† (−1.87 to 2.6†) for the knee extensors [@vasconcelos-2026-elbow-failure]
 [@vasconcelos-2026-leg-extension-failure].
 
@@ -469,11 +471,11 @@ growth, but pushing all the way added little. A velocity-loss meta-analysis agre
 0.006 per percentage point of velocity loss, 95% CI 0.001 to 0.012) [@jukic-2023-velocity-loss].
 
 Trials in trained people are small but consistent. Eighteen lifters trained one leg to momentary
-failure and the other to 1 to 2 RIR for eight weeks; quadriceps thickness rose 0.181 cm† (HDI 0.119
-to 0.243†) and 0.182 cm† (0.115 to 0.247†) [@refalo-2024-failure-rir-trial]. The null was replicated
-in the elbow flexors (difference 0.032 cm†, −0.044 to 0.113†) and knee extensors (−0.019 cm†, −0.094
+failure and the other to 1 to 2 RIR for eight weeks; quadriceps thickness rose 0.181 cm (HDI 0.119
+to 0.243) and 0.182 cm (0.115 to 0.247) [@refalo-2024-failure-rir-trial]. The null was replicated
+in the elbow flexors (difference 0.032 cm, −0.044 to 0.113) and knee extensors (−0.019 cm†, −0.094
 to 0.054†) [@vasconcelos-2026-elbow-failure] [@vasconcelos-2026-leg-extension-failure]. A trained
-subgroup in one meta-analysis slightly favoured failure (0.15†, 0.03 to 0.26†) [@grgic-2022-failure]
+subgroup in one meta-analysis, of only two studies, slightly favoured failure (0.15, 0.03 to 0.26) [@grgic-2022-failure]
 (contested). The ACSM panel concluded that failure does not enhance hypertrophy (4 reviews, n = 800)
 and proposed "near failure", or 2 to 3 RIR, as sufficient [@currier-2026-acsm-position-stand].
 
@@ -504,7 +506,7 @@ Two details are often misreported. The authors describe the relationship between
 fatigue as **linear**, not "disproportionate" (the step from 1 RIR to failure did cost more than from
 3 to 1 RIR, but that is a reading of three points from one session). And at 24 hours failure and
 1 RIR were equal; only 3 RIR was clear of a residual deficit. Failure training was also more
-uncomfortable (perceived discomfort 5.1† vs 4.1†) and less pleasant (feeling scale 0.3† vs 1.2†) for
+uncomfortable (perceived discomfort 5.1 vs 4.1) and less pleasant (feeling scale 0.3 vs 1.2) for
 the same growth [@refalo-2025-failure-perception], and higher velocity-loss thresholds impaired jump
 performance (countermovement jump b = −0.040, 95% CI −0.079 to −0.001) [@jukic-2023-velocity-loss].
 Combining these with Section 3.6.2, the final repetitions before failure appear to buy fatigue and
@@ -551,9 +553,9 @@ per-session volumes in frequent-training arms may be too low to matter
 
 ### 3.7.2 Strength: frequency helps, probably through practice
 
-Grgic and colleagues found strength rising with frequency when volume could vary (effect sizes 0.74†,
-0.82†, 0.93† and 1.08† for one, two, three and four or more sessions; p = 0.003†), but not
-significantly in volume-equated studies (p = 0.421†), and attributed the effect to volume
+Grgic and colleagues found strength rising with frequency when volume could vary (effect sizes 0.74,
+0.82, 0.93 and 1.08 for one, two, three and four or more sessions; p = 0.003), but not
+significantly in volume-equated studies (p = 0.421), and attributed the effect to volume
 [@grgic-2018-frequency-strength]. Pelland's meta-regressions, with non-linear models and fractional
 counting, found a volume-adjusted frequency effect: 3.27 percentage points of 1RM gain per extra
 session (95% CrI 2.74 to 3.84), with the control-adjusted gain rising from 12.72% (10.57 to 15.05) at
@@ -564,8 +566,8 @@ one session per week to 17.32% (14.34 to 20.56) at two and "accelerating diminis
 
 It is tempting to frame this as Pelland overturning Grgic. The authors reject that framing: their
 analyses "build on" the earlier one "instead of necessarily different findings". Grgic's own
-volume-equated estimates also rose from one to two sessions, from 0.53‡ (95% CI 0.13 to 0.93‡) to
-0.80‡ (−0.25 to 1.86‡) [@grgic-2018-frequency-strength]. A non-significant result in a small subgroup
+volume-equated estimates also rose from one to two sessions, from 0.53 (95% CI 0.13 to 0.93) to
+0.80 (−0.25 to 1.86) [@grgic-2018-frequency-strength]. A non-significant result in a small subgroup
 is absence of evidence, not evidence of absence.
 
 Not all evidence agrees. The ACSM panel rated frequency positive for strength (4 reviews, n = 3,531,
@@ -602,9 +604,9 @@ the whole-body estimate points the other way. Six of nine studies were in untrai
 few data for a trained subgroup. And the "no appreciable benefit beyond about 90 seconds" conclusion
 is weak, since the thigh estimate for very long against short rest (0.32, −0.10 to 0.68) exceeded
 that for intermediate rest (0.13). In 40 trained adults, self-selected rest matched fixed rest of
-about two minutes for hypertrophy (−0.1 SD†, 95% CrI −0.2 to 0.0†) and performance (0.0 SD†, −0.3 to
-0.3†), but fixed-rest sessions were about 29% shorter (56.0† vs 78.5† minutes), so self-selected rest
-took about 40% longer for nothing [@mohan-2026-self-selected-rest] (the research notes inverted this
+about two minutes for hypertrophy (−0.1 SD, 95% CrI −0.2 to 0.0) and performance (0.0 SD, −0.3 to
+0.3), but fixed-rest sessions were about 29% shorter (56.0 vs 78.5 minutes; actual rests averaged
+2.4 and 3.7 minutes), so self-selected rest took about 40% longer for nothing [@mohan-2026-self-selected-rest] (the research notes inverted this
 comparison; verification corrected it). The ACSM panel could not determine an effect on hypertrophy
 (4 reviews, n = 265, quality score 44%) [@currier-2026-acsm-position-stand]. That rest longer than
 about 60 seconds may give a small hypertrophy advantage is **speculative to promising**.
@@ -617,9 +619,11 @@ press 1RM and more anterior-thigh growth than one-minute rest† [@schoenfeld-20
 A systematic review of 23 studies (491 participants, no pooled estimate) concluded that rests longer
 than two minutes appear necessary to maximise strength in trained people, while 60 to 120 seconds
 suffices for the untrained [@grgic-2018-rest-strength] (promising). A 2025 preprint of six studies
-in trained men favoured longer rest for strength (SMD −0.74† by the authors' sign convention; no CI
-in the abstract) [@davidson-2025-rest-preprint] (speculative). Against this, the ACSM panel found
-short (under one minute) against long (over one minute) rest did not affect strength (2 reviews,
+in trained men found a strength difference between rest lengths (SMD −0.74, 95% CI −1.19 to −0.29,
+from three studies) but describes its direction both ways: by its stated sign convention it favours
+longer rest, by its results text shorter rest [@davidson-2025-rest-preprint] (speculative).
+Against this, the ACSM panel found short (under one minute) against long (over one minute) rest did
+not affect strength (2 reviews,
 n = 982, quality score 63%) [@currier-2026-acsm-position-stand]. Both can be true: the ACSM judgement
 is a vote count of two reviews dominated by untrained participants with rest split crudely at one
 minute, whereas the trained-specific evidence is a few small trials with a fixed number of sets.
@@ -655,7 +659,7 @@ men, a single set of 6 to 12 repetitions at about 70% to 85% of 1RM to failure, 
 week for 8 to 12 weeks, raised 1RM by 12.09 kg† (95% CI 8.16 to 16.03†): "suboptimal yet
 significant" [@androulakis-korakakis-2020-minimum-dose] (promising). Among 14,690 commercial-gym
 clients (mean age 48, 60% women) training once weekly with single sets to failure, strength rose about
-30% to 50%† in year one and about 50% to 60%† above baseline by around six years, with a practical
+30% to 50% in year one and about 50% to 60% above baseline by around six years, with a practical
 plateau after one to two years [@steele-2023-minimal-dose-longitudinal] (promising). Minimal doses
 keep working for years, but they also stop working. For hypertrophy, Pelland's minimum effective dose
 is about four sets per week; a narrative review recommends at least four weekly sets per muscle at 6

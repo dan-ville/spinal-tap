@@ -16,12 +16,14 @@ population: Mechanistic review
 sample:
   studies: null
   participants: null
-read_level: abstract
+read_level: full-text
+licence: {spdx: CC-BY-NC-ND-4.0, reuse: summarise}
 findings:
 - claim: Mechanical tension is the primary hypertrophic stimulus; acute hormones, metabolites, cell swelling ('pump')
     and sarcoplasmic hypertrophy are not meaningful contributors.
-  effect: Narrative synthesis
+  effect: "Narrative synthesis. Conclusion: hormones, metabolites, cell swelling and sarcoplasmic hypertrophy 'have been proposed as meaningful contributors... the current evidence does not support these'"
   grade: promising
+  caveats: On sarcoplasmic hypertrophy the authors concede significant knowledge gaps and that it may matter more in trained people or after big volume jumps, though at most a minor role.
 limitations:
 - Narrative review by one group.
 topics:
@@ -33,6 +35,6 @@ cited_in:
 - research/theses/strength-and-mobility/notes/dose-response.md
 - research/theses/strength-and-mobility/notes/hypertrophy-methods.md
 checked:
-  date: 2026-11-24
-  by: chapter 3 literature researcher
-  notes: ''
+  date: 2026-12-07
+  by: research step A2 (full-text read)
+  notes: "A2: full text read (Europe PMC XML, PMC12927080). Claim confirmed against the section headings and conclusion; the sarcoplasmic section is more hedged than the conclusion, now a caveat."
