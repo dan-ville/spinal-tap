@@ -9,19 +9,20 @@ url: https://pubmed.ncbi.nlm.nih.gov/38393985/
 design: rct
 population: 'Resistance-trained males (12) and females (6); within-participant legs: failure vs 1-2 RIR on leg press/leg extension; 8 wk, 2x/wk'
 sample: {studies: null, participants: 18}
-read_level: abstract
+read_level: full-text
+licence: {spdx: CC-BY-NC-ND-4.0, reuse: summarise}
 findings:
 - claim: Stopping 1-2 reps short of failure produced the same quadriceps growth as training to momentary failure in trained lifters.
-  effect: Quadriceps thickness change FAIL 0.181 cm (HDI 0.119 to 0.243) vs RIR 0.182 cm (HDI 0.115 to 0.247)
+  effect: "Quadriceps thickness change FAIL 0.181 cm (HDI 0.119 to 0.243) vs RIR 0.182 cm (HDI 0.115 to 0.247); rectus femoris difference -0.036 cm (-0.113 to 0.047) favouring RIR, vastus lateralis 0.033 cm (-0.046 to 0.116) favouring FAIL"
   grade: promising
 - claim: Failure training caused consistently more acute velocity and repetition loss.
   effect: Lifting velocity and repetition loss greater for FAIL vs RIR throughout (magnitude varied by exercise and phase)
   grade: established
 limitations:
-- Small sample, single muscle group, machine exercises; equal set volume.
+- Small sample (target 18, from 19 recruited), single muscle group, machine exercises; equal set volume; within-participant legs, so cross-education is possible.
 topics: [hypertrophy/proximity-to-failure]
 cited_in: [research/theses/strength-and-mobility/chapters/03-dose-response.md, research/theses/strength-and-mobility/chapters/12-synthesis.md, research/theses/strength-and-mobility/notes/dose-response.md]
 checked:
-  date: 2026-11-24
-  by: verification pass
-  notes: "Ch3 verification: PubMed abstract re-read; 18 trained (12 M, 6 F), 8 wk, within-participant legs; FAIL 0.181 cm (0.119-0.243) vs RIR 0.182 cm (0.115-0.247). Confirmed. | Earlier check by chapter 3 literature researcher"
+  date: 2026-12-07
+  by: research step A2 (full-text read)
+  notes: "A2: full text read (version of record in the AUT repository). Numbers confirmed; per-muscle differences added. Mean volume was similar between protocols."
