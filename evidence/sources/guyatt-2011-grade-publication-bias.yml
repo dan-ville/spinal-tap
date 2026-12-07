@@ -1,0 +1,25 @@
+id: guyatt-2011-grade-publication-bias
+title: "GRADE guidelines: 5. Rating the quality of evidence--publication bias"
+authors: [Guyatt GH, Oxman AD, Montori V, Vist G, Kunz R, Brozek J, Alonso-Coello P, Djulbegovic B, Atkins D, Falck-Ytter Y, Williams JW, Meerpohl J, et al]
+year: 2011
+venue: "J Clin Epidemiol 64(12):1277-82"
+doi: "10.1016/j.jclinepi.2011.01.011"
+pmid: "21802904"
+url: https://pubmed.ncbi.nlm.nih.gov/21802904/
+design: guideline
+population: "Systematic reviewers and guideline developers"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: "publisher: abstract free, full text paywalled", reuse: link}
+findings:
+  - claim: "Suspect publication bias when the evidence is a number of small studies, most commercially funded; funnel plots and related tests help but all have substantial limitations."
+    effect: "Methods guidance; no data"
+    grade: convention
+  - claim: "Publication bias is probably frequent and can overestimate effects even when each study has low risk of bias, so early results from small samples call for caution."
+    effect: "Methods guidance; no data"
+    grade: convention
+limitations:
+  - "Funding-source signal fits supplements more than training studies, where small samples and selective publication are the larger concern (see mesquida-2022-replication)."
+topics: [methods/grading]
+cited_in: [research/method/notes.md]
+checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

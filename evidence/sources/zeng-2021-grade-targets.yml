@@ -1,0 +1,24 @@
+id: zeng-2021-grade-targets
+title: "GRADE guidelines 32: GRADE offers guidance on choosing targets of GRADE certainty of evidence ratings"
+authors: [Zeng L, Brignardello-Petersen R, Hultcrantz M, Siemieniuk RAC, Santesso N, Traversy G, Izcovich A, Sadeghirad B, Alexander PE, Devji T, Rochwerg B, Murad MH, et al]
+year: 2021
+venue: "J Clin Epidemiol 137:163-175"
+doi: "10.1016/j.jclinepi.2021.03.026"
+pmid: "33857619"
+url: https://pubmed.ncbi.nlm.nih.gov/33857619/
+design: guideline
+population: "Systematic reviewers and HTA authors"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: CC-BY-NC-ND-4.0, reuse: summarise}
+findings:
+  - claim: "Reviewers must say what their certainty rating is about (the target): the degree of contextualisation, the threshold (null, small, moderate, large) and where the point estimate sits relative to it."
+    effect: "Official GRADE guidance; no data"
+    grade: convention
+  - claim: "When the 95% CI crosses several thresholds, from large benefit to large harm, choosing a target is not worthwhile: certainty is very low whichever one is picked."
+    effect: "Official GRADE guidance; no data"
+    grade: convention
+limitations: []
+topics: [methods/grading]
+cited_in: [research/method/notes.md]
+checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

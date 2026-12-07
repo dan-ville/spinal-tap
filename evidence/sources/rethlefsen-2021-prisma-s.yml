@@ -1,0 +1,21 @@
+id: rethlefsen-2021-prisma-s
+title: "PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews"
+authors: [Rethlefsen ML, Kirtley S, Waffenschmidt S, Ayala AP, Moher D, Page MJ, Koffel JB, PRISMA-S Group]
+year: 2021
+venue: "Syst Rev 10(1):39"
+doi: "10.1186/s13643-020-01542-z"
+pmid: "33499930"
+url: https://pubmed.ncbi.nlm.nih.gov/33499930/
+design: guideline
+population: "Authors of systematic reviews and related reviews"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: CC-BY-4.0, reuse: copy}
+findings:
+  - claim: "PRISMA-S adds 16 items for reporting literature searches so they can be reproduced: every database, register and website, the full search strings, limits and dates."
+    effect: "16 items; Delphi survey, consensus conference and public review"
+    grade: convention
+limitations: []
+topics: [methods/reporting]
+cited_in: [research/method/notes.md]
+checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

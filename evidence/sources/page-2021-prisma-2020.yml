@@ -1,0 +1,22 @@
+id: page-2021-prisma-2020
+title: "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews"
+authors: [Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, Shamseer L, Tetzlaff JM, Akl EA, Brennan SE, Chou R, Glanville J, et al]
+year: 2021
+venue: "BMJ 372:n71"
+doi: "10.1136/bmj.n71"
+pmid: "33782057"
+url: https://pubmed.ncbi.nlm.nih.gov/33782057/
+design: guideline
+population: "Authors of systematic reviews"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: CC-BY-4.0, reuse: copy}
+findings:
+  - claim: "PRISMA 2020 replaces PRISMA 2009: a 27-item checklist, an abstract checklist and revised flow diagrams (identified, screened, included) for new and updated reviews."
+    effect: "27 items; reporting guideline"
+    grade: convention
+limitations:
+  - "A reporting guideline: it says what to report, not how to judge quality."
+topics: [methods/reporting]
+cited_in: [research/method/notes.md]
+checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

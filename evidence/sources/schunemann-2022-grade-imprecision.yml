@@ -1,0 +1,22 @@
+id: schunemann-2022-grade-imprecision
+title: "GRADE guidance 35: update on rating imprecision for assessing contextualized certainty of evidence and making decisions"
+authors: [Schünemann HJ, Neumann I, Hultcrantz M, Brignardello-Petersen R, Zeng L, Murad MH, Izcovich A, Morgano GP, Baldeh T, Santesso N, Cuello CG, Mbuagbaw L, et al]
+year: 2022
+venue: "J Clin Epidemiol 150:225-242"
+doi: "10.1016/j.jclinepi.2022.07.015"
+pmid: "35934266"
+url: https://pubmed.ncbi.nlm.nih.gov/35934266/
+design: guideline
+population: "Systematic reviewers and guideline developers"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: "publisher: free to read, all rights reserved", reuse: summarise}
+findings:
+  - claim: "Rate down for imprecision by one, two or three levels (serious, very serious, extremely serious concerns), judged against thresholds for trivial, small, moderate and large effects, for both binary and continuous outcomes."
+    effect: "Official GRADE guidance, approved by the Working Group (Oct 2021); no data"
+    grade: convention
+limitations:
+  - "Written for contextualised (guideline) ratings; the review-level use needs adapting."
+topics: [methods/grading]
+cited_in: [research/method/notes.md]
+checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

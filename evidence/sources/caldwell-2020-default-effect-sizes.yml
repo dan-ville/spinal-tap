@@ -1,0 +1,21 @@
+id: caldwell-2020-default-effect-sizes
+title: "A case against default effect sizes in sport and exercise science"
+authors: [Caldwell A, Vigotsky AD]
+year: 2020
+venue: "PeerJ 8:e10314"
+doi: "10.7717/peerj.10314"
+pmid: "33194448"
+url: https://pubmed.ncbi.nlm.nih.gov/33194448/
+design: narrative-review
+population: "Sport and exercise science studies with repeated measures"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: CC-BY-4.0, reuse: copy}
+findings:
+  - claim: "There is no default standardised mean difference: SMDs differ by what they standardise on (magnitude-based versus signal-to-noise), so authors should report raw effects and justify the SMD they choose."
+    effect: "Conceptual paper; no data"
+    grade: established
+limitations: []
+topics: [methods/statistics]
+cited_in: [research/method/notes.md]
+checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}
