@@ -60,3 +60,4 @@ a step is done only when `main`'s copy of this table says `done`.
 ## Log
 
 Runs add one line here in their PR: date, step, PR, result.
+- 2026-12-07, E1, in progress on `claude/research-E1`.
