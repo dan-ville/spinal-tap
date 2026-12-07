@@ -33,6 +33,28 @@ test('schema rejects unknown grades, unknown keys and bad topics', () => {
   assert.equal(recordSchema.safeParse({ ...base, licence: { spdx: 'CC-BY-4.0', reuse: 'copy' } }).success, true);
 });
 
+test('schema: licence, non-study designs and source-reported certainty (phase 2)', () => {
+  const base = parse(fixture('smith-2024-volume'));
+  const ok = (r: object) => recordSchema.safeParse({ ...base, ...r }).success;
+  for (const design of ['guideline', 'textbook', 'dataset', 'media']) assert.equal(ok({ design }), true, design);
+  assert.equal(ok({ design: 'blog' }), false);
+
+  for (const reuse of ['copy', 'summarise', 'link']) assert.equal(ok({ licence: { spdx: 'CC-BY-4.0', reuse } }), true, reuse);
+  assert.equal(ok({ licence: { spdx: 'CC-BY-4.0', reuse: 'A' } }), false);
+  assert.equal(ok({ licence: { spdx: '', reuse: 'link' } }), false);
+  assert.equal(ok({ licence: { spdx: 'CC-BY-4.0' } }), false);
+  assert.equal(ok({ licence: { spdx: 'CC-BY-4.0', reuse: 'copy', tier: 'A' } }), false);
+
+  const finding = base.findings[0];
+  for (const certainty of ['high', 'moderate', 'low', 'very-low'])
+    assert.equal(ok({ findings: [{ ...finding, certainty }] }), true, certainty);
+  assert.equal(ok({ findings: [{ ...finding, certainty: 'very low' }] }), false);
+  assert.equal(ok({ findings: [{ ...finding, certainty: 'established' }] }), false);
+  // certainty never replaces this project's own grade
+  const { grade: _grade, ...ungraded } = finding;
+  assert.equal(ok({ findings: [{ ...ungraded, certainty: 'high' }] }), false);
+});
+
 test('markdown citations: single, grouped, prefixed; code and emails ignored', () => {
   const text = readFileSync(join(ROOT, 'research/theses/demo/chapters/01-intro.md'), 'utf8');
   assert.deepEqual(markdownCitations(text), ['smith-2024-volume', 'lee-2020']);

@@ -1,0 +1,25 @@
+id: foster-2018-lbp-treatment
+title: "Prevention and treatment of low back pain: evidence, challenges, and promising directions"
+authors: [Foster NE, Anema JR, Cherkin D, Chou R, Cohen SP, Gross DP, Ferreira PH, Fritz JM, Koes BW, Peul W, Turner JA, Maher CG, Lancet Low Back Pain Series Working Group]
+year: 2018
+venue: "Lancet 391(10137):2368-2383"
+doi: "10.1016/S0140-6736(18)30489-6"
+pmid: "29573872"
+url: https://pubmed.ncbi.nlm.nih.gov/29573872/
+design: narrative-review
+population: "People with low back pain; comparison of clinical practice guidelines and of practice against them"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: "publisher: free to read with registration, all rights reserved", reuse: summarise}
+findings:
+  - claim: "Clinical practice guidelines broadly agree: a biopsychosocial framework, first-line non-drug care with education for self-management, resuming normal activities and exercise, psychological programmes for persistent pain, and prudent use of medication, imaging and surgery."
+    effect: "Narrative comparison of guidelines"
+    grade: established
+  - claim: "Practice departs from these guidelines worldwide, with underuse of first-line treatments and overuse of imaging, rest, opioids, spinal injections and surgery."
+    effect: "Narrative; no pooled estimate in the abstract"
+    grade: promising
+limitations:
+  - "Second paper of the 2018 Lancet low back pain series (see lancet-2018-lbp-series). Narrative review; the trials behind the guidelines come almost entirely from high-income countries."
+topics: [low-back-pain/guidelines]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E1", notes: "New record split out of Spinal Tap's lancet-2018-lbp-series entry, which used one DOI for all three papers. Abstract read from PubMed 29573872."}

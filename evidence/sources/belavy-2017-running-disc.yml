@@ -10,6 +10,7 @@ design: cross-sectional
 population: "Adults 25-35 y: long-distance runners, joggers and non-sporting referents; MRI T2 and accelerometry"
 sample: {studies: null, participants: 79}
 read_level: full-text
+licence: {spdx: CC-BY-4.0, reuse: copy}
 findings:
   - claim: "Long-distance runners and joggers had higher lumbar disc T2 (hydration/proteoglycan) and relative disc height than non-athletes, strongest in the nucleus."
     effect: "IVD T2 +11.4% (long-distance runners) and +9.2% (joggers) vs referents"
@@ -21,4 +22,4 @@ limitations:
   - "Cross-sectional; self-selection; the 'anabolic window' (0.2-0.8 MPa, 0.1-1 Hz) is extrapolated from animal and tissue models."
 topics: [connective-tissue/disc]
 cited_in: [research/theses/strength-and-mobility/chapters/08-connective-tissue.md, research/theses/strength-and-mobility/notes/connective-tissue.md]
-checked: {date: 2026-11-24, by: "verification pass", notes: "Ch8 verification: Full text (PMC5396190) available; direction and the 2 m/s accelerometry finding confirmed. The +11.4%/+9.2% T2 figures could not be located in the XML text (likely in figures/tables); not re-verified. | Prior check: chapter 8 literature researcher"}
+checked: {date: 2026-11-24, by: "verification pass", notes: "Spinal Tap's belavy-2017 (sources.yml) is this record: same DOI; licence added from it 2026-12-07 (Sci Rep, CC BY 4.0), and Spinal Tap citations need this id (step E3). | Ch8 verification: Full text (PMC5396190) available; direction and the 2 m/s accelerometry finding confirmed. The +11.4%/+9.2% T2 figures could not be located in the XML text (likely in figures/tables); not re-verified. | Prior check: chapter 8 literature researcher"}

@@ -1,0 +1,22 @@
+id: biomechanics-human-movement
+title: "Biomechanics of Human Movement"
+authors: [BCcampus open textbook contributors]
+year: 2020
+venue: "BCcampus Pressbooks (adapted from OpenStax College Physics)"
+doi: null
+pmid: null
+url: https://pressbooks.bccampus.ca/humanbiomechanics/
+design: textbook
+population: "Not a study: introductory biomechanics textbook"
+sample: {studies: null, participants: null}
+read_level: secondary
+licence: {spdx: CC-BY-4.0, reuse: copy}
+findings:
+  - claim: "Reference for basic mechanics: a moment (torque) is force times the perpendicular moment arm, and joint loads in vivo are estimated with inverse-dynamics models rather than measured."
+    effect: "Textbook mechanics; no effect size"
+    grade: convention
+limitations:
+  - "Introductory textbook. Authors and licence could not be re-read in this run (the site returned a bot check); carried over from sources.yml."
+topics: [biomechanics/spinal-load]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml (tier A). Book page blocked by a bot check on 2026-12-07; authors, year and licence unconfirmed. Finding records how Spinal Tap uses it (moment arms; estimated spinal loads)."}

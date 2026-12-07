@@ -1,0 +1,24 @@
+id: jospt-2021-lbp-cpg
+title: "Interventions for the Management of Acute and Chronic Low Back Pain: Revision 2021"
+authors: [George SZ, Fritz JM, Silfies SP, Schneider MJ, Beneciuk JM, Lentz TA, Gilliam JR, Hendren S, Norman KS]
+year: 2021
+venue: "J Orthop Sports Phys Ther 51(11):CPG1-CPG60"
+doi: "10.2519/jospt.2021.0304"
+pmid: "34719942"
+url: https://pubmed.ncbi.nlm.nih.gov/34719942/
+design: guideline
+population: "Adults with acute, subacute or chronic low back pain treated by physical therapists or in care settings that include them"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: "publisher: free author manuscript in PMC (PMC10508241), no open licence", reuse: summarise}
+findings:
+  - claim: "The 2021 revision of the US physical therapy (AOPT/APTA) guideline makes recommendations on non-pharmacological treatments for acute and chronic low back pain, updating the 2012 guideline from new evidence."
+    effect: "Scope only in the abstract; recommendation grades are in the full text"
+    grade: convention
+    caveats: "Spinal Tap's evidence card says trunk strengthening and endurance exercise carries a Grade A recommendation for chronic LBP. That grade was not re-read in this run and is checked when the card is mapped (step E2)."
+limitations:
+  - "Written for physical therapists in the United States; recommendation grades are the panel's, from its own strength-of-evidence scheme, not GRADE certainty."
+  - "Only the abstract was read in this run; the full text (PMC10508241) was not retrievable."
+topics: [low-back-pain/guidelines]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml. Metadata and abstract from PubMed 34719942. Europe PMC full text request failed (HTTP 500)."}

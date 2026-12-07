@@ -1,0 +1,26 @@
+id: brinjikji-2015-meta
+title: "MRI Findings of Disc Degeneration are More Prevalent in Adults with Low Back Pain than in Asymptomatic Controls: A Systematic Review and Meta-Analysis"
+authors: [Brinjikji W, Diehn FE, Jarvik JG, Carr CM, Kallmes DF, Murad MH, Luetmer PH]
+year: 2015
+venue: "AJNR Am J Neuroradiol 36(12):2394-2399"
+doi: "10.3174/ajnr.A4498"
+pmid: "26359154"
+url: https://pubmed.ncbi.nlm.nih.gov/26359154/
+design: meta-analysis
+population: "Adults aged 50 or younger with and without self-reported low back pain, with lumbar MRI"
+sample: {studies: 14, participants: 3097}
+read_level: abstract
+licence: {spdx: "publisher: free to read (bronze OA; author manuscript PMC7964277), no open licence", reuse: summarise}
+findings:
+  - claim: "In adults aged 50 or younger, several MRI findings are more common in people with low back pain than in people without."
+    effect: "OR disc bulge 7.54 (95% CI 1.28-44.56); spondylolysis 5.06 (1.65-15.53); disc extrusion 4.38 (1.98-9.68); Modic 1 4.01 (1.10-14.55); protrusion 2.65 (1.52-4.62); disc degeneration 2.24 (1.21-4.15)"
+    grade: promising
+    caveats: "Wide confidence intervals; an association in groups does not show that a finding causes a given person's pain."
+  - claim: "Any Modic change, central canal stenosis, high-intensity zone, annular fissure and spondylolisthesis were not significantly associated with low back pain."
+    effect: "e.g. annular fissure OR 1.79 (0.97-3.31); spondylolisthesis OR 1.59 (0.78-3.24)"
+    grade: speculative
+limitations:
+  - "Case-control comparisons across 14 studies; symptomatic groups included radicular symptoms; imprecise estimates."
+topics: [low-back-pain/imaging]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 26359154."}

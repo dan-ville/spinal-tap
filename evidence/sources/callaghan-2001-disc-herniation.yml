@@ -1,0 +1,23 @@
+id: callaghan-2001-disc-herniation
+title: "Intervertebral disc herniation: studies on a porcine model exposed to highly repetitive flexion/extension motion with compressive force"
+authors: [Callaghan JP, McGill SM]
+year: 2001
+venue: "Clin Biomech (Bristol) 16(1):28-37"
+doi: "10.1016/S0268-0033(00)00063-2"
+pmid: "11114441"
+url: https://pubmed.ncbi.nlm.nih.gov/11114441/
+design: mechanistic
+population: "In-vitro porcine cervical motion segments (C3-C4), young and non-degenerated"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: "publisher: abstract free, full text paywalled", reuse: link}
+findings:
+  - claim: "Highly repetitive flexion-extension under modest compression produced posterior and posterolateral disc herniation in young porcine motion segments; higher compression made injuries more frequent and severe."
+    effect: "Up to 86 400 bending cycles at 1 Hz; counts per load level not in the abstract"
+    grade: speculative
+    caveats: "Pig cervical spines with no muscles, adaptation or recovery between cycles; the cycle counts far exceed any training session. Mechanism only, not a rule for lifting."
+limitations:
+  - "Animal tissue in vitro; specimen numbers not given in the abstract."
+topics: [biomechanics/disc-injury]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E1", notes: "Replaces Spinal Tap's callaghan-mcgill (id now follows first author and year; Spinal Tap citations need the new id, step E3). DOI and PMID confirmed in PubMed. Abstract read."}

@@ -1,0 +1,23 @@
+id: steele-2014-lumbar-extension
+title: "A reappraisal of the deconditioning hypothesis in low back pain: review of evidence from a triumvirate of research methods on specific lumbar extensor deconditioning"
+authors: [Steele J, Bruce-Low S, Smith D]
+year: 2014
+venue: "Curr Med Res Opin 30(5):865-911"
+doi: "10.1185/03007995.2013.875465"
+pmid: "24328452"
+url: https://pubmed.ncbi.nlm.nih.gov/24328452/
+design: narrative-review
+population: "Cross-sectional and prospective studies of isolated lumbar extensor strength, imaging and EMG fatigue in people with and without low back pain"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: "publisher: paywalled; submitted version on Figshare under CC BY (OpenAlex)", reuse: link}
+findings:
+  - claim: "Low back pain is associated with weaker, less enduring, atrophied and more fatigable lumbar extensors, and prospective studies suggest such deconditioning may predict back injury and pain."
+    effect: "Narrative; no pooled estimate"
+    grade: contested
+    caveats: "Snowball-search narrative review by authors who research isolated lumbar extension; causation is not shown."
+limitations:
+  - "Not a systematic review; literature to December 2012."
+topics: [low-back-pain/exercise]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 24328452."}

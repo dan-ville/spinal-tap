@@ -1,0 +1,27 @@
+id: owen-2020-bjsm-nma
+title: "Which specific modes of exercise training are most effective for treating low back pain? Network meta-analysis"
+authors: [Owen PJ, Miller CT, Mundell NL, Verswijveren SJJM, Tagliaferri SD, Brisby H, Bowe SJ, Belavy DL]
+year: 2020
+venue: "Br J Sports Med 54(21):1279-1287"
+doi: "10.1136/bjsports-2019-100886"
+pmid: "31666220"
+url: https://pubmed.ncbi.nlm.nih.gov/31666220/
+design: meta-analysis
+population: "Adults with non-specific chronic low back pain in randomised trials of exercise training"
+sample: {studies: 89, participants: 5578}
+read_level: abstract
+licence: {spdx: CC-BY-NC-4.0, reuse: summarise}
+findings:
+  - claim: "Against true control, Pilates ranked best for pain, resistance and stabilisation/motor-control training for physical function, and resistance and aerobic training for mental health."
+    effect: "Pain, Pilates SMD -1.86 (95% CI -2.54 to -1.19); function, resistance -1.14 (-1.71 to -0.56), stabilisation/motor control -1.13 (-1.53 to -0.74); mental health, resistance -1.26 (-2.10 to -0.41), aerobic -1.18 (-2.20 to -0.15)"
+    grade: promising
+    certainty: low
+    caveats: "The authors rate the synthesised evidence low quality by GRADE; heterogeneity and few low-risk-of-bias trials. Rankings between modes overlap."
+  - claim: "Stretching and McKenzie exercise did not differ from true control for pain or function."
+    effect: "p > 0.095; SUCRA < 40%"
+    grade: speculative
+limitations:
+  - "Network meta-analysis of mostly small trials with high risk of bias; NMA had 70 trials for pain and 63 for function, only 4 for trunk strength."
+topics: [low-back-pain/exercise]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 31666220; GRADE rating (low) is the authors' own, so it is recorded as certainty. Licence CC BY-NC per OpenAlex."}

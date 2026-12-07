@@ -1,0 +1,22 @@
+id: grays-1918
+title: "Anatomy of the Human Body, 20th edition (Gray's Anatomy)"
+authors: [Gray H, Lewis WH]
+year: 1918
+venue: "Lea & Febiger, Philadelphia; plates by Henry Vandyke Carter, reproduced on Wikimedia Commons"
+doi: null
+pmid: null
+url: https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates
+design: textbook
+population: "Not a study: classic descriptive anatomy text and its engraved plates"
+sample: {studies: null, participants: null}
+read_level: secondary
+licence: {spdx: public-domain, reuse: copy}
+findings:
+  - claim: "Reference for gross anatomy of the vertebrae, facet joints, ligaments and hip and trunk muscles, and source of public-domain plates."
+    effect: "Descriptive anatomy; no effect size"
+    grade: convention
+limitations:
+  - "1918 text: terminology and some details are out of date; check names against Terminologia Anatomica and a current text before relying on them."
+topics: [anatomy/spine]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml (tier A). The 20th edition (1918) was edited by Warren H. Lewis; plates by H. V. Carter. Public-domain status is the 1918 US publication date. Text not re-read in this run."}

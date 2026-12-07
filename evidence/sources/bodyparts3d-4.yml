@@ -1,0 +1,23 @@
+id: bodyparts3d-4
+title: "BodyParts3D 4.0"
+authors: [Database Center for Life Science (DBCLS)]
+year: 2013
+venue: "Database Center for Life Science, Japan"
+doi: null
+pmid: null
+url: https://lifesciencedb.jp/bp3d/
+design: dataset
+population: "Not a study: 3D polygon models of one adult male reference anatomy, mapped to anatomical concepts"
+sample: {studies: null, participants: null}
+read_level: secondary
+licence: {spdx: CC-BY-4.0, reuse: copy}
+findings:
+  - claim: "Source of the 3D anatomical meshes in Spinal Tap's atlas (via the human-atlas fork)."
+    effect: "3D models; no effect size"
+    grade: convention
+    caveats: "One adult male reference body; does not show variation between people."
+limitations:
+  - "One reference anatomy; meshes were simplified and compressed by the human-atlas project."
+topics: [anatomy/spine]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml (tier A) and apps/spinal-tap/ATTRIBUTION.md. The licence (CC BY 4.0) is as ATTRIBUTION.md states; the BodyParts3D page fetched on 2026-12-07 did not show a licence statement, so it was not re-confirmed. Cited in ATTRIBUTION.md, not in articles."}

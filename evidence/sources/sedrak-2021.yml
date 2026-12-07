@@ -1,0 +1,23 @@
+id: sedrak-2021
+title: "Return to Play After Symptomatic Lumbar Disc Herniation in Elite Athletes: A Systematic Review and Meta-analysis of Operative Versus Nonoperative Treatment"
+authors: [Sedrak P, Shahbaz M, Gohal C, Madden K, Aleem I, Khan M]
+year: 2021
+venue: "Sports Health 13(5):446-453"
+doi: "10.1177/1941738121991782"
+pmid: "33563131"
+url: https://pubmed.ncbi.nlm.nih.gov/33563131/
+design: meta-analysis
+population: "Elite athletes with symptomatic lumbar disc herniation, treated with discectomy or nonoperatively"
+sample: {studies: 20, participants: 1107}
+read_level: abstract
+licence: {spdx: CC-BY-NC-ND-4.0, reuse: summarise}
+findings:
+  - claim: "Elite athletes returned to play at similar rates after surgery or nonoperative treatment of a lumbar disc herniation, and surgery did not return them faster."
+    effect: "RTP 83.0% (663/799) surgical vs 81.5% (251/308) nonoperative; OR 1.39 (95% CI 0.58-3.34), I2 71%; mean time to RTP 5.19 vs 4.11 months"
+    grade: promising
+    caveats: "Level 4 evidence (case series and cohorts); the groups were not randomised and differ in severity."
+limitations:
+  - "No randomised trials; treatment choice confounded by severity; elite athletes only."
+topics: [low-back-pain/return-to-sport]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 33563131; participants = 799 + 308. Licence CC BY-NC-ND per OpenAlex."}
