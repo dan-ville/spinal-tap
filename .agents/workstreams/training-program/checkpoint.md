@@ -17,7 +17,7 @@ there when a session needs it; write only method and structure here.
 The owner set Dec 7, 2026 as day zero for the rehab. Everything logged before it, including the Hevy
 import, is not a measure of where the owner is now: the gaps in that log are periods of training
 without logging, not breaks from training. Do not use pre-Dec 7 entries for loads, findings, progress,
-the spike guard or comparisons. Only sessions, holds, mornings and bodyweight logged from Dec 7 count.
+the spike guard or comparisons. Only sessions, holds and mornings logged from Dec 7 count.
 
 ## Goal
 
@@ -88,8 +88,13 @@ retested.
 - **Starting loads:** the working loads found in the baseline week. Progression and the spike guard
   count from there.
 - **Phase 1 exit gates** (`gates.yml`): the McGill ratios (flexor:extensor < 1.0, side bridge:extensor
-  about 0.75, left and right within 5%), 4 weeks with no bad verdict, a pain-free RDL at 1.0× bodyweight
-  × 8, and a suitcase carry at 0.5× bodyweight for 30 m. The bodyweight gates need a logged bodyweight.
+  about 0.75, left and right within 5%), 4 weeks with no bad verdict, and two gates that replace the
+  plan's bodyweight multiples: full range back (RDL, trap-bar pull and squat at full block range, no
+  ladder rung in use) and up from baseline (those three and the suitcase carry each up at least two
+  steps since the baseline week, at RPE ≤ 7, pain-free).
+- **No bodyweight anywhere.** The owner rejected bodyweight-based targets: loads come from what they
+  lift. The morning log is four lines (stiffness, below the glute, sleep, stress), not the plan's five.
+  Protein is given per lb on the page; the owner applies it themselves.
 
 ## openGym state
 
@@ -130,9 +135,9 @@ Saturday change to "Upper Body 45" (`mrmx9ol6dpi7wu`) needs `update_routine`. Ex
 
 - Nothing runs below the glute.
 - All the equipment is available: trap bar, seated leg curl, cable stack. No swaps needed.
-- Asked why bodyweight matters. It is used only for two Phase 1 gates (RDL 1.0× bodyweight × 8,
-  suitcase carry 0.5× bodyweight for 30 m) and the Phase 2 strength gates, all tagged `proposed`, plus
-  the protein dose in g/kg. No daily rule reads it. Undecided: weigh in once, or replace those gates.
+- No bodyweight. The owner has never trained to bodyweight-based targets and does not want them; the
+  two Phase 1 bodyweight gates were replaced as above. Phase 2 targets (the plan's 1.5× bodyweight
+  squat and deadlift) must also be written from the owner's own numbers at the block review.
 
 ## Next steps
 
