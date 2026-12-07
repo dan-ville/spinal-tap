@@ -46,11 +46,23 @@ the thesis default until Phase 2.
 
 ## The program (Phase 0, then a Phase 1 block)
 
-**Phase 0, Dec 7–20.** Upper days unchanged. Start the five-line morning log, take the McGill battery
-once, film the lifts, and do a written red-flag screen. Exit when 14 check-ins are logged.
+**Phase 0, baseline week, Dec 7–13.** The owner chose one week instead of the plan's two, to find
+baselines and build from there.
 
-**Phase 1 block, Dec 21 – Jan 24.** Four loading weeks, a deload Jan 18–24 (half the sets, same loads),
-and a block review on Sun Jan 24 with the McGill holds retested.
+- Mon 7: red-flag screen, McGill battery, position tests, start the morning log.
+- Tue 8 and Sat 12: Upper A and Upper B, working up to a logged top set at 1–2 RIR.
+- Wed 9 and Fri 11: Lower A and Lower B as load-finding sessions, filming the RDL, trap-bar pull and
+  squat.
+- Sun 13: baseline review.
+
+Load-finding: work up in small jumps and stop at the first set that reads RPE 6 at the bottom of the
+range. That is the working load; do one more set there. Axial lifts never pass RPE 7. A bad morning
+after a lower session starts that lift one rung down its ladder in week 1. Exit: seven mornings logged
+and a working load for every lift.
+
+**Phase 1 block, Dec 14 – Jan 17.** Four loading weeks starting at the baseline loads, a deload
+Jan 11–17 (half the sets, same loads), and a block review on Sun Jan 17 with the McGill holds
+retested.
 
 | Day | Session |
 |---|---|
@@ -73,9 +85,8 @@ and a block review on Sun Jan 24 with the McGill holds retested.
   - Trap bar: 6-inch blocks → high handles → −10%.
   - Back squat: box → front squat, then goblet → −10%.
   - Carries: −10 m → −10 lb.
-- **Starting loads:** found in week 1, not taken from old numbers. Work up through warm-ups and take
-  the first weight that reads RPE 6 at the bottom of the range. Progression and the spike guard count
-  from there.
+- **Starting loads:** the working loads found in the baseline week. Progression and the spike guard
+  count from there.
 - **Phase 1 exit gates** (`gates.yml`): the McGill ratios (flexor:extensor < 1.0, side bridge:extensor
   about 0.75, left and right within 5%), 4 weeks with no bad verdict, a pain-free RDL at 1.0× bodyweight
   × 8, and a suitcase carry at 0.5× bodyweight for 30 m. The bodyweight gates need a logged bodyweight.
@@ -115,17 +126,19 @@ Saturday change to "Upper Body 45" (`mrmx9ol6dpi7wu`) needs `update_routine`. Ex
 | Bird dog | `1241` |
 | Walking | `2258` |
 
-## Open questions for the owner
+## Owner's answers (Dec 7)
 
-1. Does anything run below the glute now?
-2. Equipment: is there a trap bar, a seated leg-curl machine and a cable stack?
-3. Bodyweight, to set the gate numbers.
+- Nothing runs below the glute.
+- All the equipment is available: trap bar, seated leg curl, cable stack. No swaps needed.
+- Asked why bodyweight matters. It is used only for two Phase 1 gates (RDL 1.0× bodyweight × 8,
+  suitcase carry 0.5× bodyweight for 30 m) and the Phase 2 strength gates, all tagged `proposed`, plus
+  the protein dose in g/kg. No daily rule reads it. Undecided: weigh in once, or replace those gates.
 
 ## Next steps
 
-1. Get the answers. Then re-run the Lower B dry run with the back squat, show the previews, and save
-   the routines only after the owner agrees.
+1. Re-run the Lower B dry run with the back squat, show the previews, and save the routines only after
+   the owner agrees, ideally before the first load-finding session on Wed Dec 9.
 2. Update the page if the answers change the plan, for example a radicular history or a different
    equipment set.
-3. Around Jan 24, run the block review: read the verdicts, retest the McGill holds, check the gates,
+3. On Sun Jan 17, run the block review: read the verdicts, retest the McGill holds, check the gates,
    and write block 2.
