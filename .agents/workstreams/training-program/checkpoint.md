@@ -12,6 +12,13 @@ of sessions, estimated maxes, bodyweight, symptoms or findings drawn from them, 
 page source or chart data. That data stays in openGym and in the private program page. Read it from
 there when a session needs it; write only method and structure here.
 
+## Day zero: Dec 7, 2026
+
+The owner set Dec 7, 2026 as day zero for the rehab. Everything logged before it, including the Hevy
+import, is not a measure of where the owner is now: the gaps in that log are periods of training
+without logging, not breaks from training. Do not use pre-Dec 7 entries for loads, findings, progress,
+the spike guard or comparisons. Only sessions, holds, mornings and bodyweight logged from Dec 7 count.
+
 ## Goal
 
 A training program for the owner that rehabilitates the lower back and builds strength and mobility,
@@ -22,7 +29,7 @@ the owner's openGym tracker.
 
 | What | Where |
 |---|---|
-| The program, as a page | Private claude.ai artifact: https://claude.ai/artifact/3SDLQoJihpBmJG6223gxRz (slug `13b7791b-6c04-46db-ae72-ad5ece1bf7fd`). It holds the full program, the history chart and the findings. Change it with `read_artifact` then `edit_version`; its source is not kept in the repo. |
+| The program, as a page | Private claude.ai artifact: https://claude.ai/artifact/3SDLQoJihpBmJG6223gxRz (slug `13b7791b-6c04-46db-ae72-ad5ece1bf7fd`). It holds the full program. Change it with `read_artifact` then `edit_version`; its source is not kept in the repo. |
 | Training data | The owner's openGym profile (unit: lb), through the openGym connector: `list_workouts`, `estimate_1rm`, `muscle_balance`, `get_bodyweight`. |
 | Method sources | `apps/spinal-tap/src/pages/plan.mdx`, `apps/spinal-tap/src/data/gates.yml`, `apps/spinal-tap/src/content/articles/self-coaching/writing-your-first-block.mdx`, `research/theses/strength-and-mobility/chapters/12-synthesis.md` |
 
@@ -36,10 +43,6 @@ stretching routine, held stretching only where a tested position falls short, co
 from heavy lifting, protein of 1.6–2.2 g/kg, creatine of 3–5 g a day, and no routine cold-water
 immersion. Where the two conflict, the back's rules win during Phase 1: lower-body volume stays under
 the thesis default until Phase 2.
-
-The owner's log shaped some choices: the spike guard and the RPE 7 cap on axial lifts, the extra upper-back,
-side-delt and anti-rotation work, and conservative starting loads after a long break. The findings
-themselves are on the private page, not here.
 
 ## The program (Phase 0, then a Phase 1 block)
 
@@ -63,15 +66,16 @@ and a block review on Sun Jan 24 with the McGill holds retested.
 - **Progression:** double progression. RDL and squat +5 lb at the top of the range; trap bar +10 lb
   after two sessions at RPE ≤ 7; carries +10 m a week up to 40 m, then +10 lb.
 - **Spike guard:** no session more than one step above the heaviest set of that lift in the trailing
-  30 days.
+  30 days, counting only sets logged from Dec 7.
 - **No back-off sets past the RPE 7 cap** on axial lifts.
 - **Ladders:**
   - RDL: mid-shin → dumbbells at the sides → −10%.
   - Trap bar: 6-inch blocks → high handles → −10%.
   - Back squat: box → front squat, then goblet → −10%.
   - Carries: −10 m → −10 lb.
-- **Starting loads:** whatever reads RPE 6 at the bottom of the range in week 1. After a long break,
-  tendon stiffness has likely detrained (thesis chapter 8). The week-1 guesses are on the page.
+- **Starting loads:** found in week 1, not taken from old numbers. Work up through warm-ups and take
+  the first weight that reads RPE 6 at the bottom of the range. Progression and the spike guard count
+  from there.
 - **Phase 1 exit gates** (`gates.yml`): the McGill ratios (flexor:extensor < 1.0, side bridge:extensor
   about 0.75, left and right within 5%), 4 weeks with no bad verdict, a pain-free RDL at 1.0× bodyweight
   × 8, and a suitcase carry at 0.5× bodyweight for 30 m. The bodyweight gates need a logged bodyweight.
@@ -113,10 +117,9 @@ Saturday change to "Upper Body 45" (`mrmx9ol6dpi7wu`) needs `update_routine`. Ex
 
 ## Open questions for the owner
 
-The questions, with the log details behind them, are on the program page. In short: what lay behind
-the past drops in the log and the earlier rehab, whether anything runs below the glute now, which
-equipment is available (trap bar, seated leg curl, cable stack), whether uneven single-leg RDL loading
-was deliberate, and bodyweight.
+1. Does anything run below the glute now?
+2. Equipment: is there a trap bar, a seated leg-curl machine and a cable stack?
+3. Bodyweight, to set the gate numbers.
 
 ## Next steps
 
