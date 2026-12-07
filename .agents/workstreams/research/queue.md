@@ -48,7 +48,7 @@ a step is done only when `main`'s copy of this table says `done`.
 |---|---|---|---|---|---|
 | E1 | Extend the record format (`licence`, new `design` values, `findings[].certainty`) in `@freeweights/evidence`, with tests. Create or extend records for Spinal Tap sources 1–25 of `apps/spinal-tap/src/content/sources/sources.yml`. | #8 | | ci | done |
 | E2 | Records for sources 26–51. Map the 24 evidence cards (`apps/spinal-tap/src/content/evidence/`) onto their records' findings, converting Spinal Tap's own certainty judgements to grades and noting it in `checked`. | #8 | E1 | ci | done |
-| E3 | Spinal Tap joins the npm workspace; `<Source>` and `<Evidence>` read through `@freeweights/evidence`; remove `sources.yml`, the evidence-card collection and `check-sources.mjs`. The site must build with no visible change except citation links, and the Vercel preview must pass. Close #8. | #8 | E2 | ci | todo |
+| E3 | Spinal Tap joins the npm workspace; `<Source>` and `<Evidence>` read through `@freeweights/evidence`; remove `sources.yml`, the evidence-card collection and `check-sources.mjs`. The site must build with no visible change except citation links, and the Vercel preview must pass. Close #8. | #8 | E2 | ci | in progress (progress: claimed 2026-12-07) |
 | X1 | Read the 14 published corrections and update records where a correction changes a number or claim used (issue #12, item 1). | #12 | | ci | todo |
 | X2 | Find DOIs for the 8 records without one and re-check `kong-2025-sleep-deprivation` (issue #12, item 2). | #12 | | ci | todo |
 | M1 | Focused literature pass on GRADE and its adaptations for exercise and sports science, and PRISMA-style reporting for non-Cochrane reviews. Notes and evidence records under `research/method/`. | #6 | | ci | todo |
