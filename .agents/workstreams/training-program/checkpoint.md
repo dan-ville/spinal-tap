@@ -1,6 +1,11 @@
 # Workstream checkpoint: owner's training program
 
-**Updated:** 2026-12-07, end of the session that built the first block.
+**Updated:** 2026-12-07.
+
+> **Paused (2026-12-07).** The owner wants the research finished before their program is built. Nothing
+> below is in use, including the baseline week. The [research queue](../research/queue.md) runs first;
+> its last step hands back here. The program is then rebuilt from the finished research, with the owner,
+> keeping the owner's decisions recorded below (day zero, no bodyweight, no personal data in the repo).
 **Read first:** this file, then the program page (link below).
 This workstream applies the repository's research to the owner's own training. It is personal and
 separate from the [Free Weights](../free-weights/checkpoint.md) build-out.
