@@ -1,0 +1,22 @@
+id: radiopaedia
+title: "Radiopaedia"
+authors: ["Radiopaedia contributors"]
+year: 2026
+venue: "radiopaedia.org"
+doi: null
+pmid: null
+url: https://radiopaedia.org/
+design: media
+population: "Not a study: a collaborative radiology reference with example cases"
+sample: {studies: null, participants: null}
+read_level: secondary
+licence: {spdx: "CC-BY-NC-SA-3.0", reuse: summarise}
+findings:
+  - claim: "Source of the shared disc-herniation nomenclature (bulge, protrusion, extrusion, sequestration) and its definitions."
+    effect: "Nomenclature; no effect size"
+    grade: convention
+limitations:
+  - "NonCommercial ShareAlike licence is not compatible with Spinal Tap's CC BY-SA prose: summarise and link, do not adapt."
+topics: [anatomy/imaging]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E2", notes: "Migrated from Spinal Tap sources.yml (tier C). Site not re-read in this run; licence as sources.yml stated. Cited in pathology/bulge-protrusion-extrusion and pathology/natural-history-and-resorption."}

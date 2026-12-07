@@ -16,9 +16,13 @@ findings:
     effect: "Scope only in the abstract; recommendation grades are in the full text"
     grade: convention
     caveats: "Spinal Tap's evidence card says trunk strengthening and endurance exercise carries a Grade A recommendation for chronic LBP. That grade was not re-read in this run and is checked when the card is mapped (step E2)."
+  - claim: "For chronic low back pain, clinicians should use exercise training that targets trunk muscle strengthening and endurance (Grade A recommendation)."
+    effect: "Grade A recommendation, as stated in Spinal Tap's card; guideline text not re-read"
+    grade: promising
+    caveats: "Grades reflect the consistency and quality of trials, not the size of effect; between-exercise-mode differences in trials are generally small. Recommendations are for the physical therapy setting and do not define dose or specific exercises."
 limitations:
   - "Written for physical therapists in the United States; recommendation grades are the panel's, from its own strength-of-evidence scheme, not GRADE certainty."
   - "Only the abstract was read in this run; the full text (PMC10508241) was not retrievable."
 topics: [low-back-pain/guidelines]
 cited_in: []
-checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml. Metadata and abstract from PubMed 34719942. Europe PMC full text request failed (HTTP 500)."}
+checked: {date: 2026-12-07, by: "research runs E1 and E2", notes: "Migrated from Spinal Tap sources.yml. Metadata and abstract from PubMed 34719942. Europe PMC full text request failed (HTTP 500). E2: evidence card jospt-2021-lbp-cpg maps to finding 1; card certainty 'high' was Spinal Tap's reading of the guideline's Grade A recommendation, which is a strength of recommendation, not a GRADE certainty, so no certainty is recorded. The card's claim is a new finding graded 'promising' until the guideline text is read."}

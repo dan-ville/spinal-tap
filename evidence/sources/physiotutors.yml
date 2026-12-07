@@ -1,0 +1,22 @@
+id: physiotutors
+title: "Physiotutors (YouTube)"
+authors: ["Physiotutors"]
+year: 2026
+venue: "physiotutors.com"
+doi: null
+pmid: null
+url: https://www.physiotutors.com/
+design: media
+population: "Not a study: clinical-examination teaching videos"
+sample: {studies: null, participants: null}
+read_level: secondary
+licence: {spdx: "publisher: free to view, all rights reserved", reuse: summarise}
+findings:
+  - claim: "Video demonstrations of clinical tests and examination technique, listed for further reading."
+    effect: "Teaching videos; no effect size"
+    grade: convention
+limitations:
+  - "Commercial education company."
+topics: [reference/clinical]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E2", notes: "Migrated from Spinal Tap sources.yml (tier C). Site not re-read in this run; licence as sources.yml stated. Listed in Spinal Tap's further-reading registry; not cited by any article on 2026-12-07."}

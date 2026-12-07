@@ -1,0 +1,32 @@
+id: furlan-2015-cochrane-massage
+title: "Massage for low-back pain"
+authors: [Furlan AD, Giraldo M, Baskwill A, Irvin E, Imamura M]
+year: 2015
+venue: "Cochrane Database Syst Rev 2015(9):CD001929"
+doi: "10.1002/14651858.CD001929.pub3"
+pmid: "26329399"
+url: https://pubmed.ncbi.nlm.nih.gov/26329399/
+design: systematic-review
+population: "Adults with acute, sub-acute or chronic non-specific low back pain in RCTs of massage"
+sample: {studies: 25, participants: 3096}
+read_level: abstract
+licence: {spdx: "Cochrane: abstract free, full text all rights reserved (free copy in PMC8734598)", reuse: summarise}
+findings:
+  - claim: "For sub-acute and chronic low back pain, massage improved pain and function more than inactive controls in the short term but not in the long term."
+    effect: "Pain SMD -0.75 (95% CI -0.90 to -0.60; 7 studies, 761 participants); function SMD -0.72 (-1.05 to -0.39; 6 studies, 725)"
+    grade: speculative
+    certainty: low
+    caveats: "The review rated its evidence low to very low overall; the abstract does not give a rating per comparison."
+  - claim: "Compared with active treatments, massage was better for pain in the short and long term but not for function."
+    effect: "Pain short term SMD -0.37 (-0.62 to -0.13; 12 studies, 964); long term SMD -0.40 (-0.80 to -0.01; 5 studies, 757)"
+    grade: speculative
+    certainty: low
+  - claim: "Adverse events were minor, most often increased pain; no serious adverse events were reported."
+    effect: "Increased pain in 1.5% to 25% of participants"
+    grade: promising
+limitations:
+  - "Evidence low to very low quality, downgraded for risk of bias and imprecision. Authors: 'very little confidence that massage is an effective treatment for LBP.' Search to August 2014."
+  - "Spinal Tap's passive-therapies article says massage had 'little effect on function'; the review found short-term function gains against inactive controls (SMD -0.72) but none against active treatments."
+topics: [low-back-pain/passive-therapy]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E2", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 26329399. The review reports certainty as a range (low to very low) without one per outcome; findings carry the upper bound, 'low'."}

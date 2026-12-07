@@ -1,0 +1,23 @@
+id: statpearls
+title: "StatPearls"
+authors: ["StatPearls Publishing contributors"]
+year: 2026
+venue: "NCBI Bookshelf (StatPearls Publishing)"
+doi: null
+pmid: null
+url: https://www.ncbi.nlm.nih.gov/books/NBK430685/
+design: textbook
+population: "Not a study: peer-reviewed clinical reference chapters"
+sample: {studies: null, participants: null}
+read_level: secondary
+licence: {spdx: "CC-BY-NC-ND-4.0", reuse: link}
+findings:
+  - claim: "Clinical reference for disc herniation and lumbar radiculopathy: common levels (L4/5, L5/S1) and the root-by-root motor, sensory and reflex signs (L4 knee reflex and dorsiflexion; L5 big-toe extension and eversion; S1 ankle reflex and plantar flexion)."
+    effect: "Clinical reference; no effect size"
+    grade: convention
+limitations:
+  - "NoDerivatives licence: link and summarise, never adapt."
+  - "The registry URL points to the whole book, not the chapters Spinal Tap draws on."
+topics: [anatomy/clinical]
+cited_in: []
+checked: {date: 2026-12-07, by: "research run E2", notes: "Migrated from Spinal Tap sources.yml (tier C). Site not re-read in this run; licence as sources.yml stated. Cited in pathology/radiculopathy and pathology/red-flags."}

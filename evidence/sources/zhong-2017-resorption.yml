@@ -20,4 +20,4 @@ limitations:
   - "11 cohort studies, no RCTs; selection of patients who get repeat imaging; the reported confidence intervals are internally inconsistent."
 topics: [low-back-pain/disc-herniation]
 cited_in: []
-checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 28072796. No DOI in PubMed; X2 (find missing DOIs) may cover it."}
+checked: {date: 2026-12-07, by: "research runs E1 and E2", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 28072796. No DOI in PubMed; X2 (find missing DOIs) may cover it. E2: evidence card zhong-2017-resorption maps to finding 0; card certainty 'moderate' was Spinal Tap's own judgement; grade 'promising' kept. The card gives the CI as about 51% to 80%; the abstract prints 51% to 69%."}

@@ -15,6 +15,7 @@ findings:
   - claim: "Low back pain is the leading cause of disability worldwide; years lived with disability from it rose by 54% between 1990 and 2015, mainly through population growth and ageing."
     effect: "YLDs +54%, 1990-2015"
     grade: established
+    caveats: "A narrative series and position piece, not a quantitative synthesis; its estimates of burden and of care discordance draw on heterogeneous data and expert consensus. It gives no exercise dose or programme guidance. The full text is free only with registration."
   - claim: "For nearly all people with low back pain no specific nociceptive cause can be identified; only a small proportion have a well-understood pathological cause such as fracture, malignancy or infection."
     effect: "Proportion not given in the abstract"
     grade: established
@@ -26,4 +27,4 @@ limitations:
   - "Narrative review, not a systematic review."
 topics: [low-back-pain/epidemiology]
 cited_in: []
-checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml, which described the whole series under this paper's DOI. Abstract read from PubMed 29573870. Grades provisional until the M2 rubric."}
+checked: {date: 2026-12-07, by: "research runs E1 and E2", notes: "Migrated from Spinal Tap sources.yml, which described the whole series under this paper's DOI. Abstract read from PubMed 29573870. Grades provisional until the M2 rubric. E2: evidence card lancet-2018-lbp-series maps to finding 0; card certainty 'moderate' was Spinal Tap's own judgement; grade 'established' kept. The card's care-discordance half maps to foster-2018-lbp-treatment finding 1."}
