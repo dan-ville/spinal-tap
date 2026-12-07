@@ -18,5 +18,5 @@ findings:
 limitations:
   - "Most of this project's chapter claims rest on narrative synthesis of several reviews, so this is the closest GRADE fit."
 topics: [methods/grading]
-cited_in: [research/method/notes.md]
+cited_in: [research/METHODS.md, research/method/notes.md]
 checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

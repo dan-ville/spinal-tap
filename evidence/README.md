@@ -43,6 +43,8 @@ that number was read. `topics` use `<area>/<subtopic>` slugs so the web app can 
   text and figures may be adapted, with attribution), `summarise` (free to read: summarise, cite and
   link, never copy) or `link` (paywalled or terms unconfirmed: link and annotate only). It replaces
   Spinal Tap's tiers A, B and C. Leave it out when nobody has checked.
+- **`findings[].grade`** is set by the rubric in [`research/METHODS.md`](../research/METHODS.md#the-grading-rubric),
+  which also says how to read sources (`read_level`) and verify their numbers.
 - **`findings[].certainty`** is GRADE certainty **only when the source itself reports it**, as a
   guideline or Cochrane review does. `grade` is always this project's own verdict; a certainty this
   project worked out itself is a `grade`, never a `certainty`.

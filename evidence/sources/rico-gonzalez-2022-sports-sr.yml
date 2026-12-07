@@ -18,5 +18,5 @@ findings:
     caveats: "Not a consensus process; PERSiST is the broader, expert-built guidance."
 limitations: []
 topics: [methods/reporting]
-cited_in: [research/method/notes.md]
+cited_in: [research/METHODS.md, research/method/notes.md]
 checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

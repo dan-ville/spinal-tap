@@ -18,5 +18,5 @@ findings:
     caveats: "Pre-post effect sizes include non-training change; the tails suggest SMDpre is often overestimated."
 limitations: []
 topics: [methods/statistics, methods/grading]
-cited_in: [research/method/notes.md]
+cited_in: [research/METHODS.md, research/method/notes.md]
 checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; Thresholds themselves are in the full text, not read: take them from there in M2."}

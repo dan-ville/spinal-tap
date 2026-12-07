@@ -47,6 +47,7 @@ limitations:
 - Bayesian meta-regression on between-study variation; authors are coaches and writers (declared).
 topics: [strength/volume, hypertrophy/volume, strength/frequency, hypertrophy/frequency, strength/minimum-dose, strength/hypertrophy-strength, strength/specificity, frontiers/frontier-trials]
 cited_in:
+- research/METHODS.md
 - research/theses/strength-and-mobility/chapters/02-neuromuscular-basis-of-strength.md
 - research/theses/strength-and-mobility/chapters/03-dose-response.md
 - research/theses/strength-and-mobility/chapters/12-synthesis.md

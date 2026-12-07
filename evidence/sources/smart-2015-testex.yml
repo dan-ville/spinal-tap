@@ -19,5 +19,5 @@ findings:
 limitations:
   - "Scores quality and reporting together; GRADE wants risk of bias judged per outcome."
 topics: [methods/grading, methods/measurement]
-cited_in: [research/method/notes.md]
+cited_in: [research/METHODS.md, research/method/notes.md]
 checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

@@ -19,5 +19,5 @@ findings:
 limitations:
   - "Shows one field adapting GRADE; a points system is not what GRADE itself recommends."
 topics: [methods/grading, nutrition/methods]
-cited_in: [research/method/notes.md]
+cited_in: [research/METHODS.md, research/method/notes.md]
 checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

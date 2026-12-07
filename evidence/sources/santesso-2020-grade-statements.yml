@@ -18,5 +18,5 @@ findings:
 limitations:
   - "Wording for very-low certainty is in the full text, not read here."
 topics: [methods/grading, methods/reporting]
-cited_in: [research/method/notes.md]
+cited_in: [research/METHODS.md, research/method/notes.md]
 checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

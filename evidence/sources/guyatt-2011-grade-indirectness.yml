@@ -18,5 +18,5 @@ findings:
 limitations:
   - "Central for this project: untrained-participant studies applied to trained lifters, and hypertrophy or strength surrogates applied to pain or injury questions."
 topics: [methods/grading]
-cited_in: [research/method/notes.md]
+cited_in: [research/METHODS.md, research/method/notes.md]
 checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

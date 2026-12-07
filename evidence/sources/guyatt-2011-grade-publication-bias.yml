@@ -21,5 +21,5 @@ findings:
 limitations:
   - "Funding-source signal fits supplements more than training studies, where small samples and selective publication are the larger concern (see mesquida-2022-replication)."
 topics: [methods/grading]
-cited_in: [research/method/notes.md]
+cited_in: [research/METHODS.md, research/method/notes.md]
 checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}
