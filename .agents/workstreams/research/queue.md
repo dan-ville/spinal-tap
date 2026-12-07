@@ -19,7 +19,8 @@ a step is done only when `main`'s copy of this table says `done`.
      old. Skip it.
    - **Taken, stale:** the branch exists, there is no PR, and the last commit is 3 or more hours old.
      Resume it on that branch.
-   - **Waiting for the owner:** it has an open PR and the step's gate is `owner`. Skip it.
+   - **Waiting for the owner:** it has an open PR and the step's gate is `owner`, or a gate-`ci` PR
+     whose checks are green but whose merge was refused. Skip it.
    - **PR open, gate `ci`:** finish that PR first (see rule 5), then stop.
    If nothing can be taken, report what is blocked and on whom, and stop. If every step is `done`,
    turn this scheduled task off with `update_trigger` (`enabled: false`) and report that the queue is
@@ -36,6 +37,9 @@ a step is done only when `main`'s copy of this table says `done`.
      fails and the cause is not yours to fix (Vercel settings, for example), leave the PR open, say so
      in it, and treat the step as gate `owner`.
    - Gate `owner`: leave the PR open for the owner. Their merge is the approval.
+   - If the session refuses the merge, leave the PR open, say in the report that it is ready to merge,
+     and stop. Do not try another way. Until the owner merges it, the next run treats the step as
+     waiting for the owner, and steps that do not need it can still run.
 6. **Report** in two or three lines: the step, the PR, and anything the owner must do.
 
 ## Steps
