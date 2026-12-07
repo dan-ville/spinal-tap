@@ -24,7 +24,7 @@ findings:
 - claim: Within-group pre-post effects of Nordic hamstring training on eccentric strength and biceps femoris long-head
     fascicle length were very large for both high and low prescribed volumes, with no volume trend.
   effect: Eccentric strength g = 2.12 (high volume) and 2.28 (low volume); fascicle length g >= 2.58; pennation angle
-    reduction g >= 1.31; I2 = 62.49% (strength), 88.03% (architecture)
+    reduction g >= 1.31; I2 = 58.58% (strength, corrected; 62.49% as first published), 88.03% (architecture)
   grade: contested
 - claim: A minimum intervention of about 6 weeks appeared necessary; 4-week programmes produced trivial to small changes.
   effect: 4-wk studies trivial-small pre-post ES; large-very large only at >= 6 wk (descriptive)
@@ -46,8 +46,8 @@ cited_in:
 - research/theses/strength-and-mobility/chapters/07-strength-through-range.md
 - research/theses/strength-and-mobility/notes/strength-through-range.md
 checked:
-  date: '2026-11-24'
-  by: verification pass
-  notes: 'Ch7 verification: full text (PMC6942028) re-read; g 2.12/2.28 strength, fascicle g >= 2.58, pennation g
+  date: '2026-12-07'
+  by: research X1
+  notes: 'X1 (2026-12-07): correction (Sports Med 2020;50:101-102, PMID 31701414, PMC6942013) read: strength I2 62.49% -> 58.58%; strength fail-safe N 250 -> 178; pooled strength variance 0.374 (95% CI 0.94-0.655) -> 0.439 (0.160-0.709), p = 0.001; architecture values unchanged; a Table 1 reference number fixed. Effect sizes g unchanged. Finding 0 effect updated; claims unchanged. | Ch7 verification: full text (PMC6942028) re-read; g 2.12/2.28 strength, fascicle g >= 2.58, pennation g
     >= 1.31, I2 62.49%/88.03% confirmed; within-group pre-post effect sizes. | Prior check: chapter 7 literature researcher
     2026-11-24;'

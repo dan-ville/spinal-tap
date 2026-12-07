@@ -49,7 +49,8 @@ a step is done only when `main`'s copy of this table says `done`.
 | E1 | Extend the record format (`licence`, new `design` values, `findings[].certainty`) in `@freeweights/evidence`, with tests. Create or extend records for Spinal Tap sources 1–25 of `apps/spinal-tap/src/content/sources/sources.yml`. | #8 | | ci | done |
 | E2 | Records for sources 26–51. Map the 24 evidence cards (`apps/spinal-tap/src/content/evidence/`) onto their records' findings, converting Spinal Tap's own certainty judgements to grades and noting it in `checked`. | #8 | E1 | ci | done |
 | E3 | Spinal Tap joins the npm workspace; `<Source>` and `<Evidence>` read through `@freeweights/evidence`; remove `sources.yml`, the evidence-card collection and `check-sources.mjs`. The site must build with no visible change except citation links, and the Vercel preview must pass. Close #8. | #8 | E2 | ci | done |
-| X1 | Read the 14 published corrections and update records where a correction changes a number or claim used (issue #12, item 1). | #12 | | ci | todo |
+| X1 | Read the 14 published corrections and update records where a correction changes a number or claim used (issue #12, item 1). | #12 | | ci | done |
+| X1b | Read the 5 correction notices X1 could not reach (`bourne-2017-nordic-architecture`, `doma-2017-alternate`, `lopez-2021-load`, `tundidor-duque-2026-velocity-loss`, `watson-2018-liftmor`; links in `research/notes/x1-corrections.md`) and update records the same way. Needs the owner to supply the notices (PDFs) or a session that can download them. | #12 | X1 | owner | todo |
 | X2 | Find DOIs for the 8 records without one and re-check `kong-2025-sleep-deprivation` (issue #12, item 2). | #12 | | ci | todo |
 | M1 | Focused literature pass on GRADE and its adaptations for exercise and sports science, and PRISMA-style reporting for non-Cochrane reviews. Notes and evidence records under `research/method/`. | #6 | | ci | todo |
 | M2 | Write `research/METHODS.md` (the ten steps in the design doc, with the grading rubric and worked examples from existing records) and `research/templates/protocol.md`. Point `research/README.md` and `evidence/README.md` to them. | #6 | M1 | owner | todo |
@@ -62,6 +63,7 @@ a step is done only when `main`'s copy of this table says `done`.
 Runs add one line here in their PR: date, step, PR, result.
 - 2026-12-07, E1, PR on `claude/research-E1`: schema tests and docs; 25 records for sources 1-25 (23 new, `foster-2018-lbp-treatment` split out, `belavy-2017-running-disc` extended); four wrong identifiers and one wrong licence found in `sources.yml`.
 - 2026-12-07, E2, PR on `claude/research-E2`: 21 new records for sources 26-51, 5 existing records extended (two under other ids); all 24 evidence cards mapped to findings, card certainties converted or confirmed; card errors listed under Notes.
+- 2026-12-07, X1, PR on `claude/research-X1`: 9 of 14 corrections read (`research/notes/x1-corrections.md`); one changes a number (`cuthbert-2020-nordic-volume` strength I2 58.58%), two add conflicts of interest worth a limitation (`patterson-2019`, `plotkin-2023-hip-thrust`, the latter also retrospectively registered); no claim changes. 5 notices unreachable here: step X1b.
 
 ## Notes for later steps
 
