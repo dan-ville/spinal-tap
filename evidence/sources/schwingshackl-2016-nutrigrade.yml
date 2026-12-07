@@ -1,0 +1,23 @@
+id: schwingshackl-2016-nutrigrade
+title: "Perspective: NutriGrade: A Scoring System to Assess and Judge the Meta-Evidence of Randomized Controlled Trials and Cohort Studies in Nutrition Research"
+authors: [Schwingshackl L, Knüppel S, Schwedhelm C, Hoffmann G, Missbach B, Stelmach-Mardas M, Dietrich S, Eichelmann F, Kontopantelis E, Iqbal K, Aleksandrova K, Lorkowski S, et al]
+year: 2016
+venue: "Adv Nutr 7(6):994-1004"
+doi: "10.3945/an.116.013052"
+pmid: "28140319"
+url: https://pubmed.ncbi.nlm.nih.gov/28140319/
+design: other
+population: "30 meta-analyses of RCTs and cohort studies on diet and disease, rated by 5 raters"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: CC-BY-NC-4.0, reuse: summarise}
+findings:
+  - claim: "NutriGrade adapts GRADE for nutrition with a 10-point score over nine items: risk of bias, precision, heterogeneity, directness, publication bias, funding bias, design, effect size and dose-response."
+    effect: "High 8-10, moderate 6-7.99, low 4-5.99, very low 0-3.99; mean item kappa 0.66; total ICC 0.81"
+    grade: promising
+    caveats: "Adding scores hides which domain drove the rating, which GRADE advises against; a published comment criticised it (not read)."
+limitations:
+  - "Shows one field adapting GRADE; a points system is not what GRADE itself recommends."
+topics: [methods/grading, nutrition/methods]
+cited_in: [research/method/notes.md]
+checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

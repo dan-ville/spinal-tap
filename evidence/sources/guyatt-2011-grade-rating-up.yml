@@ -1,0 +1,22 @@
+id: guyatt-2011-grade-rating-up
+title: "GRADE guidelines: 9. Rating up the quality of evidence"
+authors: [Guyatt GH, Oxman AD, Sultan S, Glasziou P, Akl EA, Alonso-Coello P, Atkins D, Kunz R, Brozek J, Montori V, Jaeschke R, Rind D, et al]
+year: 2011
+venue: "J Clin Epidemiol 64(12):1311-6"
+doi: "10.1016/j.jclinepi.2011.06.004"
+pmid: "21802902"
+url: https://pubmed.ncbi.nlm.nih.gov/21802902/
+design: guideline
+population: "Systematic reviewers and guideline developers"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: "publisher: abstract free, full text paywalled", reuse: link}
+findings:
+  - claim: "Rate up mainly for a large effect (one level for at least a twofold change in risk, two for fivefold, in rigorous observational studies), and also for a dose-response gradient or when plausible biases would shrink the observed effect."
+    effect: "Methods guidance; thresholds RR >2 and >5"
+    grade: convention
+limitations:
+  - "Thresholds are written for binary risks; continuous training outcomes need a different yardstick (see swinton-2022-sc-thresholds)."
+topics: [methods/grading]
+cited_in: [research/method/notes.md]
+checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

@@ -1,0 +1,21 @@
+id: mesquida-2022-replication
+title: "Replication concerns in sports and exercise science: a narrative review of selected methodological issues in the field"
+authors: [Mesquida C, Murphy J, Lakens D, Warne J]
+year: 2022
+venue: "R Soc Open Sci 9(12):220946"
+doi: "10.1098/rsos.220946"
+pmid: "36533197"
+url: https://pubmed.ncbi.nlm.nih.gov/36533197/
+design: narrative-review
+population: "Sports and exercise science literature"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: CC-BY-4.0, reuse: copy}
+findings:
+  - claim: "Sports and exercise science shows the warning signs of a replication problem: an overwhelming share of significant findings, small samples, little data sharing, and likely publication bias and questionable research practices."
+    effect: "Narrative review; no pooled estimate"
+    grade: promising
+limitations: []
+topics: [methods/replicability]
+cited_in: [research/method/notes.md]
+checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

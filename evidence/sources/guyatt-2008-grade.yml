@@ -1,0 +1,23 @@
+id: guyatt-2008-grade
+title: "GRADE: an emerging consensus on rating quality of evidence and strength of recommendations"
+authors: [Guyatt GH, Oxman AD, Vist GE, Kunz R, Falck-Ytter Y, Alonso-Coello P, Schünemann HJ, GRADE Working Group]
+year: 2008
+venue: "BMJ 336(7650):924-6"
+doi: "10.1136/bmj.39489.470347.AD"
+pmid: "18436948"
+url: https://pubmed.ncbi.nlm.nih.gov/18436948/
+design: guideline
+population: "Guideline developers and systematic reviewers (GRADE Working Group)"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: "publisher: free to read, all rights reserved", reuse: summarise}
+findings:
+  - claim: "GRADE rates the quality of evidence and the strength of recommendations separately, in one explicit, transparent system that many organisations had begun to adopt."
+    effect: "Methods guidance; no data"
+    grade: convention
+limitations:
+  - "Introductory article; the operational rules are in the 2011 J Clin Epidemiol series."
+  - "All authors disseminate GRADE (declared)."
+topics: [methods/grading]
+cited_in: [research/method/notes.md]
+checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; First of the six-part BMJ GRADE series; summary only."}

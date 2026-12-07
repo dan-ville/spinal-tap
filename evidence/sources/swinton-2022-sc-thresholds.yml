@@ -1,0 +1,22 @@
+id: swinton-2022-sc-thresholds
+title: "Interpreting magnitude of change in strength and conditioning: Effect size selection, threshold values and Bayesian updating"
+authors: [Swinton PA, Burgess K, Hall A, Greig L, Psyllas J, Aspe R, Maughan P, Murphy A]
+year: 2022
+venue: "J Sports Sci 40(18):2047-2054"
+doi: "10.1080/02640414.2022.2128548"
+pmid: "36184114"
+url: https://pubmed.ncbi.nlm.nih.gov/36184114/
+design: meta-analysis
+population: "Strength and conditioning training interventions (pre-post data)"
+sample: {studies: 643, participants: null}
+read_level: abstract
+licence: {spdx: CC-BY-4.0, reuse: copy}
+findings:
+  - claim: "Small, medium and large thresholds for strength and conditioning should come from the field's own effect-size distributions (25th, 50th and 75th percentiles), which differ by outcome (strength, power, jump, sprint), not from Cohen's generic 0.2, 0.5 and 0.8."
+    effect: "643 studies, 6574 effect sizes; Bayesian hierarchical meta-analysis"
+    grade: promising
+    caveats: "Pre-post effect sizes include non-training change; the tails suggest SMDpre is often overestimated."
+limitations: []
+topics: [methods/statistics, methods/grading]
+cited_in: [research/method/notes.md]
+checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; Thresholds themselves are in the full text, not read: take them from there in M2."}

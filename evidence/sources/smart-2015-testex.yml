@@ -1,0 +1,23 @@
+id: smart-2015-testex
+title: "Validation of a new tool for the assessment of study quality and reporting in exercise training studies: TESTEX"
+authors: [Smart NA, Waldron M, Ismail H, Giallauria F, Vigorito C, Cornelissen V, Dieberg G]
+year: 2015
+venue: "Int J Evid Based Healthc 13(1):9-18"
+doi: "10.1097/XEB.0000000000000020"
+pmid: "25734864"
+url: https://pubmed.ncbi.nlm.nih.gov/25734864/
+design: other
+population: "Exercise training trials, rated by three observers"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: "publisher: abstract free, full text paywalled", reuse: link}
+findings:
+  - claim: "TESTEX is a 15-point scale (5 for study quality, 10 for reporting) built for exercise training studies, where blinding participants or researchers is rarely possible."
+    effect: "Inter-rater ICC 0.91 to 0.96"
+    grade: promising
+    caveats: "Reliability only; it was not tested against study results, and summed scores are not a risk-of-bias judgement."
+limitations:
+  - "Scores quality and reporting together; GRADE wants risk of bias judged per outcome."
+topics: [methods/grading, methods/measurement]
+cited_in: [research/method/notes.md]
+checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

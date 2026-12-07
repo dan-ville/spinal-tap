@@ -1,0 +1,22 @@
+id: santesso-2020-grade-statements
+title: "GRADE guidelines 26: informative statements to communicate the findings of systematic reviews of interventions"
+authors: [Santesso N, Glenton C, Dahm P, Garner P, Akl EA, Alper B, Brignardello-Petersen R, Carrasco-Labra A, De Beer H, Hultcrantz M, Kuijpers T, Meerpohl J, et al]
+year: 2020
+venue: "J Clin Epidemiol 119:126-135"
+doi: "10.1016/j.jclinepi.2019.10.014"
+pmid: "31711912"
+url: https://pubmed.ncbi.nlm.nih.gov/31711912/
+design: guideline
+population: "Producers and users of systematic reviews (workshops with 80 attendees, survey of 110)"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: CC-BY-NC-ND-4.0, reuse: summarise}
+findings:
+  - claim: "Findings should be stated by both effect size and certainty: high 'results in', moderate 'likely results in', low 'may result in'."
+    effect: "Statements for low, moderate and high certainty acceptable to >60% of respondents"
+    grade: convention
+limitations:
+  - "Wording for very-low certainty is in the full text, not read here."
+topics: [methods/grading, methods/reporting]
+cited_in: [research/method/notes.md]
+checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

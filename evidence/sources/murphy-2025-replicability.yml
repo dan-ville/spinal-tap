@@ -1,0 +1,23 @@
+id: murphy-2025-replicability
+title: "Estimating the Replicability of Sports and Exercise Science Research"
+authors: [Murphy J, Caldwell AR, Mesquida C, Ladell AJM, Encarnación-Martínez A, Tual A, Denys A, Cameron B, Van Hooren B, Parr B, DeLucia B, Mason BRJ, et al]
+year: 2025
+venue: "Sports Med 55(10):2659-2679"
+doi: "10.1007/s40279-025-02201-w"
+pmid: "40522610"
+url: https://pubmed.ncbi.nlm.nih.gov/40522610/
+design: other
+population: "25 replications of applied studies from Q1 sports science journals (2016-2021)"
+sample: {studies: 25, participants: null}
+read_level: abstract
+licence: {spdx: CC-BY-4.0, reuse: copy}
+findings:
+  - claim: "Only 7 of 25 replicated studies (28%) met all three criteria (significant, same direction, compatible effect size), and replication effect sizes were substantially smaller than the originals."
+    effect: "7/25 (28%) robust replications"
+    grade: promising
+    caveats: "25 studies chosen by available equipment and expertise; not a random sample of the field."
+limitations:
+  - "Barriers included unresponsive original authors and poor data and reporting transparency."
+topics: [methods/replicability]
+cited_in: [research/method/notes.md]
+checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

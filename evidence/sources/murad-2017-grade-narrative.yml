@@ -1,0 +1,22 @@
+id: murad-2017-grade-narrative
+title: "Rating the certainty in evidence in the absence of a single estimate of effect"
+authors: [Murad MH, Mustafa RA, Schünemann HJ, Sultan S, Santesso N]
+year: 2017
+venue: "Evid Based Med 22(3):85-87"
+doi: "10.1136/ebmed-2017-110668"
+pmid: "28320705"
+url: https://pubmed.ncbi.nlm.nih.gov/28320705/
+design: guideline
+population: "Systematic reviewers who cannot pool results"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: CC-BY-NC-4.0, reuse: summarise}
+findings:
+  - claim: "GRADE's domains can rate certainty when results are summarised narratively instead of meta-analysed, as when studies measure outcomes differently."
+    effect: "Methods guidance with worked examples; no data"
+    grade: convention
+limitations:
+  - "Most of this project's chapter claims rest on narrative synthesis of several reviews, so this is the closest GRADE fit."
+topics: [methods/grading]
+cited_in: [research/method/notes.md]
+checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

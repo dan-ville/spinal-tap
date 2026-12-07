@@ -1,0 +1,24 @@
+id: hultcrantz-2017-grade-certainty
+title: "The GRADE Working Group clarifies the construct of certainty of evidence"
+authors: [Hultcrantz M, Rind D, Akl EA, Treweek S, Mustafa RA, Iorio A, Alper BS, Meerpohl JJ, Murad MH, Ansari MT, Katikireddi SV, Östlund P, et al]
+year: 2017
+venue: "J Clin Epidemiol 87:4-13"
+doi: "10.1016/j.jclinepi.2017.05.006"
+pmid: "28529184"
+url: https://pubmed.ncbi.nlm.nih.gov/28529184/
+design: guideline
+population: "Systematic reviewers, HTA agencies and guideline panels"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: CC-BY-NC-ND-4.0, reuse: summarise}
+findings:
+  - claim: "Certainty of evidence is the certainty that the true effect lies on one side of a specified threshold or within a chosen range; reviewers should state the threshold or range they use."
+    effect: "Official GRADE guidance; no data"
+    grade: convention
+  - claim: "Systematic reviews can use a less-contextualised approach, with ranges for no, trivial, small, moderate and large effects, instead of the fully contextualised approach guidelines need."
+    effect: "Official GRADE guidance; no data"
+    grade: convention
+limitations: []
+topics: [methods/grading]
+cited_in: [research/method/notes.md]
+checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

@@ -1,0 +1,25 @@
+id: guyatt-2011-grade-risk-of-bias
+title: "GRADE guidelines: 4. Rating the quality of evidence--study limitations (risk of bias)"
+authors: [Guyatt GH, Oxman AD, Vist G, Kunz R, Brozek J, Alonso-Coello P, Montori V, Akl EA, Djulbegovic B, Falck-Ytter Y, Norris SL, Williams JW, et al]
+year: 2011
+venue: "J Clin Epidemiol 64(4):407-15"
+doi: "10.1016/j.jclinepi.2010.07.017"
+pmid: "21247734"
+url: https://pubmed.ncbi.nlm.nih.gov/21247734/
+design: guideline
+population: "Systematic reviewers and guideline developers"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: "publisher: abstract free, full text paywalled", reuse: link}
+findings:
+  - claim: "Rate down for risk of bias when most of the relevant evidence comes from high-risk studies; do not average across studies, and consider restricting the estimate to the lower-risk studies."
+    effect: "Methods guidance; no data"
+    grade: convention
+  - claim: "Key trial limitations: no allocation concealment, no blinding, loss to follow-up, ignoring intention to treat, stopping early for benefit and selective outcome reporting; risk of bias can differ by outcome."
+    effect: "Methods guidance; no data"
+    grade: convention
+limitations:
+  - "Blinding participants is rarely possible in training studies; TESTEX and PERSiST discuss what to do instead."
+topics: [methods/grading]
+cited_in: [research/method/notes.md]
+checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

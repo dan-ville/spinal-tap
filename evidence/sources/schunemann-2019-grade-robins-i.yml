@@ -1,0 +1,22 @@
+id: schunemann-2019-grade-robins-i
+title: "GRADE guidelines: 18. How ROBINS-I and other tools to assess risk of bias in nonrandomized studies should be used to rate the certainty of a body of evidence"
+authors: [Schünemann HJ, Cuello C, Akl EA, Mustafa RA, Meerpohl JJ, Thayer K, Morgan RL, Gartlehner G, Kunz R, Katikireddi SV, Sterne J, Higgins JP, et al]
+year: 2019
+venue: "J Clin Epidemiol 111:105-114"
+doi: "10.1016/j.jclinepi.2018.01.012"
+pmid: "29432858"
+url: https://pubmed.ncbi.nlm.nih.gov/29432858/
+design: guideline
+population: "Systematic reviewers and guideline developers"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: CC-BY-NC-ND-4.0, reuse: summarise}
+findings:
+  - claim: "With ROBINS-I, non-randomised studies can start at high certainty and are then rated down for risk of bias, so randomised and non-randomised evidence sit on one scale; rating-up domains still apply."
+    effect: "Official GRADE guidance; no data"
+    grade: convention
+limitations:
+  - "Relevant to cohort evidence on injury and back pain; ROBINS-I is often misapplied (not read)."
+topics: [methods/grading]
+cited_in: [research/method/notes.md]
+checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

@@ -1,0 +1,22 @@
+id: rico-gonzalez-2022-sports-sr
+title: "Guidelines for performing systematic reviews in sports science"
+authors: [Rico-González M, Pino-Ortega J, Clemente FM, Arcos AL]
+year: 2022
+venue: "Biol Sport 39(2):463-471"
+doi: "10.5114/biolsport.2022.106386"
+pmid: "35309539"
+url: https://pubmed.ncbi.nlm.nih.gov/35309539/
+design: guideline
+population: "Systematic reviews in sports science"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: CC-BY-4.0, reuse: copy}
+findings:
+  - claim: "A PRISMA adaptation for sports science with 28 items, adding the population's age, level and country and the whole training process (for example total training load) compared between groups."
+    effect: "28 items; author-developed guidance"
+    grade: speculative
+    caveats: "Not a consensus process; PERSiST is the broader, expert-built guidance."
+limitations: []
+topics: [methods/reporting]
+cited_in: [research/method/notes.md]
+checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

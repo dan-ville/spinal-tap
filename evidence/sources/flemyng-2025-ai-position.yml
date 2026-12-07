@@ -1,0 +1,25 @@
+id: flemyng-2025-ai-position
+title: "Position statement on artificial intelligence (AI) use in evidence synthesis across Cochrane, the Campbell Collaboration, JBI and the Collaboration for Environmental Evidence 2025"
+authors: [Flemyng E, Noel-Storr A, Macura B, Gartlehner G, Thomas J, Meerpohl JJ, Jordan Z, Minx J, Eisele-Metzger A, Hamel C, Jemioło P, Porritt K, et al]
+year: 2025
+venue: "Environ Evid 14(1):20"
+doi: "10.1186/s13750-025-00374-5"
+pmid: "41174758"
+url: https://pubmed.ncbi.nlm.nih.gov/41174758/
+design: consensus
+population: "Evidence synthesists working with Cochrane, Campbell, JBI and CEE"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: CC-BY-4.0, reuse: copy}
+findings:
+  - claim: "Synthesists stay responsible for their synthesis and may use AI only if it does not compromise rigour or integrity, with human oversight."
+    effect: "Joint position statement (six points)"
+    grade: convention
+  - claim: "Any AI or automation that makes or suggests judgements must be fully and transparently reported; the four organisations support the RAISE recommendations."
+    effect: "Joint position statement"
+    grade: convention
+limitations:
+  - "Also published in the Cochrane Database Syst Rev (ED000178), Campbell Syst Rev and JBI Evid Synth."
+topics: [methods/ai-disclosure]
+cited_in: [research/method/notes.md]
+checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; Six-point statement read in the PubMed abstract (it is the statement itself); RAISE not read."}

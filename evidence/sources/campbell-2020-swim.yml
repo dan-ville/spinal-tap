@@ -1,0 +1,21 @@
+id: campbell-2020-swim
+title: "Synthesis without meta-analysis (SWiM) in systematic reviews: reporting guideline"
+authors: [Campbell M, McKenzie JE, Sowden A, Katikireddi SV, Brennan SE, Ellis S, Hartmann-Boyce J, Ryan R, Shepperd S, Thomas J, Welch V, Thomson H]
+year: 2020
+venue: "BMJ 368:l6890"
+doi: "10.1136/bmj.l6890"
+pmid: "31948937"
+url: https://pubmed.ncbi.nlm.nih.gov/31948937/
+design: guideline
+population: "Systematic reviews of interventions that do not meta-analyse effect estimates"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: CC-BY-4.0, reuse: copy}
+findings:
+  - claim: "When results cannot be pooled, reviews should report how studies were grouped, the standardised metric and synthesis method, how certainty was judged and how results are presented, in nine SWiM items."
+    effect: "9 reporting items"
+    grade: convention
+limitations: []
+topics: [methods/reporting]
+cited_in: [research/method/notes.md]
+checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

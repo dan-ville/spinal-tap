@@ -1,0 +1,24 @@
+id: guyatt-2023-grade-inconsistency
+title: "GRADE guidance 36: updates to GRADE's approach to addressing inconsistency"
+authors: [Guyatt G, Zhao Y, Mayer M, Briel M, Mustafa R, Izcovich A, Hultcrantz M, Iorio A, Alba AC, Foroutan F, Sun X, Schunemann H, et al]
+year: 2023
+venue: "J Clin Epidemiol 158:70-83"
+doi: "10.1016/j.jclinepi.2023.03.003"
+pmid: "36898507"
+url: https://pubmed.ncbi.nlm.nih.gov/36898507/
+design: guideline
+population: "Systematic reviewers and guideline developers"
+sample: {studies: null, participants: null}
+read_level: abstract
+licence: {spdx: CC-BY-4.0, reuse: copy}
+findings:
+  - claim: "Inconsistency means variability in results, not in study characteristics; I2 must be read in context, and the rating can change with the target of the certainty rating."
+    effect: "Official GRADE guidance; no data"
+    grade: convention
+  - claim: "Before using a subgroup to explain inconsistency, judge the credibility of the effect modification with a structured instrument."
+    effect: "Official GRADE guidance with a worked example"
+    grade: convention
+limitations: []
+topics: [methods/grading]
+cited_in: [research/method/notes.md]
+checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

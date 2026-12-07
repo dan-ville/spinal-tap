@@ -52,7 +52,7 @@ a step is done only when `main`'s copy of this table says `done`.
 | X1 | Read the 14 published corrections and update records where a correction changes a number or claim used (issue #12, item 1). | #12 | | ci | done |
 | X1b | Read the 5 correction notices X1 could not reach (`bourne-2017-nordic-architecture`, `doma-2017-alternate`, `lopez-2021-load`, `tundidor-duque-2026-velocity-loss`, `watson-2018-liftmor`; links in `research/notes/x1-corrections.md`) and update records the same way. Needs the owner to supply the notices (PDFs) or a session that can download them. | #12 | X1 | owner | todo |
 | X2 | Find DOIs for the 8 records without one and re-check `kong-2025-sleep-deprivation` (issue #12, item 2). | #12 | | ci | done |
-| M1 | Focused literature pass on GRADE and its adaptations for exercise and sports science, and PRISMA-style reporting for non-Cochrane reviews. Notes and evidence records under `research/method/`. | #6 | | ci | todo |
+| M1 | Focused literature pass on GRADE and its adaptations for exercise and sports science, and PRISMA-style reporting for non-Cochrane reviews. Notes and evidence records under `research/method/`. | #6 | | ci | done |
 | M2 | Write `research/METHODS.md` (the ten steps in the design doc, with the grading rubric and worked examples from existing records) and `research/templates/protocol.md`. Point `research/README.md` and `evidence/README.md` to them. | #6 | M1 | owner | todo |
 | A1 | List the abstract-only records behind the claims the owner's program relies on: dose, effort and frequency, range of motion and stretching, tendon and connective tissue, concurrent training, recovery and nutrition (thesis chapters 3, 5, 6, 8, 9, 10, 12). Run `oa-lookup` on them. Add one step per batch of about 20 records (A2, A3, ...) to this table. | #12 | X2 | ci | todo |
 | R1 | Write `research/theses/spinal-rehab/protocol.md` from the METHODS template: the questions Spinal Tap's plan and articles need answered (including its phases, exit gates, axial budget, RPE cap, regression ladders and McGill ratios), population, outcomes, inclusion rules, databases, date window and chapter plan. Add the round's steps to this table: per chapter, search and notes, then a separate verification step, then writing; then synthesis, an evidence audit, and a list of Spinal Tap claims that change. Give the synthesis step gate `owner`. | #11 | M2, E3 | owner | todo |
@@ -65,8 +65,14 @@ Runs add one line here in their PR: date, step, PR, result.
 - 2026-12-07, E2, PR on `claude/research-E2`: 21 new records for sources 26-51, 5 existing records extended (two under other ids); all 24 evidence cards mapped to findings, card certainties converted or confirmed; card errors listed under Notes.
 - 2026-12-07, X1, PR on `claude/research-X1`: 9 of 14 corrections read (`research/notes/x1-corrections.md`); one changes a number (`cuthbert-2020-nordic-volume` strength I2 58.58%), two add conflicts of interest worth a limitation (`patterson-2019`, `plotkin-2023-hip-thrust`, the latter also retrospectively registered); no claim changes. 5 notices unreachable here: step X1b.
 - 2026-12-07, X2, PR on `claude/research-X2`: DOIs added for `rhea-2002-dup` and `remmert-2025-per-session-volume` (preprint); none exist for the other four papers or the two web pages; `kong-2025-sleep-deprivation` confirmed (`research/notes/x2-dois.md`). X1b skipped: the notices are still unreachable here (Cloudflare and reCAPTCHA challenges), so it waits for the owner's PDFs.
+- 2026-12-07, M1, PR on `claude/research-M1`: 27 method records (GRADE series and updates, PRISMA 2020, PERSiST, PRISMA-S, SWiM, the 2025 AI position statement, TESTEX, NutriGrade, effect-size thresholds, replicability); notes and a draft grade mapping in `research/method/notes.md`. No GRADE adaptation for exercise science exists; the field adapts reporting, appraisal and thresholds. X1b skipped: still waiting for the owner's PDFs.
 
 ## Notes for later steps
+
+- **For M2 (from M1):** start from `research/method/notes.md`: the draft grade mapping and three open
+  questions for the owner (blinding and objective outcomes, which risk-of-bias tool, field-specific
+  effect thresholds). Read Swinton 2022's threshold values and Santesso 2020's very-low wording in full
+  before quoting them.
 
 - **Ids that change (E3 rewrites the citations):** `adams-dolan` → `adams-2005-spine-biomechanics`,
   `callaghan-mcgill` → `callaghan-2001-disc-herniation`, `resorption-2025-review` →
