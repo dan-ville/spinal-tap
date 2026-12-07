@@ -61,6 +61,7 @@ a step is done only when `main`'s copy of this table says `done`.
 
 Runs add one line here in their PR: date, step, PR, result.
 - 2026-12-07, E1, PR on `claude/research-E1`: schema tests and docs; 25 records for sources 1-25 (23 new, `foster-2018-lbp-treatment` split out, `belavy-2017-running-disc` extended); four wrong identifiers and one wrong licence found in `sources.yml`.
+- 2026-12-07, E2, in progress on `claude/research-E2`.
 
 ## Notes for later steps
 
