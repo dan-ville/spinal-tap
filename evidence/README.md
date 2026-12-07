@@ -15,14 +15,18 @@ venue: "Journal name volume:pages"
 doi: "10.xxxx/xxxxx"                    # or null
 pmid: "12345678"                       # or null
 url: https://pubmed.ncbi.nlm.nih.gov/12345678/
-design: meta-analysis                  # meta-analysis | umbrella-review | systematic-review | rct | crossover | cohort | cross-sectional | mechanistic | narrative-review | consensus | preprint | other
+design: meta-analysis                  # meta-analysis | umbrella-review | systematic-review | rct | crossover | cohort | cross-sectional | mechanistic | narrative-review | consensus | preprint
+                                       # not studies: guideline | textbook | dataset | media | other
 population: "Who was studied, e.g. trained men and women, 18-35 y"
 sample: {studies: 30, participants: 900}   # studies: null for a primary study
 read_level: full-text                  # full-text | abstract | secondary
+licence: {spdx: CC-BY-4.0, reuse: copy}   # optional; reuse: copy | summarise | link
 findings:
   - claim: "One plain sentence stating what was found."
     effect: "Effect exactly as reported, e.g. SMD 0.31 (95% CI 0.04 to 0.57)"
     grade: promising                   # established | promising | contested | speculative | convention
+    certainty: moderate                # optional: high | moderate | low | very-low, only as the source reports it
+    caveats: "Optional: what limits this finding."
 limitations:
   - "The limits that matter for using the finding."
 topics: [strength/volume]
@@ -32,6 +36,19 @@ checked: {date: 2026-11-24, by: "verification pass", notes: ""}
 
 `findings[].effect` is the number exactly as the source reports it. `read_level` describes where
 that number was read. `topics` use `<area>/<subtopic>` slugs so the web app can group records.
+
+- **`licence`** says what an app may do with the source's own text and figures. `spdx` is the SPDX
+  identifier where there is one (`CC-BY-4.0`, `CC-BY-NC-SA-3.0-IGO`), otherwise a short plain
+  description (`publisher: free to read, all rights reserved`). `reuse` is `copy` (open licence:
+  text and figures may be adapted, with attribution), `summarise` (free to read: summarise, cite and
+  link, never copy) or `link` (paywalled or terms unconfirmed: link and annotate only). It replaces
+  Spinal Tap's tiers A, B and C. Leave it out when nobody has checked.
+- **`findings[].certainty`** is GRADE certainty **only when the source itself reports it**, as a
+  guideline or Cochrane review does. `grade` is always this project's own verdict; a certainty this
+  project worked out itself is a `grade`, never a `certainty`.
+- **Non-study sources** (textbooks, image collections, 3D datasets, guidelines) use `design`
+  `textbook`, `media`, `dataset` or `guideline`. Their findings say what the source is used for,
+  usually with grade `convention` for settled anatomy.
 
 Quote any text that contains a colon followed by a space (`"1RM: 11 of 20"`). Unquoted, YAML reads
 it as a key and value, not as text.
