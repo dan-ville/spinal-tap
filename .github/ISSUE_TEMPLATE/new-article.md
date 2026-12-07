@@ -9,7 +9,7 @@ labels: content
 
 **One-sentence summary** (this becomes the lede):
 
-**Sources** (ids from `src/content/sources/sources.yml`, or new entries with tier and licence):
+**Sources** (evidence record ids from `evidence/sources/`, or new records with `licence.reuse`):
 
 **Content rules check** (see apps/spinal-tap/CONTRIBUTING.md):
 - [ ] No diagnosis

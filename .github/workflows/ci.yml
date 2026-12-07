@@ -15,9 +15,6 @@ jobs:
       - run: npx freeweights-evidence check
   spinal-tap:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: apps/spinal-tap
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -25,12 +22,18 @@ jobs:
           node-version: 22
           cache: npm
           cache-dependency-path: |
-            apps/spinal-tap/package-lock.json
+            package-lock.json
             apps/spinal-tap/atlas/package-lock.json
+      # Spinal Tap is a workspace of the root package: install from the root.
       - run: npm ci
-      - run: npm --prefix atlas ci
+      - run: npm --prefix apps/spinal-tap/atlas ci
       - run: npm run build
+        working-directory: apps/spinal-tap
       - run: npm test
-      - run: node scripts/check-sources.mjs
+        working-directory: apps/spinal-tap
+      - run: node scripts/check-content.mjs
+        working-directory: apps/spinal-tap
       - run: node scripts/check-links.mjs
+        working-directory: apps/spinal-tap
       - run: node scripts/check-plan.mjs
+        working-directory: apps/spinal-tap

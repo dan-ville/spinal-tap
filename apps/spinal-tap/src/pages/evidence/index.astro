@@ -1,40 +1,24 @@
 ---
-// /evidence — every evidence card, grouped by topic. Each row shows certainty, study type and year at a
-// glance; details expand in place. Filters are progressive: without JS every card is listed.
-import { getCollection } from 'astro:content';
-import { parse } from 'yaml';
+// /evidence — every evidence card, grouped by topic. Each row shows this project's grade, study type and year
+// at a glance; details expand in place. Filters are progressive: without JS every card is listed.
+// Cards are findings of evidence records (evidence/sources/), chosen in src/data/evidence-cards.yml.
 import Base from '../../layouts/Base.astro';
-import raw from '../../content/sources/sources.yml?raw';
+import { authorList, cards as all, designName, designText, firstAuthor, GRADE_ORDER, TOPICS as topics } from '../../lib/evidence';
 
-const sources = parse(raw) ?? {};
-const levels = ['high', 'moderate', 'low', 'very-low'] as const;
-const levelName = { high: 'High', moderate: 'Moderate', low: 'Low', 'very-low': 'Very low' } as const;
-const topics = [
-  ['treatment', 'Treatment and care'],
-  ['imaging', 'Imaging and natural history'],
-  ['biomechanics', 'Biomechanics'],
-  ['pain-science', 'Pain science'],
-  ['training', 'Training'],
-  ['return-to-sport', 'Return to sport'],
-] as const;
-const kindName = {
-  guideline: 'Guideline', 'systematic-review': 'Systematic review', rct: 'RCT',
-  observational: 'Observational', lab: 'Lab study', narrative: 'Narrative review',
-} as const;
+const levels = GRADE_ORDER;
+const levelName = { established: 'Established', promising: 'Promising', contested: 'Contested', speculative: 'Speculative', convention: 'Convention' } as const;
 const rank = (l: string) => levels.indexOf(l as (typeof levels)[number]);
-const cards = (await getCollection('evidence')).sort((a, b) => rank(a.data.certainty) - rank(b.data.certainty) || sources[b.data.source].year - sources[a.data.source].year);
-const tally = Object.fromEntries(levels.map((l) => [l, cards.filter((c) => c.data.certainty === l).length]));
-// "Kent P, Haines T, …" → "Kent"; an organisation author (no comma) is shown whole.
-const firstAuthor = (a?: string) => (!a ? '' : a.includes(',') ? a.split(',')[0].replace(/ [A-Z]{1,3}$/, '') : a);
+const cards = [...all].sort((a, b) => rank(a.finding.grade) - rank(b.finding.grade) || b.record.year - a.record.year);
+const tally = Object.fromEntries(levels.map((l) => [l, cards.filter((c) => c.finding.grade === l).length]));
 ---
 <Base title="Evidence">
   <main class="evidence-index">
     <p class="crumb"><a href="/">Spinal Tap</a> › evidence</p>
     <h1>Evidence</h1>
-    <p class="lede">{cards.length} open-access sources, one headline claim each. The coloured mark is how sure the evidence lets us be; open a row for design, effect size and caveats.</p>
+    <p class="lede">{cards.length} sources, one headline claim each. The coloured mark is how sure the evidence lets us be; open a row for design, effect size and caveats.</p>
 
     <div class="toolbar" id="filters" hidden>
-      <div class="chips" role="group" aria-label="Filter by certainty">
+      <div class="chips" role="group" aria-label="Filter by grade">
         <button type="button" class="chip" aria-pressed="true" data-level="">All <span>{cards.length}</span></button>
         {levels.map((l) => tally[l] > 0 && (
           <button type="button" class="chip" aria-pressed="false" data-level={l}><i class="dot" data-level={l}></i>{levelName[l]} <span>{tally[l]}</span></button>
@@ -48,28 +32,28 @@ const firstAuthor = (a?: string) => (!a ? '' : a.includes(',') ? a.split(',')[0]
     </nav>
 
     {topics.map(([id, name]) => {
-      const group = cards.filter((c) => c.data.topic === id);
+      const group = cards.filter((c) => c.topic === id);
       return group.length === 0 ? null : (
         <section class="topic" id={`topic-${id}`}>
           <h2>{name} <span class="count">{group.length}</span></h2>
           <ul class="rows">{group.map((c) => {
-            const d = c.data;
-            const s = sources[d.source];
+            const { record: s, finding: d } = c;
             return (
-              <li id={c.id} data-level={d.certainty}>
+              <li id={c.id} data-level={d.grade}>
                 <details>
                   <summary>
-                    <span class="mark" data-level={d.certainty} title={`${levelName[d.certainty]} certainty`}><i class="dot" data-level={d.certainty}></i>{levelName[d.certainty]}</span>
+                    <span class="mark" data-level={d.grade} title={`Grade: ${levelName[d.grade]}`}><i class="dot" data-level={d.grade}></i>{levelName[d.grade]}</span>
                     <span class="claim">{d.claim}</span>
-                    <span class="meta">{kindName[d.kind]} · {firstAuthor(s.author)} {s.year}</span>
+                    <span class="meta">{designName(s)} · {firstAuthor(s)} {s.year}</span>
                   </summary>
                   <dl>
-                    <dt>Design</dt><dd>{d.design}</dd>
-                    <dt>Population</dt><dd>{d.population}</dd>
+                    <dt>Design</dt><dd>{designText(s)}</dd>
+                    {s.population && <><dt>Population</dt><dd>{s.population}</dd></>}
                     <dt>Effect</dt><dd>{d.effect}</dd>
-                    <dt>Caveats</dt><dd>{d.caveats}</dd>
+                    {d.certainty && <><dt>Certainty</dt><dd>{d.certainty.replace('-', ' ')}, as rated by the source</dd></>}
+                    {d.caveats && <><dt>Caveats</dt><dd>{d.caveats}</dd></>}
                   </dl>
-                  <p class="cite"><a href={s.url}>{s.author ? `${s.author} ` : ''}({s.year}). {s.title}</a></p>
+                  <p class="cite"><a href={s.url}>{authorList(s)} ({s.year}). {s.title}</a></p>
                 </details>
               </li>
             );
@@ -131,9 +115,10 @@ const firstAuthor = (a?: string) => (!a ? '' : a.includes(',') ? a.split(',')[0]
   .chip[aria-pressed='true'] span { color: inherit; opacity: 0.7; }
   #q { flex: 1 1 14rem; max-width: 20rem; font-size: 0.875rem; }
   .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--red); flex: none; }
-  .dot[data-level='high'] { background: var(--brand); }
-  .dot[data-level='moderate'] { background: var(--amber); }
-  .dot[data-level='very-low'] { background: transparent; border: 1.5px solid var(--red); }
+  .dot[data-level='established'] { background: var(--brand); }
+  .dot[data-level='promising'] { background: var(--amber); }
+  .dot[data-level='speculative'] { background: transparent; border: 1.5px solid var(--red); }
+  .dot[data-level='convention'] { background: var(--blue); }
   .jump { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0 0 1rem; font-size: 0.875rem; }
   .jump a { color: var(--muted); text-decoration: none; }
   .jump a:hover { color: var(--brand-deep); }

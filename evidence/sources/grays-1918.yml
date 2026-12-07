@@ -18,5 +18,5 @@ findings:
 limitations:
   - "1918 text: terminology and some details are out of date; check names against Terminologia Anatomica and a current text before relying on them."
 topics: [anatomy/spine]
-cited_in: []
+cited_in: [apps/spinal-tap/src/content/articles/anatomy/deep-vs-global-muscles.mdx, apps/spinal-tap/src/content/articles/anatomy/disc-nutrition.mdx, apps/spinal-tap/src/content/articles/anatomy/facet-joints.mdx, apps/spinal-tap/src/content/articles/anatomy/hip-complex.mdx, apps/spinal-tap/src/content/articles/anatomy/intervertebral-disc.mdx, apps/spinal-tap/src/content/articles/anatomy/lumbar-vertebra.mdx, apps/spinal-tap/src/content/articles/anatomy/nerve-roots-and-dermatomes.mdx, apps/spinal-tap/src/content/articles/anatomy/spinal-ligaments.mdx]
 checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml (tier A). The 20th edition (1918) was edited by Warren H. Lewis; plates by H. V. Carter. Public-domain status is the 1918 US publication date. Text not re-read in this run."}

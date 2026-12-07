@@ -23,7 +23,7 @@ findings:
   grade: speculative
 limitations: [Expert opinion only; panel attrition 34 to 21; agreement does not equal efficacy.]
 topics: [programming/deload, consensus/guidelines]
-cited_in: [research/theses/strength-and-mobility/chapters/04-programming-and-periodization.md, research/theses/strength-and-mobility/notes/programming-and-periodization.md]
+cited_in: [apps/spinal-tap/src/content/articles/self-coaching/seven-ways-self-coached-lifters-fail.mdx, apps/spinal-tap/src/content/articles/self-coaching/weekly-and-block-reviews.mdx, apps/spinal-tap/src/content/articles/self-coaching/writing-your-first-block.mdx, apps/spinal-tap/src/content/articles/training-science/deloads.mdx, apps/spinal-tap/src/content/articles/training-science/periodization.mdx, research/theses/strength-and-mobility/chapters/04-programming-and-periodization.md, research/theses/strength-and-mobility/notes/programming-and-periodization.md]
 checked:
   date: 2026-11-24
   by: verification pass

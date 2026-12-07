@@ -19,5 +19,5 @@ limitations:
   - "Wiki pages written and edited by contributors; each page's own references are the primary sources."
   - "Licence not confirmed; link only."
 topics: [reference/clinical]
-cited_in: []
+cited_in: [apps/spinal-tap/src/content/articles/biomechanics/diurnal-disc-changes.mdx, apps/spinal-tap/src/content/articles/biomechanics/neutral-zone.mdx, apps/spinal-tap/src/content/articles/rehab/passive-therapies.mdx]
 checked: {date: 2026-12-07, by: "research run E2", notes: "Migrated from Spinal Tap sources.yml (tier C). Site not re-read in this run; licence as sources.yml stated. Cited in rehab/passive-therapies, biomechanics/diurnal-disc-changes and biomechanics/neutral-zone."}

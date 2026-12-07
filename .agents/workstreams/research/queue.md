@@ -48,7 +48,7 @@ a step is done only when `main`'s copy of this table says `done`.
 |---|---|---|---|---|---|
 | E1 | Extend the record format (`licence`, new `design` values, `findings[].certainty`) in `@freeweights/evidence`, with tests. Create or extend records for Spinal Tap sources 1–25 of `apps/spinal-tap/src/content/sources/sources.yml`. | #8 | | ci | done |
 | E2 | Records for sources 26–51. Map the 24 evidence cards (`apps/spinal-tap/src/content/evidence/`) onto their records' findings, converting Spinal Tap's own certainty judgements to grades and noting it in `checked`. | #8 | E1 | ci | done |
-| E3 | Spinal Tap joins the npm workspace; `<Source>` and `<Evidence>` read through `@freeweights/evidence`; remove `sources.yml`, the evidence-card collection and `check-sources.mjs`. The site must build with no visible change except citation links, and the Vercel preview must pass. Close #8. | #8 | E2 | ci | in progress (progress: claimed 2026-12-07) |
+| E3 | Spinal Tap joins the npm workspace; `<Source>` and `<Evidence>` read through `@freeweights/evidence`; remove `sources.yml`, the evidence-card collection and `check-sources.mjs`. The site must build with no visible change except citation links, and the Vercel preview must pass. Close #8. | #8 | E2 | ci | done |
 | X1 | Read the 14 published corrections and update records where a correction changes a number or claim used (issue #12, item 1). | #12 | | ci | todo |
 | X2 | Find DOIs for the 8 records without one and re-check `kong-2025-sleep-deprivation` (issue #12, item 2). | #12 | | ci | todo |
 | M1 | Focused literature pass on GRADE and its adaptations for exercise and sports science, and PRISMA-style reporting for non-Cochrane reviews. Notes and evidence records under `research/method/`. | #6 | | ci | todo |
@@ -85,7 +85,7 @@ Runs add one line here in their PR: date, step, PR, result.
   record's `design`, `sample` and `population`. Only `hayden-2021-cochrane` and `owen-2020-bjsm-nma`
   have a source-reported `certainty`; every other card certainty was Spinal Tap's own and is now the
   finding's `grade`. The card's coloured certainty border needs a new rule based on `grade`.
-- **Card and article text that the sources do not support (for E3 to fix, or R1 to re-check):**
+- **Card and article text that the sources do not support (E3 did not fix these; R1 re-checks them):**
   `deadlift-loads-2022` card says the spine "tolerates" 5-18 kN in trained lifters; the review (written
   for military training) says shear is 2-4 times injury thresholds and calls repetitive deadlifting
   possibly harmful. `kent-2023-restore` -4.7 should be -4.6. `zhong-2017-resorption` CI is printed as
@@ -96,3 +96,8 @@ Runs add one line here in their PR: date, step, PR, result.
 - **Not read in E2:** the WHO and JOSPT guideline texts (blocked in E1), so their card findings are
   graded `promising` with no certainty; the Ramirez 2022 (`deadlift-loads-2022`) full text (PMC blocked);
   the 13 web sources, recorded from `sources.yml` as further reading.
+- **From E3:** cards now show the record's own finding text, so card wording changed (and the `nice-ng59`,
+  `kent-2023-restore` and `zhong-2017-resorption` card errors are gone from the cards). Article prose
+  that repeats those errors was not touched. The article sources list still shows "Tier A/B/C", now derived
+  from `licence.reuse` (copy/summarise/link), so OpenStax shows Tier B. `LICENSE-content.md` still lists
+  OpenStax as CC BY 4.0 (owner to decide, see above).

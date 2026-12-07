@@ -1,0 +1,26 @@
+# Evidence cards: which finding of which evidence record (evidence/sources/<id>.yml) Spinal Tap shows as a
+# card, and the /evidence/ topic it is listed under. <Evidence id="<record id>" /> renders the card.
+- {id: adams-2005-spine-biomechanics, finding: 2, topic: biomechanics}
+- {id: belavy-2017-running-disc, finding: 0, topic: biomechanics}
+- {id: brinjikji-2015-degeneration, finding: 0, topic: imaging}
+- {id: brinjikji-2015-meta, finding: 0, topic: imaging}
+- {id: callaghan-2001-disc-herniation, finding: 0, topic: biomechanics}
+- {id: deadlift-loads-2022, finding: 0, topic: biomechanics}
+- {id: hayden-2021-cochrane, finding: 0, topic: treatment}
+- {id: helms-rpe-rir, finding: 0, topic: training}
+- {id: jospt-2021-lbp-cpg, finding: 1, topic: treatment}
+- {id: kent-2023-restore, finding: 0, topic: treatment}
+- {id: lancet-2018-lbp-series, finding: 0, topic: treatment}
+- {id: louw-2016-pne, finding: 0, topic: pain-science}
+- {id: mcgill-1999-endurance-norms, finding: 0, topic: training}
+- {id: nice-ng59, finding: 1, topic: treatment}
+- {id: overley-2016, finding: 0, topic: return-to-sport}
+- {id: owen-2020-bjsm-nma, finding: 0, topic: treatment}
+- {id: xie-2024-disc-resorption, finding: 0, topic: imaging}
+- {id: schoenfeld-2017-volume, finding: 0, topic: training}
+- {id: sedrak-2021, finding: 0, topic: return-to-sport}
+- {id: steele-2014-lumbar-extension, finding: 0, topic: treatment}
+- {id: tataryn-2021, finding: 0, topic: treatment}
+- {id: volume-landmarks, finding: 0, topic: training}
+- {id: who-2023-clbp, finding: 1, topic: treatment}
+- {id: zhong-2017-resorption, finding: 0, topic: imaging}

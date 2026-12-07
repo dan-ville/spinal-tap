@@ -17,5 +17,5 @@ findings:
   grade: speculative
 limitations: [Non-randomised (two different preseasons); 6 weeks; estimated squat 1RM; APRE included sets to failure.]
 topics: [programming/autoregulation]
-cited_in: [research/theses/strength-and-mobility/notes/programming-and-periodization.md]
+cited_in: [apps/spinal-tap/src/content/articles/self-coaching/seven-ways-self-coached-lifters-fail.mdx, apps/spinal-tap/src/content/articles/training-science/progression-models.mdx, research/theses/strength-and-mobility/notes/programming-and-periodization.md]
 checked: {date: 2026-11-24, by: chapter 4 literature researcher, notes: "E2 (2026-12-07): also Spinal Tap's mann-2010-apre; licence added."}
