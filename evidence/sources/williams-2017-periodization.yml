@@ -10,6 +10,7 @@ design: meta-analysis
 population: Adults and adolescents (15-71 y; 53% of effects untrained) in periodized vs non-periodized RT trials measuring squat, bench or leg-press 1RM (1988-2015); volume equated in 45 of 81 effects (7 of 18 studies)
 sample: {studies: 18, participants: 612}
 read_level: full-text
+licence: {spdx: "publisher: abstract free, full text paywalled", reuse: link}
 findings:
 - claim: Periodized RT produced larger 1RM gains than non-periodized RT.
   effect: ES = 0.43 (95% CI 0.27 to 0.58), P < 0.001; 81 effects from 18 studies
@@ -33,4 +34,4 @@ cited_in: [research/theses/strength-and-mobility/chapters/04-programming-and-per
 checked:
   date: 2026-11-24
   by: verification pass
-  notes: 'Ch4 verification: Full text read from a copy of the published PDF hosted on a third-party site (fisiologiadelejercicio.com); Springer page blocked. ES 0.43 (0.27-0.58), 81 effects/18 studies, moderators match. Added: 612 participants; volume equated in 45/81 effects; multilevel ES 0.38; outlier-trimmed ES 0.23; volume not a significant moderator. Old limitation saying volume was not equated was wrong. | Earlier check by chapter 4 literature researcher'
+  notes: 'Ch4 verification: Full text read from a copy of the published PDF hosted on a third-party site (fisiologiadelejercicio.com); Springer page blocked. ES 0.43 (0.27-0.58), 81 effects/18 studies, moderators match. Added: 612 participants; volume equated in 45/81 effects; multilevel ES 0.38; outlier-trimmed ES 0.23; volume not a significant moderator. Old limitation saying volume was not equated was wrong. | Earlier check by chapter 4 literature researcher | E2 (2026-12-07): Spinal Tap''s williams-2017-periodization-meta (same paper; E3 renames the citation). Licence added.'
