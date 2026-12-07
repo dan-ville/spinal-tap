@@ -1,6 +1,5 @@
 ---
-import { parse } from 'yaml';
-import raw from '../content/sources/sources.yml?raw';
+import { authorList, record, tier } from '../lib/evidence';
 import Base from './Base.astro';
 import Disclaimer from '../components/Disclaimer.astro';
 import Notes from '../components/Notes.astro';
@@ -16,13 +15,8 @@ interface Props {
   next?: Nav;
 }
 const { title, slug, track, sources, headings, prev, next } = Astro.props;
-const registry = parse(raw) ?? {};
 const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
-const resolved = sources.map((id) => {
-  const s = registry[id];
-  if (!s) throw new Error(`Article "${title}": unknown source id "${id}"`);
-  return s;
-});
+const resolved = sources.map((id) => record(id, `Article "${title}"`));
 ---
 <Base title={title}>
     <main class="article">
@@ -40,7 +34,7 @@ const resolved = sources.map((id) => {
       <section class="sources">
         <h2 id="sources">Sources</h2>
         <ul>{resolved.map((s) => (
-          <li><a href={s.url}>{s.title}</a>{s.author && ` — ${s.author}`}{s.year && ` (${s.year})`} <span class="tier">Tier {s.tier}</span></li>
+          <li><a href={s.url}>{s.title}</a> — {authorList(s)} ({s.year}) <span class="tier">Tier {tier(s)}</span></li>
         ))}</ul>
       </section>
       <nav class="prevnext" aria-label="Article navigation">

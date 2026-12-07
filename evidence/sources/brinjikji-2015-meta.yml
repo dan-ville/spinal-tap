@@ -22,5 +22,5 @@ findings:
 limitations:
   - "Case-control comparisons across 14 studies; symptomatic groups included radicular symptoms; imprecise estimates."
 topics: [low-back-pain/imaging]
-cited_in: []
+cited_in: [apps/spinal-tap/src/content/articles/pain-science/pain-vs-damage.mdx, apps/spinal-tap/src/content/articles/pain-science/what-imaging-tells-you.mdx, apps/spinal-tap/src/content/articles/pathology/bulge-protrusion-extrusion.mdx, apps/spinal-tap/src/content/articles/pathology/degeneration-and-asymptomatic-findings.mdx]
 checked: {date: 2026-12-07, by: "research runs E1 and E2", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 26359154. E2: evidence card brinjikji-2015-meta maps to finding 0; card certainty 'moderate' was Spinal Tap's own judgement; grade 'promising' kept. The card lists Modic 1 change (OR about 4) as significant; finding 1 records that any Modic change was not, so check the Modic 1 subgroup in the full text."}

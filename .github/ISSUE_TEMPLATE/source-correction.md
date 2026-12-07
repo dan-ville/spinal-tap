@@ -5,7 +5,7 @@ title: "[source] "
 labels: sources
 ---
 
-**Source id** (from `src/content/sources/sources.yml`):
+**Source id** (an evidence record id from `evidence/sources/`):
 
 **Where it is cited** (article or evidence card path):
 

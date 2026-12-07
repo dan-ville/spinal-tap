@@ -1,13 +1,12 @@
 ---
-// Inline citation that resolves a sources.yml id to its title/url. Usage in MDX (no import needed):
+// Inline citation that resolves an evidence record id (evidence/sources/<id>.yml) to its title/url.
+// Usage in MDX (no import needed):
 //   <Source id="openstax-ap-2e" />            → linked short cite
 //   <Source id="openstax-ap-2e">ch. 7</Source> → linked cite with custom text
-import { parse } from 'yaml';
-import raw from '../content/sources/sources.yml?raw';
+import { authorList, record, tier } from '../lib/evidence';
 interface Props { id: string }
 const { id } = Astro.props;
-const src = parse(raw)?.[id];
-if (!src) throw new Error(`Source: unknown source id "${id}"`);
+const r = record(id, 'Source');
 ---
-<a class="source" href={src.url} data-tier={src.tier}><slot>{src.author ? `${src.author}, ` : ''}{src.year}</slot></a>
+<a class="source" href={r.url} title={r.title} data-tier={tier(r)}><slot>{authorList(r)}, {r.year}</slot></a>
 <style>.source { font-size: 0.9em; }</style>

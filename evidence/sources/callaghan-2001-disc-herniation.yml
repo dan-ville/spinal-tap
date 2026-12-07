@@ -19,5 +19,5 @@ findings:
 limitations:
   - "Animal tissue in vitro; specimen numbers not given in the abstract."
 topics: [biomechanics/disc-injury]
-cited_in: []
+cited_in: [apps/spinal-tap/src/content/articles/biomechanics/flexion-compression.mdx, apps/spinal-tap/src/content/articles/rehab/mcgill-approach-and-critics.mdx, apps/spinal-tap/src/content/articles/training-science/strongman-loading.mdx]
 checked: {date: 2026-12-07, by: "research runs E1 and E2", notes: "Replaces Spinal Tap's callaghan-mcgill (id now follows first author and year; Spinal Tap citations need the new id, step E3). DOI and PMID confirmed in PubMed. Abstract read. E2: evidence card callaghan-mcgill maps to finding 0; card certainty 'low' was Spinal Tap's own judgement; grade 'speculative' kept."}

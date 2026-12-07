@@ -22,5 +22,5 @@ findings:
 limitations:
   - "Narrative review by the authors of the approach; the effect claims summarise other trials."
 topics: [pain-science/education]
-cited_in: []
+cited_in: [apps/spinal-tap/src/content/articles/pain-science/graded-exposure.mdx, apps/spinal-tap/src/content/articles/pain-science/pain-vs-damage.mdx, apps/spinal-tap/src/content/articles/pain-science/sensitization.mdx, apps/spinal-tap/src/content/articles/pain-science/what-imaging-tells-you.mdx, apps/spinal-tap/src/content/articles/rehab/cognitive-functional-therapy.mdx]
 checked: {date: 2026-12-07, by: "research run E2", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 26051220. Spinal Tap cites it for the protective-output model of pain."}

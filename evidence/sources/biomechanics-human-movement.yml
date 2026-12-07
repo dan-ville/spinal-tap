@@ -18,5 +18,5 @@ findings:
 limitations:
   - "Introductory textbook. Authors and licence could not be re-read in this run (the site returned a bot check); carried over from sources.yml."
 topics: [biomechanics/spinal-load]
-cited_in: []
+cited_in: [apps/spinal-tap/src/content/articles/biomechanics/deadlift-and-squat-spinal-loads.mdx, apps/spinal-tap/src/content/articles/biomechanics/torque-and-moment-arms.mdx]
 checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml (tier A). Book page blocked by a bot check on 2026-12-07; authors, year and licence unconfirmed. Finding records how Spinal Tap uses it (moment arms; estimated spinal loads)."}

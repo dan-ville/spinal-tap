@@ -13,8 +13,8 @@ data are attributed in [ATTRIBUTION.md](ATTRIBUTION.md).
 ## Tier A sources
 
 Tier A sources are openly licensed works whose text and figures this site copies
-and adapts. Every Tier A entry in `src/content/sources/sources.yml` is listed
-here by id.
+and adapts. Every evidence record (`evidence/sources/<id>.yml`) with
+`licence.reuse: copy` that this site cites is listed here by id.
 
 | id | title | url | licence |
 |----|-------|-----|---------|
@@ -27,4 +27,4 @@ here by id.
 
 Wikimedia Commons files are licensed per file; the licence and author are
 recorded in the caption wherever one is used. Tier B and C sources are cited
-and linked but never copied; see `sources.yml` for their terms.
+and linked but never copied; see each evidence record's `licence` for their terms.

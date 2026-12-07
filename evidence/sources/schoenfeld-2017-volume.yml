@@ -22,7 +22,7 @@ findings:
 limitations:
 - Few studies above 10 sets/week at the time; mixed training status; percentage gains derived from mixed measures.
 topics: [hypertrophy/volume]
-cited_in: [research/theses/strength-and-mobility/chapters/03-dose-response.md, research/theses/strength-and-mobility/notes/dose-response.md]
+cited_in: [apps/spinal-tap/src/content/articles/self-coaching/daily-decision-tree.mdx, apps/spinal-tap/src/content/articles/self-coaching/seven-ways-self-coached-lifters-fail.mdx, apps/spinal-tap/src/content/articles/self-coaching/weekly-and-block-reviews.mdx, apps/spinal-tap/src/content/articles/self-coaching/writing-your-first-block.mdx, apps/spinal-tap/src/content/articles/training-science/deloads.mdx, apps/spinal-tap/src/content/articles/training-science/periodization.mdx, apps/spinal-tap/src/content/articles/training-science/progression-models.mdx, apps/spinal-tap/src/content/articles/training-science/rpe-and-rir.mdx, apps/spinal-tap/src/content/articles/training-science/volume-intensity-frequency.mdx, apps/spinal-tap/src/content/articles/training-science/workload-spikes-and-acwr.mdx, research/theses/strength-and-mobility/chapters/03-dose-response.md, research/theses/strength-and-mobility/notes/dose-response.md]
 checked:
   date: 2026-11-24
   by: verification pass

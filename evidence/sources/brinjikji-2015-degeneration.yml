@@ -19,5 +19,5 @@ findings:
 limitations:
   - "Prevalence estimates are modelled across studies with different imaging methods and definitions; English-language studies to April 2014."
 topics: [low-back-pain/imaging]
-cited_in: []
+cited_in: [apps/spinal-tap/src/content/articles/pain-science/what-imaging-tells-you.mdx, apps/spinal-tap/src/content/articles/pathology/bulge-protrusion-extrusion.mdx, apps/spinal-tap/src/content/articles/pathology/degeneration-and-asymptomatic-findings.mdx, apps/spinal-tap/src/content/articles/pathology/natural-history-and-resorption.mdx, apps/spinal-tap/src/content/articles/pathology/when-imaging-is-warranted.mdx]
 checked: {date: 2026-12-07, by: "research runs E1 and E2", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 25430861. Grade provisional until the M2 rubric. E2: evidence card brinjikji-2015-degeneration maps to finding 0; card certainty 'moderate' was Spinal Tap's own judgement (the review reports no GRADE rating); grade 'established' kept."}

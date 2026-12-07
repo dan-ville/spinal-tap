@@ -35,7 +35,7 @@ export const EXPLANATIONS:Record<string,string> = {
 };
 export function explanation(name:string,system:SystemId){return EXPLANATIONS[name.toLowerCase()] ?? SYSTEMS.find(s=>s.id===system)?.description ?? '';}
 // Lumbar-spine preset. Concept ids resolved from public/models/atlas.json by name (bilateral concepts cover both sides).
-// Verified against atlas.json by scripts/check-sources.mjs.
+// Verified against atlas.json by scripts/check-content.mjs.
 export const LUMBAR_PRESET:string[] = [
  'FMA13072','FMA13073','FMA13074','FMA13075','FMA13076', // first..fifth lumbar vertebra
  'FMA16033','FMA16034','FMA16035','FMA16036','FMA16037', // intervertebral disk of first..fifth lumbar vertebra

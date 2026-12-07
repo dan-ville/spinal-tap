@@ -1,6 +1,6 @@
 # Plan exit gates (docs/plan.md §4). /plan/ renders them; the Gates sheet of the downloadable tracker
 # is generated from them. After editing, rebuild the tracker: python3 scripts/templates/build-tracker.py
-# Every gate needs either `source` (an id in sources.yml) or `tag: heuristic | proposed`;
+# Every gate needs either `source` (an evidence record id, evidence/sources/<id>.yml) or `tag: heuristic | proposed`;
 # scripts/check-plan.mjs fails the build otherwise. `text` is the measurement as the tracker shows it;
 # `plain` is the same gate in everyday words for the plan page.
 - phase: 0

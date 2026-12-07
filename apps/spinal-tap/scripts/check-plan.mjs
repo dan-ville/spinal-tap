@@ -1,11 +1,12 @@
 // Fails if any gate in src/data/gates.yml lacks a stable unique id, a 0–4 phase, text, a plain reading, or both a
 // known source id and a heuristic/proposed tag; if a phase has no <Gate phase={n} /> on src/pages/plan.mdx; if a
-// <Source> or <Tag source> on the plan names an unknown source; or if src/data/glossary.yml has an entry without
+// <Source> or <Tag source> on the plan names an unknown evidence record; or if src/data/glossary.yml has an entry without
 // term/short/group, a `see` that is not a site path, or a <Term id> on the plan that it does not define.
 import { readFileSync } from "node:fs";
 import { parse } from "yaml";
+import { loadRecords } from "@freeweights/evidence";
 
-const registry = parse(readFileSync("src/content/sources/sources.yml", "utf8")) ?? {};
+const registry = Object.fromEntries(loadRecords().byId);
 const gates = parse(readFileSync("src/data/gates.yml", "utf8")) ?? [];
 const glossary = parse(readFileSync("src/data/glossary.yml", "utf8")) ?? {};
 const text = readFileSync("src/pages/plan.mdx", "utf8");

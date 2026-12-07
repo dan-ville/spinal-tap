@@ -71,8 +71,9 @@ All are recorded in the design doc. In short:
   Install with `npm ci` at the root; `npx freeweights-evidence check` is what CI runs.
 - **Proxy:** in cloud sessions, Node's `fetch` needs `NODE_USE_ENV_PROXY=1` (Node 22.21 or newer).
   The CLI sets it and re-runs itself when `HTTPS_PROXY` is set.
-- **Spinal Tap** is still its own npm project (`apps/spinal-tap`, own lockfile), and its atlas has a
-  separate install. Its Vercel project's Root Directory is `apps/spinal-tap`.
+- **Spinal Tap** is a workspace of the root package since research step E3 (#8): install with `npm ci`
+  at the root. Its atlas still has a separate install. Its Vercel project's Root Directory is
+  `apps/spinal-tap`; `vercel.json` installs from the root (`cd ../..`).
 - **Branch:** sessions develop on `claude/affectionate-hypatia-newolb`, restarted from `main` after
   each merge.
 
