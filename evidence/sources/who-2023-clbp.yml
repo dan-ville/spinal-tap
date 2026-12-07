@@ -16,9 +16,13 @@ findings:
     effect: "Scope statement; recommendation strengths and certainty are in the guideline text"
     grade: convention
     caveats: "Spinal Tap's card lists conditional recommendations for education, structured exercise, needling, spinal manipulation, massage and CBT, recommendations against braces, traction, TENS and opioids, and mostly low or very-low certainty. Not re-read in this run; checked in step E2."
+  - claim: "Structured exercise programmes, patient education and some psychological therapies are recommended for chronic primary low back pain in adults; several common passive and pharmacological options are recommended against."
+    effect: "Conditional recommendations, as stated in Spinal Tap's card; guideline text not re-read"
+    grade: promising
+    caveats: "Most recommendations are conditional and the underlying evidence was graded low to very low certainty. The guideline covers chronic primary LBP only and excludes specific causes (fracture, infection, malignancy, radiculopathy with deficit). Effect sizes for exercise versus other active care are small."
 limitations:
   - "Only WHO's publication page (overview) was read in this run; NCBI Bookshelf and WHO IRIS returned bot checks."
   - "Licence carried over from sources.yml (CC BY-NC-SA 3.0 IGO, WHO's usual licence); NonCommercial, so summarise rather than copy."
 topics: [low-back-pain/guidelines]
 cited_in: []
-checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml. Title, scope and ISBN read from who.int/publications/i/item/9789240081789 on 2026-12-07. Guideline text not reachable from this environment."}
+checked: {date: 2026-12-07, by: "research runs E1 and E2", notes: "Migrated from Spinal Tap sources.yml. Title, scope and ISBN read from who.int/publications/i/item/9789240081789 on 2026-12-07. Guideline text not reachable from this environment. E2: evidence card who-2023-clbp maps to finding 1; card certainty 'low' summarises WHO's own GRADE ratings, which could not be re-read here, so no certainty is recorded yet. The card's claim is a new finding graded 'promising' until the guideline text is read."}

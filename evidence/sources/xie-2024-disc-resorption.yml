@@ -15,6 +15,7 @@ findings:
   - claim: "Across 34 studies, about three-quarters of lumbar disc herniations managed conservatively resorbed, with wide variation between studies."
     effect: "76.6% (1684 of 2199); range 20% to 96.2%"
     grade: promising
+    caveats: "Study designs and regression definitions vary and the pooled percentage should be read as an approximate range rather than a precise rate. Regression on imaging is not the same as recovery, and recovery often precedes it; the finding supports patience with conservative care, not a guarantee of outcome for any one person. Licence and full-text access were confirmed through PMC at the time of registration; check the record if the figures are quoted exactly."
   - claim: "Larger and sequestered or prolapsed herniations, and herniations with more inflammatory response, are reported as more likely to resorb; macrophage infiltration is the main proposed mechanism."
     effect: "Narrative synthesis of 25 (predictor) and 22 (mechanism) papers; no pooled estimate"
     grade: speculative
@@ -22,4 +23,4 @@ limitations:
   - "Simple pooling of proportions without a meta-analytic model; heterogeneous imaging intervals and definitions of resorption."
 topics: [low-back-pain/disc-herniation]
 cited_in: []
-checked: {date: 2026-12-07, by: "research run E1", notes: "Replaces Spinal Tap's resorption-2025-review (described as 'Spontaneous regression of lumbar disc herniation: systematic review (2025)', PMC11820193). PMC11820193 is this paper (PubMed 39944739), published 2024, so the id follows the first author and year. Spinal Tap citations need the new id (step E3). Abstract read from PubMed."}
+checked: {date: 2026-12-07, by: "research runs E1 and E2", notes: "Replaces Spinal Tap's resorption-2025-review (described as 'Spontaneous regression of lumbar disc herniation: systematic review (2025)', PMC11820193). PMC11820193 is this paper (PubMed 39944739), published 2024, so the id follows the first author and year. Spinal Tap citations need the new id (step E3). Abstract read from PubMed. E2: evidence card resorption-2025-review maps to finding 0; card resorption-2025-review maps here; its certainty 'moderate' was Spinal Tap's own judgement; grade 'promising' kept. The card's 'most within about six months' is not in the abstract."}

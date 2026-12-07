@@ -47,7 +47,7 @@ a step is done only when `main`'s copy of this table says `done`.
 | id | Step | Issue | needs | gate | status |
 |---|---|---|---|---|---|
 | E1 | Extend the record format (`licence`, new `design` values, `findings[].certainty`) in `@freeweights/evidence`, with tests. Create or extend records for Spinal Tap sources 1–25 of `apps/spinal-tap/src/content/sources/sources.yml`. | #8 | | ci | done |
-| E2 | Records for sources 26–51. Map the 24 evidence cards (`apps/spinal-tap/src/content/evidence/`) onto their records' findings, converting Spinal Tap's own certainty judgements to grades and noting it in `checked`. | #8 | E1 | ci | todo |
+| E2 | Records for sources 26–51. Map the 24 evidence cards (`apps/spinal-tap/src/content/evidence/`) onto their records' findings, converting Spinal Tap's own certainty judgements to grades and noting it in `checked`. | #8 | E1 | ci | done |
 | E3 | Spinal Tap joins the npm workspace; `<Source>` and `<Evidence>` read through `@freeweights/evidence`; remove `sources.yml`, the evidence-card collection and `check-sources.mjs`. The site must build with no visible change except citation links, and the Vercel preview must pass. Close #8. | #8 | E2 | ci | todo |
 | X1 | Read the 14 published corrections and update records where a correction changes a number or claim used (issue #12, item 1). | #12 | | ci | todo |
 | X2 | Find DOIs for the 8 records without one and re-check `kong-2025-sleep-deprivation` (issue #12, item 2). | #12 | | ci | todo |
@@ -61,13 +61,14 @@ a step is done only when `main`'s copy of this table says `done`.
 
 Runs add one line here in their PR: date, step, PR, result.
 - 2026-12-07, E1, PR on `claude/research-E1`: schema tests and docs; 25 records for sources 1-25 (23 new, `foster-2018-lbp-treatment` split out, `belavy-2017-running-disc` extended); four wrong identifiers and one wrong licence found in `sources.yml`.
-- 2026-12-07, E2, in progress on `claude/research-E2`.
+- 2026-12-07, E2, PR on `claude/research-E2`: 21 new records for sources 26-51, 5 existing records extended (two under other ids); all 24 evidence cards mapped to findings, card certainties converted or confirmed; card errors listed under Notes.
 
 ## Notes for later steps
 
 - **Ids that change (E3 rewrites the citations):** `adams-dolan` → `adams-2005-spine-biomechanics`,
   `callaghan-mcgill` → `callaghan-2001-disc-herniation`, `resorption-2025-review` →
-  `xie-2024-disc-resorption`, `belavy-2017` → `belavy-2017-running-disc`. The Lancet series id stays on
+  `xie-2024-disc-resorption`, `belavy-2017` → `belavy-2017-running-disc`, `schoenfeld-volume` → `schoenfeld-2017-volume`,
+  `williams-2017-periodization-meta` → `williams-2017-periodization` (both records already existed). The Lancet series id stays on
   its first paper; its treatment claims now have `foster-2018-lbp-treatment`. Every other Spinal Tap id
   is kept as the record id.
 - **For E2 (cards):** cards whose text E1 could not check or found out of date: `nice-ng59` (NICE
@@ -77,3 +78,21 @@ Runs add one line here in their PR: date, step, PR, result.
   (full-text numbers).
 - **For the owner:** OpenStax *Anatomy and Physiology 2e* is CC BY-NC-SA 4.0, not CC BY 4.0.
   Spinal Tap's prose is CC BY-SA 4.0, so any text or figure adapted from it needs checking.
+- **For E3 (cards → findings, set in E2):** each card maps to one finding, by index (0-based). The
+  record's `checked.notes` says which. All map to finding 0 except: `adams-dolan` →
+  `adams-2005-spine-biomechanics` 2, `jospt-2021-lbp-cpg` 1, `who-2023-clbp` 1, `nice-ng59` 1 (the
+  card spans findings 1-4). Cards' design and population text is not carried over; build them from the
+  record's `design`, `sample` and `population`. Only `hayden-2021-cochrane` and `owen-2020-bjsm-nma`
+  have a source-reported `certainty`; every other card certainty was Spinal Tap's own and is now the
+  finding's `grade`. The card's coloured certainty border needs a new rule based on `grade`.
+- **Card and article text that the sources do not support (for E3 to fix, or R1 to re-check):**
+  `deadlift-loads-2022` card says the spine "tolerates" 5-18 kN in trained lifters; the review (written
+  for military training) says shear is 2-4 times injury thresholds and calls repetitive deadlifting
+  possibly harmful. `kent-2023-restore` -4.7 should be -4.6. `zhong-2017-resorption` CI is printed as
+  51-69%, not 51-80%. `nice-ng59` card still has the removed psychological-therapy recommendations and
+  "updated 2020". The passive-therapies article says massage had "little effect on function"; Furlan 2015
+  found short-term gains against inactive controls. `rubinstein-2011-cochrane-smt` was superseded by a
+  January 2026 Cochrane update (CD008112.pub3), not yet read.
+- **Not read in E2:** the WHO and JOSPT guideline texts (blocked in E1), so their card findings are
+  graded `promising` with no certainty; the Ramirez 2022 (`deadlift-loads-2022`) full text (PMC blocked);
+  the 13 web sources, recorded from `sources.yml` as further reading.

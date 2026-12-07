@@ -23,4 +23,4 @@ limitations:
   - "Small healthy sample; the absolute hold times are in the full text, not the abstract."
 topics: [low-back-pain/assessment]
 cited_in: []
-checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 10453772. The absolute endurance times Spinal Tap uses must come from the full text and were not checked in this run."}
+checked: {date: 2026-12-07, by: "research runs E1 and E2", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 10453772. The absolute endurance times Spinal Tap uses must come from the full text and were not checked in this run. E2: evidence card mcgill-1999-endurance-norms maps to finding 0; card certainty 'low' was Spinal Tap's own judgement; grade 'promising' kept. The card's absolute hold times and ratio targets are not in the abstract."}

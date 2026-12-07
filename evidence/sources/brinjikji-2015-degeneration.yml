@@ -15,8 +15,9 @@ findings:
   - claim: "Imaging signs of spinal degeneration are common in people without back pain and become more common with age."
     effect: "Modelled prevalence at age 20 vs 80: disc degeneration 37% to 96%; disc bulge 30% to 84%; disc protrusion 29% to 43%; annular fissure 19% to 29%"
     grade: established
+    caveats: "These are prevalence figures in pain-free people, not proof that imaging findings are irrelevant. The companion meta-analysis (brinjikji-2015-meta) shows some of the same findings are more common in people with pain, so read the two cards together. Studies varied in imaging technique and reporting definitions, and prevalence was pooled across heterogeneous populations."
 limitations:
   - "Prevalence estimates are modelled across studies with different imaging methods and definitions; English-language studies to April 2014."
 topics: [low-back-pain/imaging]
 cited_in: []
-checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 25430861. Grade provisional until the M2 rubric."}
+checked: {date: 2026-12-07, by: "research runs E1 and E2", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 25430861. Grade provisional until the M2 rubric. E2: evidence card brinjikji-2015-degeneration maps to finding 0; card certainty 'moderate' was Spinal Tap's own judgement (the review reports no GRADE rating); grade 'established' kept."}

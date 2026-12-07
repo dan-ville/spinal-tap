@@ -20,4 +20,4 @@ limitations:
   - "Not a systematic review; literature to December 2012."
 topics: [low-back-pain/exercise]
 cited_in: []
-checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 24328452."}
+checked: {date: 2026-12-07, by: "research runs E1 and E2", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 24328452. E2: evidence card steele-2014-lumbar-extension maps to finding 0; card certainty 'low' was Spinal Tap's own judgement; grade 'contested' kept. The card's claim that isolated lumbar extension training reverses deconditioning goes beyond the abstract."}

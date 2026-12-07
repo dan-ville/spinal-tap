@@ -20,4 +20,4 @@ limitations:
   - "Eight trials, 408 participants; general-exercise comparators varied; no GRADE rating reported in the abstract."
 topics: [low-back-pain/exercise]
 cited_in: []
-checked: {date: 2026-12-07, by: "research run E1", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 33683497. CC BY 4.0 confirmed by OpenAlex (gold OA)."}
+checked: {date: 2026-12-07, by: "research runs E1 and E2", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 33683497. CC BY 4.0 confirmed by OpenAlex (gold OA). E2: evidence card tataryn-2021 maps to finding 0; card certainty 'low' was Spinal Tap's own judgement; grade 'promising' kept."}
