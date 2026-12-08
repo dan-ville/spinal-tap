@@ -27,5 +27,5 @@ limitations:
   - "Superseded: Cochrane published an update in January 2026 (CD008112.pub3). Spinal Tap still cites the 2011 version; the update has not been read here."
   - "Search to June 2009; only 9 of 26 trials at low risk of bias."
 topics: [low-back-pain/passive-therapy]
-cited_in: [apps/spinal-tap/src/content/articles/rehab/passive-therapies.mdx]
+cited_in: [apps/spinal-tap/src/content/articles/rehab/passive-therapies.mdx, research/METHODS.md]
 checked: {date: 2026-12-07, by: "research run E2", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 21328304, which links the 2026 update. Certainty is the review's own GRADE rating."}

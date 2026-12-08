@@ -22,4 +22,4 @@ limitations:
   - "Also published in the Cochrane Database Syst Rev (ED000178), Campbell Syst Rev and JBI Evid Synth."
 topics: [methods/ai-disclosure]
 cited_in: [research/METHODS.md, research/method/notes.md, research/templates/protocol.md]
-checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; Six-point statement read in the PubMed abstract (it is the statement itself); RAISE not read."}
+checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; Six-point statement read in the PubMed abstract (it is the statement itself); RAISE not read. M3: RAISE version 4 read in full as thomas-2026-raise."}

@@ -16,7 +16,8 @@ findings:
     effect: "643 studies, 6574 effect sizes; Bayesian hierarchical meta-analysis"
     grade: promising
     caveats: "Pre-post effect sizes include non-training change; the tails suggest SMDpre is often overestimated."
-limitations: []
+limitations:
+  - "Thresholds are for pre-post change within a training group (SMDpre), not for differences between groups."
 topics: [methods/statistics, methods/grading]
-cited_in: [research/METHODS.md, research/method/notes.md]
-checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; Thresholds themselves are in the full text, not read: take them from there in M2."}
+cited_in: [research/METHODS.md, research/method/m3-full-texts.md, research/method/notes.md]
+checked: {date: 2026-12-08, by: "research M3", notes: "M1: PubMed abstract read. M3: the journal full text was blocked (Taylor & Francis and the RGU repository both behind Cloudflare challenges); the threshold values were read in the SportRxiv preprint instead (swinton-2021-sc-thresholds-preprint), whose dataset differs (679 studies). Owner to supply the published PDF to compare."}

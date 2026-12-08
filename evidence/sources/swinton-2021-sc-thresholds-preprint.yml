@@ -1,0 +1,32 @@
+id: swinton-2021-sc-thresholds-preprint
+title: "A Bayesian approach to interpret intervention effectiveness in strength and conditioning Part 1: A meta-analysis to derive context-specific thresholds"
+authors: [Swinton PA, Burgess K, Hall A, Greig L, Psyllas J, Aspe R, Maughan P, Murphy A]
+year: 2021
+venue: "SportRxiv preprint, version 1 (7 September 2021)"
+doi: "10.51224/SRXIV.9"
+pmid: null
+url: https://doi.org/10.51224/SRXIV.9
+design: preprint
+population: "Strength and conditioning interventions, 1950s onwards; untrained, recreationally trained and highly trained men and women"
+sample: {studies: 679, participants: null}
+read_level: full-text
+licence: {spdx: CC-BY-4.0, reuse: copy}
+findings:
+  - claim: "Across all strength and conditioning outcomes, small, medium and large pre-post effect sizes (SMDpre, the 0.25, 0.5 and 0.75 quantiles) are well below Cohen's 0.2, 0.5 and 0.8 at the small end and differ by outcome: strength outcomes have the largest thresholds and sprint outcomes the smallest."
+    effect: "All data: small 0.12 (95% CrI 0.11 to 0.14), medium 0.43 (0.42 to 0.45), large 0.78 (0.77 to 0.80); strength vs sprint outcomes: small 0.23 vs 0.02, medium 0.58 vs 0.24, large 0.99 vs 0.56. 8904 effect sizes"
+    grade: promising
+    caveats: "Indirectness: SMDpre is the change within a training group, not a difference between groups, so these thresholds do not grade a between-arm SMD. Preprint version; the published paper (643 studies) may differ."
+  - claim: "Recommended thresholds for a group's pre-post change: strength (1RM, 3RM, isokinetic, isometric) small 0.25, medium 0.60, large 1.0; athletic (agility, jump, power) 0.15, 0.45, 0.75; sprint and explosiveness (sprint time, RFD) 0.05, 0.25, 0.55, each with a range to adjust for context."
+    effect: "Figure 4: strength small 0.25 [0.10 to 0.40], medium 0.60 [0.45 to 0.75], large 1.0 [0.85 to 1.15]; athletic 0.15 [0.00 to 0.30], 0.45 [0.30 to 0.60], 0.75 [0.60 to 0.90]; sprint 0.05 [0.0 to 0.15], 0.25 [0.15 to 0.35], 0.55 [0.40 to 0.70]"
+    grade: convention
+    caveats: "A rounded synthesis by the authors, not a modelled estimate; the bracketed ranges are the authors' adjustment bands, not credible intervals."
+  - claim: "Effect sizes are larger for untrained than highly trained participants, for interventions longer than 10 weeks than shorter than 6 weeks, and for women than men."
+    effect: "Untrained vs trained beta -0.15 (95% CrI -0.26 to -0.05); <6 vs >10 weeks beta 0.29 (0.25 to 0.33); female vs male beta -0.09 (-0.10 to -0.00)"
+    grade: promising
+    caveats: "Pre-post effects include non-training change (no control groups); between-study comparisons."
+limitations:
+  - "Preprint version 1; the journal version (swinton-2022-sc-thresholds) used 643 studies and 6574 effect sizes and adds percentage-improvement thresholds. Its full text was not reachable here, so the published values were not compared."
+  - "No hypertrophy outcomes; no thresholds for between-group differences."
+topics: [methods/statistics, methods/grading]
+cited_in: [research/METHODS.md, research/method/m3-full-texts.md]
+checked: {date: 2026-12-08, by: "research M3", notes: "M3: full text read (SportRxiv v1 PDF). Thresholds from the results (all data, strength vs sprint) and Figure 4 (recommended values)."}
