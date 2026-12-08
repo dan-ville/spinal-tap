@@ -1,0 +1,29 @@
+id: thomas-2026-raise
+title: "Responsible use of AI in evidence SynthEsis (RAISE 2026): 1. Living recommendations for practice; 3. Living guidance for selecting and using AI evidence synthesis tools"
+authors: [Thomas J, Hair K, Noel-Storr A, Aromataris E, Askie L, Berg RC, Chi Y, Clark J, Devane D, McFarlane E, Fletcher I, Gartlehner G, et al]
+year: 2026
+venue: "Open Science Framework, draft for consultation, version 4 (23 September 2026)"
+doi: "10.17605/OSF.IO/FWAUD"
+pmid: null
+url: https://osf.io/fwaud/
+design: consensus
+population: "Everyone in the evidence synthesis ecosystem: funders, AI tool developers, methodologists, evidence synthesists, publishers"
+sample: {studies: null, participants: null}
+read_level: full-text
+licence: {spdx: CC-BY-4.0, reuse: copy}
+findings:
+  - claim: "Evidence synthesists stay accountable for the synthesis, including the decision to use AI and its impact, should justify each use with evidence that it does not undermine rigour, and should keep detailed notes (audit trails, prompt development) for reproducibility."
+    effect: "RAISE 1, recommendations 4.1 to 4.3; no data"
+    grade: convention
+  - claim: "Substantial AI use must be declared: eligibility decisions, risk-of-bias assessment, data extraction, synthesis, certainty ratings (GRADE domains or overall), and drafting text on the strength of evidence; basic writing support is not substantial. The disclosure names the tool, version and dates, the purpose and the steps affected, the justification and validation, any interests, and the limitations."
+    effect: "RAISE 1, recommendations 4.8 and 4.9; no data"
+    grade: convention
+  - claim: "Current LLM summaries are not equivalent to synthesis, and using LLMs to synthesise findings across studies should be avoided for now; LLM help with risk-of-bias assessment or data extraction may be acceptable if evaluated in context and checked by humans."
+    effect: "RAISE 3, section 1 (current state of AI tools); no data"
+    grade: convention
+limitations:
+  - "A living draft for consultation (version 4); the 2025 position statement of Cochrane, Campbell, JBI and CEE supports an earlier version. Re-check the OSF page before quoting."
+  - "RAISE 2 (building and evaluating tools) was not read; it is for tool developers."
+topics: [methods/ai-disclosure]
+cited_in: [research/method/m3-full-texts.md]
+checked: {date: 2026-12-08, by: "research M3", notes: "M3: RAISE 1 (recommendations for evidence synthesists, section 4) and RAISE 3 (section 1) read in full from the OSF files, version 4 of 23 September 2026. Licence from the OSF project (CC BY 4.0)."}

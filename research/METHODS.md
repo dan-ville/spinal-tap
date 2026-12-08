@@ -182,32 +182,67 @@ M1 left three open questions. These are proposed answers; the owner's merge adop
   is expected to win. This follows GRADE's per-outcome risk of bias
   [@guyatt-2011-grade-risk-of-bias] and PERSiST's call to keep risk of bias apart from quality
   [@ardern-2022-persist].
-- **Proposal B: risk-of-bias questions come from RoB 2 and ROBINS-I, without their scoring.** For
-  each trial that carries an estimate, record in a sentence: randomisation and concealment, deviations
-  from the intended training (adherence, supervision), missing outcome data, outcome measurement
-  (Proposal A) and selective reporting. Non-randomised studies use ROBINS-I's confounding and
-  selection questions [@schunemann-2019-grade-robins-i]. RoB 2 itself has not been read in this
-  project yet (follow-on step M3); TESTEX is not used as a risk-of-bias tool.
-- **Proposal C: thresholds are the field's own.** Use the outcome-specific small, medium and large
-  thresholds for strength and conditioning [@swinton-2022-sc-thresholds], not Cohen's 0.2/0.5/0.8,
-  and prefer raw units with a justified threshold over a standardised effect
-  [@caldwell-2020-default-effect-sizes]. For pain and function, use the source's minimal important
-  difference. Swinton 2022's values are in its full text, which has not been read; step M3 adds them
-  here. Until then, a claim states its threshold in raw units or says that none was set.
+- **Proposal B: risk-of-bias questions come from RoB 2 and ROBINS-I, without a score.** RoB 2
+  judges one result (one outcome at one time point), not a whole trial, in five domains
+  [@sterne-2019-rob2]. For each trial that carries an estimate, record one sentence per domain and
+  RoB 2's judgment for it (low risk, some concerns, high risk):
+  1. *Randomisation:* was the sequence random and concealed until assignment, and do baseline
+     differences suggest a problem? Differences compatible with chance are not a bias.
+  2. *Deviations from the intended training:* adherence, supervision, extra training outside the
+     trial, and whether the analysis kept people in their assigned arm. Say whether the claim is about
+     the effect of being assigned to the training (the default) or of doing it as prescribed. An
+     unblinded trial can be low risk here if nothing changed because people knew their arm.
+  3. *Missing outcome data:* were outcomes available for nearly everyone randomised, and if not,
+     could drop-out depend on the outcome (injury, pain, poor progress)?
+  4. *Outcome measurement:* was the method appropriate and the same in both arms, did assessors know
+     the arm, and could that have changed the result? This is where Proposal A applies.
+  5. *Selection of the reported result:* was there a prespecified analysis plan, and could this
+     result have been picked from several tests, muscles, sites or time points?
+
+  The overall judgment for the result is its worst domain; some concerns in several domains can make
+  it high. No points are added up (rule 4). Studies or outcomes missing altogether are judged under
+  publication bias, not here. Non-randomised studies use ROBINS-I's confounding and selection
+  questions [@schunemann-2019-grade-robins-i]. TESTEX is not used as a risk-of-bias tool.
+- **Proposal C: thresholds are the field's own.** Prefer raw units with a justified threshold over a
+  standardised effect [@caldwell-2020-default-effect-sizes]. For pain and function, use the source's
+  minimal important difference. Where only a standardised effect exists, use the field's thresholds,
+  not Cohen's 0.2/0.5/0.8 [@swinton-2022-sc-thresholds]. Swinton's values describe how much a
+  training group changes from pre to post (SMDpre), by outcome [@swinton-2021-sc-thresholds-preprint]:
+
+  | Outcome | Small | Medium | Large |
+  |---|---|---|---|
+  | Strength (1RM, 3RM, isokinetic, isometric) | 0.25 | 0.60 | 1.0 |
+  | Athletic (jump, power, agility) | 0.15 | 0.45 | 0.75 |
+  | Sprint and explosiveness (sprint time, rate of force development) | 0.05 | 0.25 | 0.55 |
+
+  These come from the 2021 preprint (679 studies); the published paper used 643 studies and its
+  full text has not been read, so its values may differ. They grade the size of one group's change,
+  not a difference between arms: a between-arm SMD (failure against non-failure, say) is not "small"
+  or "large" by this table. For a between-arm effect without a raw-unit threshold, the claim states
+  its target as a direction or as "trivial" with the threshold it used, and says that the threshold is
+  this project's choice. Swinton has no values for muscle size.
 
 ### Wording
 
-A claim's verb follows its grade [@santesso-2020-grade-statements]:
+A claim's verb follows its grade, and its size follows the effect [@santesso-2020-grade-statements].
+GRADE's wording is for certainty; `contested` and `convention` are this project's own.
 
 | Grade | Write | Example |
 |---|---|---|
-| `established` | "does", "results in", "reduces" | "Exercise reduces chronic low back pain more than usual care." |
-| `promising` | "probably", "likely", "may" with a reason | "Lengthened partials probably build as much muscle as full range of motion in trained lifters." |
+| `established`, high | "results in", "reduces" | "Compared with other treatments, spinal manipulation results in little to no difference in chronic low back pain in the short term" (high certainty in the 2011 Cochrane review [@rubinstein-2011-cochrane-smt]). |
+| `established`, moderate | "probably", "likely" | "Exercise probably reduces chronic low back pain more than usual care" (moderate certainty [@hayden-2021-cochrane]). |
+| `promising` (low) | "may", "the evidence suggests" | "Lengthened partials may result in little to no difference in growth compared with full range of motion in trained lifters." |
 | `contested` | "the evidence conflicts on whether" | "The evidence conflicts on whether more than 20 weekly sets adds growth in trained lifters." |
-| `speculative` | "might", "it is possible that", "no study has tested" | "Repetitive deadlifting might change spinal loading across a session; no study has measured it." |
+| `speculative` (very low) | "the evidence is very uncertain about", or a direction with "but the evidence is very uncertain"; "no study has tested" where there is no study | "Repetitive deadlifting may change spinal loading across a session, but the evidence is very uncertain; no study has measured it." |
 | `convention` | "common practice is", "by definition", "is" for anatomy | "Common practice is to warm up before heavy lifting." |
 
-Santesso 2020's exact very-low-certainty wording is in its full text, not yet read (step M3).
+- **"Probably" and "likely" are moderate-certainty words.** They do not belong on a `promising`
+  claim: in GRADE's survey 52% rated "likely" unacceptable for low certainty.
+- **Size:** "a large" increase or reduction; no qualifier for a moderate one; "slightly" for a small
+  but important one; "little to no difference" for a trivial or unimportant one. Avoid "does not" for
+  a result near no effect, and never read a wide interval or a non-significant result as no effect.
+- Name the comparator when it is another active option ("more than", "compared with"). Use the
+  wording on either side when a grade was a borderline call, and don't apply it mechanically.
 
 ## Worked examples
 
@@ -304,5 +339,7 @@ contain so it can be repeated and checked [@page-2021-prisma-2020; @rethlefsen-2
 
 ## Not yet read
 
-The full texts of RoB 2, RAISE, Swinton 2022 (threshold values) and Santesso 2020 (very-low wording)
-have not been read. Step M3 reads them and fills in Proposals B and C and the wording table.
+Step M3 read RoB 2, RAISE (version 4), Santesso 2020 and Swinton's 2021 preprint in full (notes:
+[`method/m3-full-texts.md`](method/m3-full-texts.md)). The published Swinton 2022 full text was not
+reachable, so Proposal C's thresholds are the preprint's. RAISE's bearing on step 9 is listed for the
+owner in those notes; step 9 is unchanged.
