@@ -15,7 +15,7 @@ population: RCTs of exercise-based injury prevention in sport
 sample:
   studies: 25
   participants: 26610
-read_level: abstract
+read_level: full-text
 findings:
 - claim: Stretching showed no injury-preventive effect, whereas strength training, proprioception training and multi-component
     programmes reduced injuries.
@@ -33,13 +33,15 @@ cited_in:
 - research/theses/strength-and-mobility/notes/connective-tissue.md
 - research/theses/strength-and-mobility/notes/flexibility-and-range-of-motion.md
 checked:
-  date: '2026-11-24'
-  by: verification pass
-  notes: 'Ch6 verification: PubMed abstract re-read; 25 trials, 26,610 participants; stretching RR 0.963 (0.846 to 1.095);
-    strength RR 0.315 (0.207 to 0.480) confirmed. BMJ PDF returned a challenge page. The strength-vs-stretching contrast
-    is indirect (different trials, populations and comparators) and the strength estimate rests on few trials (see lauersen-2018-strength-injury).
-    | Prior check: chapter 6 literature researcher 2026-11-24; Numbers from PubMed/Europe PMC abstract. Chapter 8 researcher
-    (2026-11-24) added topic injury/strength-training-prevention and cited_in for chapter 8; the strength-training RR
-    rests on few trials (see lauersen-2018-strength-injury). | Ch8 verification (2026-11-24): PubMed abstract re-read;
-    RR 0.315 (0.207 to 0.480) confirmed. Per Lauersen 2018, the 2014 strength-training stratum contained four trials,
-    which are also four of the six trials in lauersen-2018-strength-injury, so the two RRs are not independent evidence.'
+  date: '2026-12-08'
+  by: research step A4 (full-text read)
+  notes: 'A4: full text read (accepted manuscript, Brage NIH repository). Confirmed. Stretching RR from 3 trials (two in army
+    recruits), I2 0%; strength training from 4 trials, I2 0%. | Ch6 verification: PubMed abstract re-read; 25 trials, 26,610
+    participants; stretching RR 0.963 (0.846 to 1.095); strength RR 0.315 (0.207 to 0.480) confirmed. BMJ PDF returned a challenge
+    page. The strength-vs-stretching contrast is indirect (different trials, populations and comparators) and the strength
+    estimate rests on few trials (see lauersen-2018-strength-injury). | Prior check: chapter 6 literature researcher 2026-11-24;
+    Numbers from PubMed/Europe PMC abstract. Chapter 8 researcher (2026-11-24) added topic injury/strength-training-prevention
+    and cited_in for chapter 8; the strength-training RR rests on few trials (see lauersen-2018-strength-injury). | Ch8 verification
+    (2026-11-24): PubMed abstract re-read; RR 0.315 (0.207 to 0.480) confirmed. Per Lauersen 2018, the 2014 strength-training
+    stratum contained four trials, which are also four of the six trials in lauersen-2018-strength-injury, so the two RRs
+    are not independent evidence.'

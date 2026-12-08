@@ -18,20 +18,24 @@ population: 16 participants; calf stretching of 10, 20 or 30 min vs 3 x 12 calf 
 sample:
   studies: null
   participants: 16
-read_level: abstract
+read_level: full-text
+licence: {spdx: CC-BY-4.0, reuse: copy}
 findings:
 - claim: Calf raises to failure reduced plantar-flexor strength more than 10 or 20 min of stretching and as much
     as 30 min, suggesting the 'stretch-induced' deficit after very long stretching is partly generic fatigue.
-  effect: RT strength decrease > 10 and 20 min stretching (p = 0.01-0.02), similar to 30 min
+  effect: RT strength decrease > 10 and 20 min stretching (p = 0.01-0.02), similar to 30 min; mean MVIC change in the
+    treated leg -13% (RT), -7% (30 min), -3% (20 min), -3% (10 min), from Table 1 means
   grade: speculative
 limitations:
 - Small crossover; impractically long stretch durations; title overstates the finding.
+- The participant description repeats the men's age, height and weight for the women (reporting error).
 topics:
 - flexibility/acute-performance
 cited_in:
 - research/theses/strength-and-mobility/chapters/06-flexibility-and-range-of-motion.md
 - research/theses/strength-and-mobility/notes/flexibility-and-range-of-motion.md
 checked:
-  date: '2026-11-24'
-  by: chapter 6 literature researcher
-  notes: Numbers from PubMed/Europe PMC abstract.
+  date: '2026-12-08'
+  by: research step A4 (full-text read)
+  notes: 'A4: full text read (Europe PMC XML, CC BY 4.0). Confirmed; percentage changes computed from Table 1. | Numbers from
+    PubMed/Europe PMC abstract.'

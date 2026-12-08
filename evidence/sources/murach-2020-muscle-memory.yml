@@ -16,15 +16,17 @@ doi: 10.1002/jcsm.12617
 pmid: '32881361'
 url: https://pubmed.ncbi.nlm.nih.gov/32881361/
 design: mechanistic
-population: Adult mice, progressive weighted wheel running, then 6 months detraining
+population: Adult female mice (n = 8-9 per group), 2 months progressive weighted wheel running, then 6 months detraining
 sample:
   studies: null
   participants: null
-read_level: abstract
+read_level: full-text
+licence: {spdx: CC-BY-NC-4.0, reuse: summarise}
 findings:
 - claim: In mice, myonuclei gained with training were lost with detraining in gastrocnemius and plantaris (soleus
     resisted), contradicting strict myonuclear permanence, while miR-1 changes persisted as a possible memory marker.
-  effect: Myonuclear number returned to untrained levels within 6 months in plantaris and gastrocnemius
+  effect: Myonuclear number returned to untrained levels within 6 months in plantaris and gastrocnemius; gastrocnemius
+    miR-1 lower with training and still lower after detraining (P < 0.002)
   grade: contested
 limitations:
 - Mouse model; wheel running is not human resistance training.
@@ -35,8 +37,9 @@ cited_in:
 - research/theses/strength-and-mobility/chapters/05-hypertrophy-methods.md
 - research/theses/strength-and-mobility/notes/hypertrophy-methods.md
 checked:
-  date: '2026-11-24'
-  by: verification pass
-  notes: 'Ch5 verification: PubMed abstract re-read; mouse PoWeR model; myonuclei lost within 6 mo in gastrocnemius
-    and plantaris, soleus resistant. Confirmed. DOI corrected to 10.1002/jcsm.12617. | Prior check: chapter 5 literature
-    researcher 2026-11-24'
+  date: '2026-12-08'
+  by: research step A4 (full-text read)
+  notes: 'A4: full text read (Europe PMC XML, CC BY-NC 4.0). Confirmed; female mice, n = 8-9 per group; plantaris data published
+    earlier. | Ch5 verification: PubMed abstract re-read; mouse PoWeR model; myonuclei lost within 6 mo in gastrocnemius and
+    plantaris, soleus resistant. Confirmed. DOI corrected to 10.1002/jcsm.12617. | Prior check: chapter 5 literature researcher
+    2026-11-24'

@@ -19,17 +19,18 @@ population: Recreationally active adults; supervised pectoral static stretching 
 sample:
   studies: null
   participants: 81
-read_level: abstract
+read_level: full-text
+licence: {spdx: CC-BY-4.0, reuse: copy}
 findings:
-- claim: High-volume pectoral stretching (about 1 h/week) increased bench-press-related maximal strength and pectoral
-    thickness as much as resistance training, while only stretching increased shoulder ROM more than resistance
+- claim: High-volume pectoral stretching (about 1 h/week) increased isometric pectoral strength (tested in the butterfly
+    position) and pectoral thickness as much as machine-butterfly resistance training, while only stretching increased shoulder ROM more than resistance
     training.
   effect: Stretch vs RT strength and thickness d = 0.036-0.087 (p = 0.905-0.983); flexibility stretch > RT d = 0.789
     (p = 0.001)
   grade: speculative
 limitations:
 - Recreationally active, not trained lifters; equipment-assisted stretching; same research group as most stretch-hypertrophy
-  trials; abstract-level read.
+  trials; strength was an isometric test in the trained (butterfly) position, not a bench press.
 topics:
 - mobility/loaded-stretching
 - hypertrophy/muscle-length
@@ -38,9 +39,10 @@ cited_in:
 - research/theses/strength-and-mobility/chapters/06-flexibility-and-range-of-motion.md
 - research/theses/strength-and-mobility/notes/strength-through-range.md
 checked:
-  date: '2026-11-24'
-  by: verification pass
-  notes: 'Ch6 verification: abstract read from full text (PMC11129965); 81 recreationally active participants, 15 min/day
-    4 d/week for 8 weeks; stretch vs RT strength and thickness p = 0.905-0.983, d = 0.036-0.087; flexibility greater
-    with stretching d = 0.789 confirmed. Relevant to chapter 6 claims 7 and 10 (head-to-head flexibility; dose for SMH).
-    | Prior check: chapter 7 literature researcher 2026-11-24'
+  date: '2026-12-08'
+  by: research step A4 (full-text read)
+  notes: 'A4: full text read (Europe PMC XML, CC BY 4.0). Fixed: strength was unilateral isometric force in the butterfly
+    position and the RT group did machine butterflies, not bench press. Numbers confirmed. | Ch6 verification: abstract read
+    from full text (PMC11129965); 81 recreationally active participants, 15 min/day 4 d/week for 8 weeks; stretch vs RT strength
+    and thickness p = 0.905-0.983, d = 0.036-0.087; flexibility greater with stretching d = 0.789 confirmed. Relevant to chapter
+    6 claims 7 and 10 (head-to-head flexibility; dose for SMH). | Prior check: chapter 7 literature researcher 2026-11-24'

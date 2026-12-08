@@ -20,14 +20,19 @@ population: 49 recreationally active participants; twelve 15-min supervised unil
 sample:
   studies: null
   participants: 49
-read_level: abstract
+read_level: full-text
+licence: {spdx: CC-BY-4.0, reuse: copy}
 findings:
 - claim: Hip-flexor stretching increased rectus femoris thickness and isometric knee-extension strength in the shortened
     (70 deg) but not the lengthened (110 deg) position, with inconsistent vastus lateralis effects.
-  effect: RF proximal eta_p2 = 0.24-0.41; distal 0.14-0.40; VL eta_p2 = 0.18 left leg only; strength at 70 deg eta_p2
-    = 0.09-0.21; n.s. at 110 deg
+  effect: Group x time RF proximal eta_p2 = 0.14-0.27, distal 0.25-0.28; VL 0.18 left leg only; strength at 70 deg 0.09-0.21;
+    n.s. at 110 deg
   grade: speculative
 limitations:
+- The abstract's RF ranges (0.24-0.41, 0.14-0.40) mix time main effects with group x time interactions; the
+  interactions are in the effect above. 47 of 49 completed.
+- The paper labels 70 deg the shortened position in the abstract and methods but the longest position in one
+  discussion paragraph.
 - 4-5 weeks; ultrasound; intensity by perceived pain; effect sizes as partial eta squared, not comparable with SMDs;
   authors note small effects relative to RT.
 topics:
@@ -36,9 +41,11 @@ cited_in:
 - research/theses/strength-and-mobility/chapters/06-flexibility-and-range-of-motion.md
 - research/theses/strength-and-mobility/notes/flexibility-and-range-of-motion.md
 checked:
-  date: '2026-11-24'
-  by: verification pass
-  notes: 'Ch6 verification: abstract read from full text (PMC12972296); n = 49, 12 x 15 min over 4-5 weeks; RF thickness
-    eta_p2 0.14-0.41; VL only left leg; strength significant at 70 deg (shortened), not 110 deg (lengthened) confirmed.
-    A strength gain at the SHORT angle only does not fit a sarcomere-addition (force-length shift) explanation. | Prior
-    check: chapter 6 literature researcher 2026-11-24; Numbers from PubMed/Europe PMC abstract.'
+  date: '2026-12-08'
+  by: research step A4 (full-text read)
+  notes: 'A4: full text read (Europe PMC XML, CC BY 4.0). Fixed: the RF effect sizes quoted were partly time main effects;
+    replaced with the group x time interactions (Table 2). Strength and VL values confirmed. Angle labelling inconsistent
+    in the paper (limitation added). | Ch6 verification: abstract read from full text (PMC12972296); n = 49, 12 x 15 min over
+    4-5 weeks; RF thickness eta_p2 0.14-0.41; VL only left leg; strength significant at 70 deg (shortened), not 110 deg (lengthened)
+    confirmed. A strength gain at the SHORT angle only does not fit a sarcomere-addition (force-length shift) explanation.
+    | Prior check: chapter 6 literature researcher 2026-11-24; Numbers from PubMed/Europe PMC abstract.'
