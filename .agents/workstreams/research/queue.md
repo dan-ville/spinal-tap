@@ -22,6 +22,10 @@ a step is done only when `main`'s copy of this table says `done`.
    - **Waiting for the owner:** it has an open PR and the step's gate is `owner`, or a gate-`ci` PR
      whose checks are green but whose merge was refused. Skip it.
    - **PR open, gate `ci`:** finish that PR first (see rule 5), then stop.
+   - **Keep waiting PRs mergeable.** Before taking a step, check every open `claude/research-<id>`
+     PR. If one conflicts with `main`, merge `main` into its branch (never rebase or force-push),
+     resolve keeping both sides (the table and log usually just need both sets of rows), run
+     `npx freeweights-evidence check`, push, and say so in the PR. This does not count as the run's step.
    If nothing can be taken, report what is blocked and on whom, and stop. If every step is `done`,
    turn this scheduled task off with `update_trigger` (`enabled: false`) and report that the queue is
    finished.
