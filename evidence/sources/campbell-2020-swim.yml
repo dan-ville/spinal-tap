@@ -17,5 +17,5 @@ findings:
     grade: convention
 limitations: []
 topics: [methods/reporting]
-cited_in: [research/METHODS.md, research/method/notes.md, research/templates/protocol.md]
+cited_in: [research/METHODS.md, research/method/notes.md, research/templates/protocol.md, research/theses/spinal-rehab/protocol.md]
 checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

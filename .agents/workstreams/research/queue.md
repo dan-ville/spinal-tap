@@ -66,7 +66,29 @@ a step is done only when `main`'s copy of this table says `done`.
 | A4 | Read the open-access full texts of batch A4 in `research/notes/a1-open-access.md` (20 records, chapters 05 and 06 (flexibility and range of motion)). Check each finding's `effect` and `claim`, set `read_level: full-text`, fix numbers, update the chapters' daggers, and list any chapter claim that changes. Records that cannot be reached here stay `abstract`; list them in the notes for the owner. | #12 | A3 | ci | done |
 | A5 | Read the open-access full texts of batch A5 in `research/notes/a1-open-access.md` (20 records, chapters 06, 08 (connective tissue), 09 (concurrent training) and 10). Check each finding's `effect` and `claim`, set `read_level: full-text`, fix numbers, update the chapters' daggers, and list any chapter claim that changes. Records that cannot be reached here stay `abstract`; list them in the notes for the owner. | #12 | A4 | ci | done |
 | A6 | Read the open-access full texts of batch A6 in `research/notes/a1-open-access.md` (19 records, chapter 10 (recovery and nutrition)). Check each finding's `effect` and `claim`, set `read_level: full-text`, fix numbers, update the chapters' daggers, and list any chapter claim that changes. Records that cannot be reached here stay `abstract`; list them in the notes for the owner. | #12 | A5 | ci | done |
-| R1 | Write `research/theses/spinal-rehab/protocol.md` from the METHODS template: the questions Spinal Tap's plan and articles need answered (including its phases, exit gates, axial budget, RPE cap, regression ladders and McGill ratios), population, outcomes, inclusion rules, databases, date window and chapter plan. Add the round's steps to this table: per chapter, search and notes, then a separate verification step, then writing; then synthesis, an evidence audit, and a list of Spinal Tap claims that change. Give the synthesis step gate `owner`. | #11 | M2, E3 | owner | todo |
+| R1 | Write `research/theses/spinal-rehab/protocol.md` from the METHODS template: the questions Spinal Tap's plan and articles need answered (including its phases, exit gates, axial budget, RPE cap, regression ladders and McGill ratios), population, outcomes, inclusion rules, databases, date window and chapter plan. Add the round's steps to this table: per chapter, search and notes, then a separate verification step, then writing; then synthesis, an evidence audit, and a list of Spinal Tap claims that change. Give the synthesis step gate `owner`. | #11 | M2, E3 | owner | done |
+| R2S | Spinal rehab round, chapter 2 (triage, natural history, imaging; Q1-Q4): search and notes per `research/theses/spinal-rehab/protocol.md` sections 4-6. | #11 | R1 | ci | todo |
+| R2V | Chapter 2 verification: check its load-bearing claims against the primary sources, try to refute them, write `verification/triage-and-natural-history.md`. | #11 | R2S | ci | todo |
+| R2W | Chapter 2 writing. | #11 | R2V | ci | todo |
+| R3S | Chapter 3 (pain, beliefs, education; Q5-Q7): search and notes. | #11 | R1 | ci | todo |
+| R3V | Chapter 3 verification. | #11 | R3S | ci | todo |
+| R3W | Chapter 3 writing. | #11 | R3V | ci | todo |
+| R4S | Chapter 4 (exercise and other treatments; Q8-Q11): search and notes, reading the NG59 evidence reviews, the WHO and JOSPT texts and the 2026 Cochrane manipulation update. | #11 | R1 | ci | todo |
+| R4V | Chapter 4 verification. | #11 | R4S | ci | todo |
+| R4W | Chapter 4 writing. | #11 | R4V | ci | todo |
+| R5S | Chapter 5 (trunk endurance testing; Q12-Q14): search and notes. | #11 | R1 | ci | todo |
+| R5V | Chapter 5 verification. | #11 | R5S | ci | todo |
+| R5W | Chapter 5 writing. | #11 | R5V | ci | todo |
+| R6S | Chapter 6 (spinal loading and tissue adaptation; Q15-Q19): search and notes. | #11 | R1 | ci | todo |
+| R6V | Chapter 6 verification. | #11 | R6S | ci | todo |
+| R6W | Chapter 6 writing. | #11 | R6V | ci | todo |
+| R7S | Chapter 7 (monitoring, load management, return to lifting; Q20-Q25): search and notes. | #11 | R1 | ci | todo |
+| R7V | Chapter 7 verification. | #11 | R7S | ci | todo |
+| R7W | Chapter 7 writing. | #11 | R7V | ci | todo |
+| R1W | Chapter 1 (introduction, methods, AI-use statement, reporting checklist) and the round's README. | #11 | R2W, R3W, R4W, R5W, R6W, R7W | ci | todo |
+| RA | Spinal rehab evidence audit (METHODS.md step 7): `check`, `doi-audit`, corrections read or listed, read levels counted. | #11 | R1W | ci | todo |
+| RS | Chapter 8 synthesis: every plan rule and gate marked keep, keep as convention, change or remove, with its grade (protocol section 8). The owner first decides who does or checks the synthesis (protocol section 11). | #11 | RA | owner | todo |
+| RC | List the Spinal Tap plan rules, gates, articles and cards whose claims change, with the text that changes; open an issue for the article updates. | #11 | RS | ci | todo |
 | P1 | When every other step is done: set this to `done` in a PR (gate `ci`), turn this scheduled task off, and report that the research is ready. The owner's program is then rebuilt with the owner in a normal session, not by this task. | | all others | ci | todo |
 
 ## Log
@@ -87,6 +109,7 @@ Runs add one line here in their PR: date, step, PR, result.
 - 2026-12-08, M3, PR on `claude/research-M3`: RoB 2, RAISE v4, Santesso 2020 read in full; Swinton 2022 blocked, its 2021 preprint read instead (`research/method/m3-full-texts.md`). Proposal B now lists RoB 2's five domains; Proposal C gives Swinton's strength, athletic and sprint thresholds and says they grade within-group change, not between-arm SMDs; the wording table now gives `promising` "may" (M2's "probably"/"likely" are moderate-certainty words) and `speculative` GRADE's very-low wording. New records `sterne-2019-rob2`, `thomas-2026-raise`, `swinton-2021-sc-thresholds-preprint`. X1b skipped: the owner's PDFs are in PR #31, not yet merged.
 - 2026-12-08, G1, PR on `claude/research-G1`: 10 records checked against the rubric (`research/notes/g1-regrade.md`). Regraded: `schoenfeld-2017-volume` 0, `brinjikji-2015-degeneration` 0, `lancet-2018-lbp-series` 0-1 and `nice-ng59` 0, 1, 3, 4 established to promising (rule 3); `refalo-2023-failure-hypertrophy` 0 contested to promising; `louw-2016-pne` 0 promising to speculative. Others confirmed; downgrade domains named in caveats. Article text that no longer matches listed for R1. X1b skipped: PR #31 (the owner's PDFs) not yet merged.
 - 2026-12-08, X1b, PR on `claude/research-X1b`: the owner's three PDFs read (`research/notes/x1b-corrections.md`); all 14 corrections now read. `lopez-2021-load` strength effects corrected (high vs low 0.60 to 0.51; high vs moderate 0.26, P = 0.068 to 0.16, P = 0.145); chapters 02 and 03 updated, high and moderate loads no longer "borderline" apart. `bourne-2017-nordic-architecture` gains a device-patent conflict of interest; Tundidor-Duque is authorship and funding only. No program recommendation changes.
+- 2026-12-08, R1, PR on `claude/research-R1` (gate owner): `research/theses/spinal-rehab/protocol.md` with 25 questions in six evidence chapters (triage and natural history; pain and education; treatment; trunk endurance testing; spinal loading and adaptation; monitoring and return to lifting), thresholds, eligibility, planned queries, and a synthesis that marks each plan rule keep, convention, change or remove. 22 follow-on steps (R2S-RC) added; they wait for the owner's merge.
 
 ## Notes for later steps
 
