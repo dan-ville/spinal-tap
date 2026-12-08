@@ -9,13 +9,16 @@ url: https://pubmed.ncbi.nlm.nih.gov/31851538/
 design: meta-analysis
 population: "Adults in supervised training of at least 4 wk with vitamin C and/or E"
 sample: {studies: 18, participants: null}
-read_level: abstract
+read_level: full-text
 findings:
   - claim: "Vitamin C and/or E did not measurably blunt lean-mass or strength gains from resistance training."
-    effect: "RT lean mass and strength SMD -0.07 (95% CI -0.36 to 0.23), 9 RT trials; VO2max SMD -0.14 (-0.43 to 0.15)"
+    effect: "RT lean mass SMD -0.07 (95% CI -0.36 to 0.23), 6 trials, n = 175; RT strength CI -0.16 to 0.46 (P = 0.35), 6 trials, n = 159, point estimate misprinted in the preprint; VO2max SMD -0.14 (-0.43 to 0.15)"
     grade: promising
 limitations:
-  - "Small, underpowered trials; molecular blunting (Paulsen 2014) may not reach detectable performance differences."
+  - "Small, underpowered trials (about 14 per group); molecular blunting (Paulsen 2014) may not reach detectable performance differences; read from the submitted preprint, whose strength estimate is misprinted."
 topics: [nutrition/supplements, recovery/antioxidants]
 cited_in: [research/theses/strength-and-mobility/chapters/10-recovery-and-nutrition.md, research/theses/strength-and-mobility/notes/recovery-and-nutrition.md]
-checked: {date: 2026-11-24, by: "chapter 10 literature researcher", notes: ""}
+checked:
+  date: '2026-12-08'
+  by: research step A6 (full-text read)
+  notes: "A6: full text read (submitted preprint, Figshare, CC BY-NC-ND; the published version was not reached). Fixed: the effect line merged two outcomes. Lean mass SMD -0.07 (-0.36 to 0.23), 6 trials, n = 175; strength is printed as SMD -0.15 (95% CI -0.16 to 0.46, P = 0.35), 6 trials, n = 159, a point estimate outside its own interval (probably +0.15); not checked against the published version. 9 aerobic and 9 RT trials, all double-blind; about 14 per group in RT trials."
