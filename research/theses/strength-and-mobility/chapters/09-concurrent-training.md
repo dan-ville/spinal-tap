@@ -191,7 +191,7 @@ strongman athletes. What follows is extrapolated.
 
 **Strongman-style conditioning.** A strongman session of sled drags, farmer's walks, tyre flips and
 presses produced heart-rate, energy-expenditure and lactate responses comparable to a duration-matched
-heavy lifting session† [@harris-2016-strongman-acute] (promising for acute load). Resistance circuit
+heavy lifting session in 10 strength-trained men [@harris-2016-strongman-acute] (promising for acute load). Resistance circuit
 training raises VO2max in healthy, mostly untrained adults† [@munoz-martinez-2017-circuit]. Tyre-flip
 training improved intermittent endurance in novices (ES 0.45–0.66), in a study with no non-training
 control and no VO2max measure [@wong-2020-tyre-flip]. None has been compared with conventional aerobic

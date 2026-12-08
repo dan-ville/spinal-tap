@@ -154,7 +154,7 @@ effort. The same mechanism disturbs sleep, so evening sessions bring a trade-off
 - The IOC classes only caffeine, creatine, some buffering agents and nitrate as having good
   performance evidence, and warns of contamination with banned substances†
   [@maughan-2018-ioc-supplements]. Buffers and nitrate were not reviewed here for strength.
-- HMB showed no effect on lean mass or strength in young adults† [@jakubowski-2020-hmb].
+- HMB showed no effect on lean mass or strength in young adults [@jakubowski-2020-hmb].
 - High-dose vitamins C and E blocked markers of mitochondrial adaptation to endurance training†
   [@paulsen-2014-antioxidants], but showed no detectable effect on resistance-training outcomes (SMD
   −0.07†) [@clifford-2020-antioxidants] (promising for no meaningful harm).
