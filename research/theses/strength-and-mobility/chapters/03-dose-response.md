@@ -375,9 +375,11 @@ to 40% of 1RM upward.
 
 ### 3.5.3 Strength is load-dependent
 
-For maximal strength the picture reverses. High loads beat low (SMD 0.60, 95% CI 0.38 to 0.82),
-moderate beat low (0.34, 0.05 to 0.62), and high edged moderate (0.26, −0.02 to 0.54; P = 0.068),
-with a 98.2% probability that high load ranked best [@lopez-2021-load]. Currier's network, using
+For maximal strength the picture reverses. In the corrected analysis high loads beat low (SMD 0.51,
+95% CI 0.35 to 0.67) and moderate beat low (0.34, 0.14 to 0.54), while high and moderate did not
+differ clearly (0.16, −0.05 to 0.38; P = 0.145) [@lopez-2021-load]. (A 2022 corrigendum fixed three
+studies' effect sizes; the abstract's 0.60 and 0.26, P = 0.068, are the uncorrected values, and the
+original 98.2% probability that high load ranked best was not reissued.) Currier's network, using
 different categories, ranked heavier-load (at least 80% of 1RM) multi-set prescriptions top
 [@currier-2023-nma]:
 
