@@ -14,17 +14,19 @@ licence: {spdx: "publisher: free to read with registration, all rights reserved"
 findings:
   - claim: "Low back pain is the leading cause of disability worldwide; years lived with disability from it rose by 54% between 1990 and 2015, mainly through population growth and ageing."
     effect: "YLDs +54%, 1990-2015"
-    grade: established
-    caveats: "A narrative series and position piece, not a quantitative synthesis; its estimates of burden and of care discordance draw on heterogeneous data and expert consensus. It gives no exercise dose or programme guidance. The full text is free only with registration."
+    grade: promising
+    caveats: "Read in abstract only with no source-reported certainty (METHODS rule 3); the estimate comes from Global Burden of Disease modelling, whose uncertainty interval is not given in the abstract. A narrative series and position piece, not a quantitative synthesis; its estimates of burden and of care discordance draw on heterogeneous data and expert consensus. It gives no exercise dose or programme guidance. The full text is free only with registration."
   - claim: "For nearly all people with low back pain no specific nociceptive cause can be identified; only a small proportion have a well-understood pathological cause such as fracture, malignancy or infection."
     effect: "Proportion not given in the abstract"
-    grade: established
+    grade: promising
+    caveats: "Read in abstract only, no proportion and no source-reported certainty (METHODS rule 3); a narrative review's statement, not a pooled estimate."
   - claim: "Most new episodes recover quickly, but recurrence is common and a small proportion become persistent and disabling; high initial pain, psychological distress and pain at several body sites raise that risk."
     effect: "Narrative; no pooled estimate in the abstract"
     grade: promising
+    caveats: "Narrative review with no pooled estimate (imprecision); abstract only."
 limitations:
   - "First paper of a three-paper Lancet series. Spinal Tap's id stands for the series; its treatment claims come from the second paper (foster-2018-lbp-treatment). The third paper (Buchbinder 2018, a viewpoint) has no record."
   - "Narrative review, not a systematic review."
 topics: [low-back-pain/epidemiology]
-cited_in: [apps/spinal-tap/src/content/articles/pain-science/pain-vs-damage.mdx, apps/spinal-tap/src/content/articles/pain-science/sensitization.mdx, apps/spinal-tap/src/content/articles/pain-science/what-imaging-tells-you.mdx, apps/spinal-tap/src/content/articles/pathology/red-flags.mdx, apps/spinal-tap/src/content/articles/pathology/when-imaging-is-warranted.mdx, apps/spinal-tap/src/content/articles/rehab/what-the-guidelines-say.mdx]
-checked: {date: 2026-12-07, by: "research runs E1 and E2", notes: "Migrated from Spinal Tap sources.yml, which described the whole series under this paper's DOI. Abstract read from PubMed 29573870. Grades provisional until the M2 rubric. E2: evidence card lancet-2018-lbp-series maps to finding 0; card certainty 'moderate' was Spinal Tap's own judgement; grade 'established' kept. The card's care-discordance half maps to foster-2018-lbp-treatment finding 1."}
+cited_in: [apps/spinal-tap/src/content/articles/pain-science/pain-vs-damage.mdx, apps/spinal-tap/src/content/articles/pain-science/sensitization.mdx, apps/spinal-tap/src/content/articles/pain-science/what-imaging-tells-you.mdx, apps/spinal-tap/src/content/articles/pathology/red-flags.mdx, apps/spinal-tap/src/content/articles/pathology/when-imaging-is-warranted.mdx, apps/spinal-tap/src/content/articles/rehab/what-the-guidelines-say.mdx, research/notes/g1-regrade.md]
+checked: {date: 2026-12-07, by: "research runs E1 and E2", notes: "Migrated from Spinal Tap sources.yml, which described the whole series under this paper's DOI. Abstract read from PubMed 29573870. Grades provisional until the M2 rubric. E2: evidence card lancet-2018-lbp-series maps to finding 0; card certainty 'moderate' was Spinal Tap's own judgement; grade 'established' kept. The card's care-discordance half maps to foster-2018-lbp-treatment finding 1. | G1 (2026-12-08): regraded by the approved rubric (research/METHODS.md). Findings 0 and 1 established to promising: abstract only, no source-reported certainty (rule 3). Chapters can still reach established from the underlying burden and diagnostic studies."}

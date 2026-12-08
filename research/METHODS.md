@@ -267,7 +267,7 @@ short durations. Publication bias: few, small trials. Read in abstract only, wit
 certainty, so rule 3 caps the record at `promising`. The chapter claim that more weekly sets build
 more muscle in a graded way can still be `established`, because later, larger meta-analyses read in
 full text agree in direction [@pelland-2026-volume-frequency]. The record's current grade is
-`established`: a regrade candidate.
+`established`: a regrade candidate (regraded to `promising` in G1).
 
 **3. `promising`, a single good trial: [@wolf-2025-lengthened-partials], finding 0.** Claim:
 lengthened partials and full range of motion give equivalent elbow-flexor and extensor growth in
@@ -288,7 +288,7 @@ training has a trivial, borderline advantage for hypertrophy. ES 0.19 (95% CI 0.
 full text read. Nothing here disagrees: I² is zero, so inconsistency is not serious. The problem is
 imprecision: the CI runs from no effect to a small one, so the target ("at most trivial") cannot be
 confirmed or excluded. Start high; imprecision serious; publication bias serious (15 small trials) →
-low → `promising`. The record says `contested`: a regrade candidate. This is the commonest misuse
+low → `promising`. The record said `contested`: a regrade candidate (regraded to `promising` in G1). This is the commonest misuse
 of `contested`.
 
 **6. Mechanism: [@adams-2005-spine-biomechanics], finding 2.** Claim: in cadaveric work, disc
@@ -313,7 +313,7 @@ discusses would be graded in their own records.
 
 ### Regrade candidates
 
-Found while writing the examples. A follow-on step (G1) applies the approved rubric to them.
+Found while writing the examples. Step G1 applied the approved rubric to them and to the records whose grades were provisional until M2 ([`notes/g1-regrade.md`](notes/g1-regrade.md)).
 
 | Record, finding | Now | By this rubric | Why |
 |---|---|---|---|
