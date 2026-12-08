@@ -753,8 +753,8 @@ weeks of high- or low-load training changed neither fibre cross-sectional area n
 [@cumming-2025].
 
 **The quality of hypertrophy.** Not all growth is contractile. In trained men, six weeks of very
-high-volume training increased fibre cross-sectional area 23%†, while actin and myosin
-concentrations fell about 30%† [@haun-2019]. The statistics were borderline (P = 0.052-0.055† for
+high-volume training increased fibre cross-sectional area 23%, while actin and myosin
+concentrations fell about 30% [@haun-2019]. The statistics were borderline (P = 0.052-0.055 for
 the main effect). The pattern suggests expansion of the non-contractile sarcoplasm, which would add
 little force. This "sarcoplasmic hypertrophy" interpretation is **contested**. But the broader point
 that some growth is non-contractile, so that hypertrophy need not translate one-to-one into force,

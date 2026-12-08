@@ -19,7 +19,8 @@ population: Healthy untrained men, 21.7 y (n = 36; static stretching, calf-raise
 sample:
   studies: null
   participants: 36
-read_level: abstract
+read_level: full-text
+licence: {spdx: CC-BY-4.0, reuse: copy}
 findings:
 - claim: Static stretching and calf-raise resistance training increased dorsiflexion ROM similarly, both apparently
     through stretch tolerance; only stretching lowered passive stiffness and only RT increased strength and gastrocnemius
@@ -35,6 +36,7 @@ topics:
 cited_in:
 - research/theses/strength-and-mobility/chapters/06-flexibility-and-range-of-motion.md
 checked:
-  date: '2026-11-24'
-  by: verification pass
-  notes: 'Ch6 verification: record created; abstract read from the Europe PMC full-text XML.'
+  date: '2026-12-08'
+  by: research step A4 (full-text read)
+  notes: 'A4: full text read (Europe PMC XML, CC BY 4.0). Confirmed. | Ch6 verification: record created; abstract read from
+    the Europe PMC full-text XML.'

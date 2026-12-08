@@ -18,21 +18,23 @@ population: Healthy young men; 12 wk isokinetic RT; ultrasound thickness vs MRI 
 sample:
   studies: null
   participants: 9
-read_level: abstract
+read_level: full-text
+licence: {spdx: CC-BY-4.0, reuse: copy}
 findings:
 - claim: Ultrasound muscle thickness tracked MRI mid-thigh cross-sectional area at single time points and its training-induced
     change, but its change did not track whole-muscle volume change.
   effect: '%change MT vs ACSAmid r = 0.69; vs volume r = 0.33 (ns); MT +7.5%, ACSA +5.2%, volume +5.0%'
   grade: promising
 limitations:
-- n = 9; vastus lateralis only.
+- n = 9; vastus lateralis only; both legs (trained with different unilateral protocols) entered as 18 data points.
 topics:
 - hypertrophy/measurement
 cited_in:
 - research/theses/strength-and-mobility/chapters/05-hypertrophy-methods.md
 - research/theses/strength-and-mobility/notes/hypertrophy-methods.md
 checked:
-  date: '2026-11-24'
-  by: verification pass
-  notes: 'Ch5 verification: PubMed abstract re-read; n = 9; r = 0.69 (ACSA change), r = 0.33 ns (volume change). Confirmed.
-    DOI corrected to 10.1111/sms.12961. | Prior check: chapter 5 literature researcher 2026-11-24'
+  date: '2026-12-08'
+  by: research step A4 (full-text read)
+  notes: 'A4: full text read (Europe PMC XML, CC BY 4.0). Confirmed: %change MT vs ACSAmid r = .69 (P = .001), vs volume r
+    = .33 (ns); 9 men, 18 legs. | Ch5 verification: PubMed abstract re-read; n = 9; r = 0.69 (ACSA change), r = 0.33 ns (volume
+    change). Confirmed. DOI corrected to 10.1111/sms.12961. | Prior check: chapter 5 literature researcher 2026-11-24'

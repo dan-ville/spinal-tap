@@ -75,7 +75,7 @@ contractile tissue, not diluted tissue.
 | Metabolic stress (lactate, acidity, cell swelling) is an independent anabolic signal | Supporting protocols never separated metabolites from contraction; the only human test of post-exercise metabolite pooling found no added growth [@dankel-2017-metabolites] | promising that metabolites are not independently anabolic; speculative that they work by forcing recruitment |
 | Muscle damage drives growth | In the first sessions, when damage peaks, protein synthesis goes to repair and does not predict growth; only from week 3 onward does it track hypertrophy (r ≈ 0.9†, n = 10) [@damas-2016-myops] | promising |
 | Tension, damage and metabolic stress are co-equal drivers | The original three-factor model [@schoenfeld-2010-mechanisms] is now cited mostly as history; its authors have moved to a tension-centred view | contested as originally stated |
-| Sarcoplasmic hypertrophy (growth of the fluid and non-contractile fraction) is a major mode of growth | In 15 high responders, very high-volume training raised fibre area 23%† while actin and myosin concentration fell ~30%†, with borderline statistics (P ≈ 0.05) [@haun-2019]; long-term trained muscle shows more myofibrils, not dilution [@maeo-2024-trained-fibers] | contested; if it occurs, likely transient |
+| Sarcoplasmic hypertrophy (growth of the fluid and non-contractile fraction) is a major mode of growth | In 15 high responders, very high-volume training raised fibre area 23% while actin and myosin concentration fell ~30%, with borderline statistics (P ≈ 0.05) [@haun-2019]; long-term trained muscle shows more myofibrils, not dilution [@maeo-2024-trained-fibers] | contested; if it occurs, likely transient |
 
 The sarcoplasmic dispute (a myth to one group [@van-every-2025-hypertrophy-mechanisms], plausible
 but hard to measure to another [@roberts-2020-sarcoplasmic]) is partly about measurement (section
@@ -179,8 +179,8 @@ The large effects come from untrained people and short-length comparators.
 
 - **Passive tension.** On the long, descending limb of the length–tension curve, titin and other
   elastic structures add passive force to the active force. In mice, stretch-induced growth scaled
-  with titin stiffness† [@van-der-pijl-2018], and titin-linked proteins sit upstream of mTORC1 in
-  lengthwise growth† [@van-der-pijl-2026] (speculative for humans) [@pedrosa-2026-review].
+  with titin stiffness [@van-der-pijl-2018], and titin-linked proteins sit upstream of mTORC1 in
+  lengthwise growth [@van-der-pijl-2026] (speculative for humans) [@pedrosa-2026-review].
 - **Stretch alone is a weak growth signal.** Prolonged static stretching produces small growth:
   d = 0.20 overall across 42 studies, rising slightly with very long durations
   [@warneke-2024-stretch] (promising).
@@ -275,8 +275,8 @@ MRI of muscle volume or of cross-sections at several sites is the reference stan
 decisive trials above used it. The other methods disagree with it and with each other, so
 "hypertrophy" is not one construct [@haun-2019-measurement] (established):
 
-- **Ultrasound thickness** at mid-thigh tracked MRI cross-section change (r = 0.69†) but not volume
-  change (r = 0.33†, n = 9) [@franchi-2018-mt]. Extended-field ultrasound agrees better
+- **Ultrasound thickness** at mid-thigh tracked MRI cross-section change (r = 0.69) but not volume
+  change (r = 0.33, n = 9) [@franchi-2018-mt]. Extended-field ultrasound agrees better
   [@fukumitsu-2026]. Single-site thickness trials deserve less weight than MRI trials.
 - **DXA lean mass** includes water, glycogen and connective tissue. Its change tracked MRI only
   moderately (r = 0.58†); biopsy fibre-area change did not track it at all (r = −0.57†, P = 0.054,
