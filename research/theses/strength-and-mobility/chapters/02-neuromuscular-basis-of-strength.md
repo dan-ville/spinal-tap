@@ -787,7 +787,7 @@ The same pattern recurs along every dimension that has been tested:
 | Mode: dynamic vs isometric | Dynamic test SMD 0.98 vs untrained isometric 0.42 | established | [@saeterbakken-2025] |
 | Equipment: free weight vs machine | Free-weight training better on free-weight tests (ES 0.655†, 0.269 to 1.041†); machine training better on machine tests (ES -0.784†, -1.223 to -0.344†); no difference on neutral tests or hypertrophy | established | [@heidel-2022] |
 | Limb configuration | Bilateral better for bilateral strength (ES 0.56†, 0.16 to 0.96†); unilateral better for unilateral strength (ES -0.65†, -0.93 to -0.37†); hypertrophy similar | promising | [@kassiano-2025-unilateral] |
-| Load | High vs low load SMD 0.60 (0.38 to 0.82) for 1RM; hypertrophy load-independent with sets to failure | established (mostly untrained) | [@lopez-2021-load] |
+| Load | High vs low load SMD 0.51 (0.35 to 0.67) for 1RM (corrected); hypertrophy load-independent with sets to failure | established (mostly untrained) | [@lopez-2021-load] |
 | Range of motion | Full ROM beat partial ROM for strength (ES 0.56†) tested mostly at full ROM; isometric joint-angle specificity greater at short muscle lengths | promising | [@pallares-2021]; [@oranchuk-2019] |
 | Velocity and intent | Gains greatest near the training velocity; intent to move fast may drive adaptation | promising (old evidence) | [@behm-1993] |
 | Contraction type | Eccentric training gains more mode- and velocity-specific | promising | [@roig-2009] |
@@ -799,9 +799,10 @@ disputed than its effect on strength.
 
 Load deserves a closer look, because it shows how specificity can masquerade as a better muscle. A
 network meta-analysis found that with sets taken to failure, high loads beat low loads for 1RM (SMD
-0.60, 0.38 to 0.82). Moderate loads beat low loads (0.34). High loads had only a borderline edge
-over moderate loads (0.26, -0.02 to 0.54; P = 0.068). Hypertrophy did not differ by load
-[@lopez-2021-load]. Three quarters of the included studies were in untrained people and none in
+0.51, 0.35 to 0.67, after a 2022 corrigendum; 0.60 as first published). Moderate loads beat low
+loads (0.34). High and moderate loads did not differ clearly (0.16, -0.05 to 0.38; P = 0.145; first
+published as 0.26, P = 0.068). Hypertrophy did not differ by load [@lopez-2021-load]. Three
+quarters of the included studies were in untrained people and none in
 highly strength-trained people. The funnel plot was asymmetric (P = 0.014), suggesting small-study
 effects.
 

@@ -30,18 +30,21 @@ findings:
   effect: High vs low SMD 0.12 (95% CI -0.06 to 0.29); moderate vs low 0.20 (-0.04 to 0.44); high vs moderate
     -0.09 (-0.33 to 0.16); I2 = 0%
   grade: established
-- claim: '1RM strength gains are load-dependent: high and moderate loads beat low loads, and high beats
-    moderate by a small, borderline amount.'
-  effect: High vs low SMD 0.60 (95% CI 0.38 to 0.82), P < 0.001; moderate vs low 0.34 (0.05 to 0.62),
-    P = 0.003; high vs moderate 0.26 (-0.02 to 0.54), P = 0.068; I2 = 39.9%
+- claim: '1RM strength gains are load-dependent: high and moderate loads beat low loads; high did not
+    differ clearly from moderate.'
+  effect: 'Corrected (2022 corrigendum, Figure 4): high vs low SMD 0.51 (95% CI 0.35 to 0.67), P < 0.001;
+    moderate vs low 0.34 (0.14 to 0.54), P < 0.001; high vs moderate 0.16 (-0.05 to 0.38), P = 0.145.
+    Originally published: 0.60 (0.38 to 0.82), 0.34 (0.05 to 0.62), 0.26 (-0.02 to 0.54), P = 0.068;
+    I2 = 39.9% (not reissued)'
   grade: established
 - claim: Hypertrophy did not differ between low, moderate and high loads when sets went to failure.
   effect: P = 0.113-0.469 overall
   grade: established
-- claim: Strength gains were greater with high and moderate loads than with low loads, with a non-significant
-    edge for high over moderate.
-  effect: High vs low SMD 0.60-0.63; moderate vs low SMD 0.34-0.35 (P < 0.001-0.003); high vs moderate
-    SMD 0.26-0.28 (P = 0.068)
+- claim: Strength gains were greater with high and moderate loads than with low loads; high and moderate
+    did not differ significantly.
+  effect: 'Corrected (overall-best quality): high vs low SMD 0.51-0.51; moderate vs low 0.34-0.35 (P < 0.001);
+    high vs moderate 0.16-0.17 (P = 0.130-0.145). Abstract as published: 0.60-0.63, 0.34-0.35, 0.26-0.28
+    (P = 0.068)'
   grade: established
 limitations:
 - Mostly untrained participants and short interventions; results not generalisable to strength athletes
@@ -49,7 +52,9 @@ limitations:
 - Risk of bias 'some concerns' in 87%; strength testers never blinded; repeated 1RM testing within studies
   may have narrowed load differences.
 - Most strength tests were dynamic 1RM, which favours heavy training by specificity (see hammert-2026).
-- Corrected in 2022 (erratum).
+- 'Corrected in 2022 (MSSE 54(2):370): three studies'' strength effect sizes were wrong (Morton 2016, Jenkins
+  2017, Ozaki 2018); the abstract, Table 2 and the PMC full text still carry the uncorrected numbers.
+  Whether the 98.2% ranking probability, I2 and funnel-plot test changed is not reported.'
 - 'RoB 2: 21 of 24 hypertrophy studies had some concerns and 3 high risk, mainly from randomisation reporting.'
 topics:
 - strength/load
@@ -63,6 +68,11 @@ cited_in:
 - research/theses/strength-and-mobility/notes/neuromuscular-basis-of-strength.md
 - research/theses/strength-and-mobility/verification/neuromuscular-basis-of-strength.md
 checked:
-  date: '2026-11-24'
-  by: verification pass
-  notes: "Chapter 2 verifier read Table 2 in the full text (PMC8126497); strength numbers confirmed. The strength outcome was 1RM (23 studies, 39 comparisons); funnel-plot asymmetry for strength P = 0.014. | Prior check: verification pass 2026-11-24; Ch3 verification: Table 2 re-read in Europe PMC full text; hypertrophy high vs low 0.12 (-0.06 to 0.29), moderate vs low 0.20 (-0.04 to 0.44), high vs moderate -0.09 (-0.33 to 0.16), I2 = 0%; strength 0.60 (0.38-0.82), 0.34 (0.05-0.62), 0.26 (-0.02 to 0.54), P = 0.068; 98.2%; 75% untrained, no highly strength-trained participants. All confirmed. Load bins are RM-based (low >15RM, moderate 9-15RM, high <=8RM), not %1RM. | Earlier check by chapter 3 literature researcher: Table 2 read directly from Europe PMC full text."
+  date: '2026-12-08'
+  by: research X1b
+  notes: "X1b (2026-12-08): corrigendum (MSSE 2022;54(2):370, PMID 35029596, PMC12479057; owner's PDF) read
+    and its Figure 4 compared with the original (PMC8126497 g004): Jenkins 2017 fell from about 2.4 to 0.76
+    and Morton 2016 and Ozaki 2018 also moved. Strength high vs low 0.60 -> 0.51 (0.35-0.67), best quality 0.63
+    -> 0.51 (0.34-0.69); moderate vs low 0.34 (0.05-0.62) -> 0.34 (0.14-0.54), P 0.003 -> < 0.001; high vs
+    moderate 0.26 (-0.02 to 0.54), P = 0.068 -> 0.16 (-0.05 to 0.38), P = 0.145. Hypertrophy not affected.
+    Findings 1 and 3 updated; grades unchanged (direction and conclusions hold, as the authors say). | Prior check: verification pass 2026-11-24 (uncorrected numbers); Chapter 2 verifier read Table 2 in the full text (PMC8126497); strength numbers confirmed. The strength outcome was 1RM (23 studies, 39 comparisons); funnel-plot asymmetry for strength P = 0.014. | Prior check: verification pass 2026-11-24; Ch3 verification: Table 2 re-read in Europe PMC full text; hypertrophy high vs low 0.12 (-0.06 to 0.29), moderate vs low 0.20 (-0.04 to 0.44), high vs moderate -0.09 (-0.33 to 0.16), I2 = 0%; strength 0.60 (0.38-0.82), 0.34 (0.05-0.62), 0.26 (-0.02 to 0.54), P = 0.068; 98.2%; 75% untrained, no highly strength-trained participants. All confirmed. Load bins are RM-based (low >15RM, moderate 9-15RM, high <=8RM), not %1RM. | Earlier check by chapter 3 literature researcher: Table 2 read directly from Europe PMC full text."
