@@ -22,7 +22,8 @@ population: Untrained men and women; 10 wk unilateral elbow-flexor training, 16 
 sample:
   studies: null
   participants: 12
-read_level: abstract
+read_level: full-text
+licence: {spdx: CC-BY-4.0, reuse: copy}
 findings:
 - claim: Myonuclei added during training were retained through 16 weeks of detraining (33% more in type 2 fibres than
     the control arm), supporting myonuclear permanence in humans, but this did not produce clearly greater regrowth
@@ -41,9 +42,9 @@ cited_in:
 - research/theses/strength-and-mobility/notes/frontiers.md
 - research/theses/strength-and-mobility/notes/hypertrophy-methods.md
 checked:
-  date: '2026-11-24'
-  by: verification pass
-  notes: 'Ch5 verification: PubMed abstract re-read; 12 untrained, type 2 myonuclei +33 +/- 23%, maintained after
+  date: '2026-12-08'
+  by: research step A3 (full-text read)
+  notes: 'A3: full text read (publisher PDF via the NVA/Brage repository, CC BY). Confirmed. Fibre area rose 30% (P = 0.069, not significant) during training; after retraining type 2 fCSA was larger in the previously trained arm (P = 0.035) but its change did not differ. | Ch5 verification: PubMed abstract re-read; 12 untrained, type 2 myonuclei +33 +/- 23%, maintained after
     16 wk detraining; mixed fCSA gain in first block non-significant (+30%, P = 0.069); delta type 2 fCSA on retraining
     not different. Confirmed. | Prior check: chapter 5 literature researcher 2026-11-24; Chapter 11 researcher added
     frontiers findings/topics and cited_in.'

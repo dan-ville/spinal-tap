@@ -51,7 +51,7 @@ down they experience high tension (the force–velocity relationship). This expl
 **promising**, not settled. When sets went to failure, fibre glycogen use and anabolic signalling
 did not differ between heavy and light loads† [@morton-2019-fibre-activation]. But in trained men,
 heavy contractions still used larger motor units throughout, and full recruitment at low loads "may
-be dependent on the subject"† [@muddle-2018-motor-units].
+be dependent on the subject" [@muddle-2018-motor-units].
 
 There is a floor. Sets at 20% 1RM *taken to failure* grew about half as much as heavier sets
 (vastus lateralis +8.9% vs +19.5–20.5%†) [@lasevicius-2018-intensity]. And at 30% 1RM, effort
@@ -91,13 +91,13 @@ held that a fibre could grow about 26% before needing new nuclei. A meta-analysi
 *Muscle memory* is the observation that lost muscle is regained faster than it was first built. That
 it happens in practice is **convention**, strongly held by coaches. Its cellular basis is
 **contested**. One proposal is that nuclei gained in training are kept during detraining and speed
-regrowth. In 12 untrained participants, type 2 fibre nuclei rose 33%† and stayed raised through 16
+regrowth. In 12 untrained participants, type 2 fibre nuclei rose 33% and stayed raised through 16
 weeks off, but the regrowth on retraining was not clearly faster [@cumming-2024]. In mice,
 such nuclei were lost within six months in two of three muscles [@murach-2020-muscle-memory]. An
 epigenetic memory, with genes that stay more readily switched on after detraining, is the main
-alternative [@seaborne-2018] (speculative). Strength outlasts size: after detraining,
-strength "remained elevated (~60%)"† when size had returned to baseline, consistent with a neural
-memory [@psilander-2019].
+alternative [@seaborne-2018] (speculative). Strength outlasts size: after 20 weeks of detraining,
+about 60% of a 20% strength gain remained when size had returned to baseline, consistent with a
+neural memory [@psilander-2019].
 
 ## 5.4 Muscle length and range of motion
 
@@ -123,7 +123,7 @@ beat full ROM. Mixing these comparisons explains most apparent disagreements.
   extensions grew no more than control at mid-thigh) [@pedrosa-2022] [@pedrosa-2025]
   [@kassiano-2023-rom-review] (promising).
 - **Long vs short mean length.** Pooling 12 studies of any length manipulation, longer mean lengths
-  gave SMD 0.05†, 0.07† and 0.09† at proximal, mid and distal sites [@varovic-2025-muscle-length].
+  gave SMD 0.05† (0.04 in the preprint), 0.07 and 0.09 at proximal, mid and distal sites [@varovic-2025-muscle-length].
   Most of each estimate lay inside the pre-registered band of no practical importance, but this is
   **per 21.8% difference in muscle length**, the average contrast in the studies. A preprint version
   that scaled the same model to a 50% contrast gave about SMD 0.20 distally.
@@ -168,7 +168,7 @@ full ROM (promising):
 - 13 trained participants, preacher curl: a trivial distal advantage for partials (SMD 0.10, BF
   4.87), and slightly more 1RM gain with full ROM [@havers-2025].
 - 23 lifters with 7 years' training: leg press to ~100° knee flexion grew the quadriceps as much as
-  maximal depth (~154°)† [@larsen-2025-leg-press]. Past the point where the vasti are already long,
+  maximal depth (~154°) [@larsen-2025-leg-press]. Past the point where the vasti are already long,
   extra depth added nothing measurable.
 - Long-length isometrics roughly matched full-ROM knee extensions over 6 weeks, with a possible
   proximal advantage† [@varovic-2025-isometric].
@@ -195,9 +195,11 @@ The large effects come from untrained people and short-length comparators.
 ## 5.5 Contraction type and special methods
 
 **Eccentric vs concentric.** Per repetition at similar relative effort, lowering (eccentric) and
-lifting (concentric) work grow muscle similarly. The largest meta-analysis found SMD 0.29†
-(−0.13 to 0.70), I² 84%, at very low certainty; the subgroups favouring eccentric work (short
-trials, thickness outcomes) are those most exposed to early swelling [@da-silva-2025-ecc-con]
+lifting (concentric) work grow muscle similarly. The largest meta-analysis found SMD 0.29
+(−0.13 to 0.70), I² 84%, at very low certainty. In its preprint only the upper-limb subgroup
+favoured eccentric work (SMD 1.44, 0.18 to 2.69, 7 studies, low certainty); the subgroups the
+published abstract adds (short trials†, thickness outcomes†) are those most exposed to early
+swelling [@da-silva-2025-ecc-con]
 [@schoenfeld-2017-ecc-con] (contested). Any extra benefit comes from the heavier loads eccentric
 work allows [@roig-2009]. What eccentric work changes is shape. In a trial with 6 per group, it
 lengthened fascicles more (+12% vs +5%†) and grew the distal region more, while concentric work
@@ -217,7 +219,7 @@ power and jumping (power SMD 0.47, 0.10 to 0.84) [@hu-2024-flywheel] (promising)
 small, unmatched comparisons [@maroto-izquierdo-2017] and pre-post effect sizes [@petre-2018].
 
 **Isometrics.** Holds at long muscle lengths grew more muscle per week than holds at short lengths
-(0.86–1.69%† vs 0.08–0.83%†) and transferred better to dynamic performance [@oranchuk-2019]
+(0.86–1.69% vs 0.08–0.83% per week, from only three studies that measured size) and transferred better to dynamic performance [@oranchuk-2019]
 (promising). Suggested parameters are about 70–75% of maximal effort in 3–30-second holds
 [@lum-2019-isometric] (convention).
 
@@ -233,7 +235,7 @@ during light-load exercise.
   no practice with heavy loads.
 - **Trained people.** Geng's trained subgroup favoured BFR for hypertrophy, but from only three
   effects [@geng-2024] (speculative). In national-level powerlifters, two short BFR blocks grew the
-  vastus lateralis +7.7% vs +0.5%† and added nuclei to type I fibres [@bjornsen-2019] (promising).
+  vastus lateralis +7.7% vs +0.5% and added nuclei to type I fibres [@bjornsen-2019] (promising).
 - **Mechanism.** The cuff speeds fatigue, which forces recruitment of higher-threshold units at
   20–40% 1RM. In untrained adults, light submaximal sets with BFR grew muscle nearly as much as light
   sets to failure without a cuff (0.14 vs 0.17 cm), and both beat light submaximal sets without BFR
@@ -262,7 +264,7 @@ effects [@nunes-2024-sites] (established). Exercise selection decides *where* mu
 - **Calves.** The gastrocnemius needs a straight knee [@kinoshita-2023], and partials from a stretched
   ankle grew its medial head more than full ROM (+15.2% vs +6.7%†) [@kassiano-2023-calf].
 - **Resistance profile with range matched.** Cable and dumbbell lateral raises grew the deltoid
-  equally in trained lifters† [@larsen-2025-lateral-raise].
+  equally in trained lifters [@larsen-2025-lateral-raise].
 
 Muscle activity (EMG) is an unreliable guide: it predicted growth in the knee-extension trial but not
 the hip-thrust trial.
