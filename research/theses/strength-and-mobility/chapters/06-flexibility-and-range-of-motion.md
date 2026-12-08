@@ -193,7 +193,8 @@ extensive passive lower-body stretching added to a warm-up reduced back-squat 1R
 moderately trained men, who also felt less stable† [@gergley-2013-squat-stretch].
 
 Proposed mechanisms include reduced voluntary activation, a shift of the force–length curve toward
-longer lengths and a more compliant muscle† [@behm-2021-stretch-impairment-mechanisms]
+longer lengths and a more compliant muscle; the review's authors judge reduced motoneurone
+excitability (persistent inward currents) the probable main driver [@behm-2021-stretch-impairment-mechanisms]
 (speculative). Part of the deficit after very long stretching may be generic fatigue: calf raises to
 failure reduced strength as much as 30 minutes of stretching [@warneke-2024-rt-force-deficit].
 Stretching does not reduce later muscle soreness† [@herbert-2011-stretching-soreness] (established).

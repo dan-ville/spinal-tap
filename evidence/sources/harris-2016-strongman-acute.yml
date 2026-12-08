@@ -13,24 +13,23 @@ doi: 10.1519/JSC.0000000000001217
 pmid: '26439778'
 url: https://pubmed.ncbi.nlm.nih.gov/26439778/
 design: crossover
-population: Healthy men, 23.6 y, 85.8 kg
+population: Strength-trained men experienced with squat, bench, deadlift, power clean and strongman implements; 23.6 y, 85.8 kg
 sample:
   studies: null
   participants: 10
-read_level: abstract
+read_level: full-text
 findings:
-- claim: A strongman session (sled drag, farmer's walk, one-arm dumbbell clean and press, tyre flip; ~30 s near-maximal sets)
-    elicited heart-rate, energy-expenditure and lactate responses equivalent to a duration-matched traditional lifting session.
-  effect: Lactate rose significantly after both sessions; HR and energy expenditure elevated during both (values not in abstract)
+- claim: "A strongman session (sled drag, farmer's walk, one-arm dumbbell clean and press, tyre flip; ~30 s near-maximal sets) elicited heart-rate, energy-expenditure and lactate responses equivalent to a duration-matched traditional lifting session."
+  effect: "Session median HR 133 vs 132 bpm; energy expenditure 8.9 vs 9.1 kcal/min; post-session lactate 6.3 vs 8.6 mmol/L (all raised vs rest; no between-session difference); testosterone unchanged"
   grade: promising
 limitations:
-- n=10, acute, not trained strongmen; 'cardiovascular conditioning' adaptation is the authors' conjecture.
+- "n=10, acute; strength-trained men familiar with the lifts and implements (two had entered novice strongman contests), not competitive strongmen; 'cardiovascular conditioning' adaptation is the authors' conjecture."
 topics:
 - conditioning/strongman
 cited_in:
 - research/theses/strength-and-mobility/chapters/09-concurrent-training.md
 - research/theses/strength-and-mobility/notes/concurrent-training.md
 checked:
-  date: '2026-11-24'
-  by: verification pass
-  notes: "Earlier: chapter 9 literature researcher. Verification pass (ch 9): PubMed abstract re-read; n=10 men, crossover; equivalent acute HR, energy expenditure and lactate vs duration-matched RST confirmed."
+  date: '2026-12-08'
+  by: research step A5 (full-text read)
+  notes: "A5: full text read (accepted manuscript, AUT repository; NSCA copyright). Confirmed; values added from Table 2 (medians). Participants were experienced lifters, not untrained. | Earlier: chapter 9 literature researcher. Verification pass (ch 9): PubMed abstract re-read; n=10 men, crossover; equivalent acute HR, energy expenditure and lactate vs duration-matched RST confirmed."

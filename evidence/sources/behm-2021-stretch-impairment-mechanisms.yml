@@ -16,16 +16,14 @@ population: Review of acute static stretching studies
 sample:
   studies: null
   participants: null
-read_level: abstract
+read_level: full-text
 findings:
-- claim: Proposed mechanisms of stretch-induced deficits include reduced voluntary activation, reduced persistent-inward-current
-    motoneuron excitability, force-length and Ca2+ sensitivity changes and altered parallel elastic component, plus
-    psychological (nocebo) effects; appropriate durations within a full warm-up have trivial effects, with some
-    evidence of improved force at long muscle lengths.
-  effect: Narrative
+- claim: "Proposed mechanisms of stretch-induced deficits include reduced voluntary activation, reduced persistent-inward-current motoneuron excitability, force-length and Ca2+ sensitivity changes and altered parallel elastic component, plus psychological (nocebo) effects; appropriate durations within a full warm-up have trivial effects, with some evidence of improved force at long muscle lengths."
+  effect: "Narrative; cited pooled deficit 2.8% (<60 s per muscle) vs 5.1% (>=60 s) for strength (Behm 2016)"
   grade: speculative
 limitations:
-- Mechanisms remain not fully defined (authors' words); many source studies used long durations without re-warm-up.
+- "Mechanisms remain not fully defined (authors' words); many source studies used long durations without re-warm-up."
+- "The authors judge reduced persistent inward currents (motoneurone excitability, lasting up to about 10 min) the probable primary driver; a parallel-elastic change is expected to act only indirectly."
 topics:
 - flexibility/acute-performance
 - flexibility/mechanisms
@@ -33,6 +31,6 @@ cited_in:
 - research/theses/strength-and-mobility/chapters/06-flexibility-and-range-of-motion.md
 - research/theses/strength-and-mobility/notes/flexibility-and-range-of-motion.md
 checked:
-  date: '2026-11-24'
-  by: chapter 6 literature researcher
-  notes: Numbers from PubMed/Europe PMC abstract.
+  date: '2026-12-08'
+  by: research step A5 (full-text read)
+  notes: "A5: full text read (accepted manuscript, University of Northampton NECTAR repository; publisher copyright). Confirmed. Authors name PIC reduction as the probable primary driver of force loss. | Numbers from PubMed/Europe PMC abstract."

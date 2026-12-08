@@ -193,10 +193,11 @@ synthesis in tendon itself.
 or after sessions, report larger gains in tendon stiffness or size: for example, stiffness +15.4% vs
 +4.6% in 11 professional female footballers [@lee-2025-collagen-female-soccer], and greater size,
 stiffness and modulus gains in 20 middle-aged men [@nulty-2025-collagen-middle-aged]. Two 14-week
-trials of 5 g a day found larger tendon size but no stiffness change†
-[@jerger-2022-collagen-achilles] [@jerger-2023-collagen-patellar]; the first lists an author
-affiliated with a collagen manufacturer. The largest training trial with MRI, 15 g a
-day in 39 men, found no effect on any tendon outcome† [@balshaw-2023-collagen-peptides]. The only
+trials of 5 g a day found larger tendon size but no stiffness change
+[@jerger-2022-collagen-achilles] [@jerger-2023-collagen-patellar]; both were funded at least in
+part by the supplement's maker, and in the second the size effect appeared at only 2 of 11 tendon
+sites, with 31 of 50 men completing. The largest training trial with MRI, 15 g a
+day in 39 men, found no effect on any tendon outcome [@balshaw-2023-collagen-peptides]. The only
 meta-analysis, searched to December 2023, pooled tendon stiffness and modulus at SMD 0.05 (−0.38 to
 0.48) with very low certainty; its positive tendon-size result became non-significant when one trial
 was removed [@bischof-2024-collagen-meta]. Dose and timing differ between positive and null trials,
@@ -228,8 +229,8 @@ overload [@ding-2026-acwr-meta]. A better frame is tissue-level: injury follows 
 exceeds its capacity, which whole-body load metrics do not capture† [@kalkhoven-2021-load-causal]
 (promising).
 
-**Strength training reduces sports injuries** in a small set of largely overlapping trials (RR 0.34†,
-0.24 to 0.48; 6 trials, 177 injuries), mostly in youth and team sports
+**Strength training reduces sports injuries** in a small set of largely overlapping trials (RR 0.34,
+0.24 to 0.48; 6 trials, 177 injuries), five in soccer players and one in military recruits
 [@lauersen-2018-strength-injury]; broader syntheses suggest smaller effects (promising).
 **Strength sports themselves have low injury rates**: 2.4–3.3 per 1,000 training hours in
 weightlifting and 1.0–4.4 in powerlifting†, from mostly low-quality studies
