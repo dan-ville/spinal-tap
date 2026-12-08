@@ -18,11 +18,13 @@ population: Mouse unilateral diaphragm denervation (passive stretch) with titin-
 sample:
   studies: null
   participants: null
-read_level: abstract
+read_level: full-text
+licence: {spdx: CC-BY-NC-4.0, reuse: summarise}
 findings:
 - claim: 'Stretch-induced hypertrophy scaled with titin stiffness: reduced-stiffness mice grew less and increased-stiffness
     mice grew more, identifying titin as a mechanosensor.'
-  effect: Hemidiaphragm mass +48% in wild type; -20% (reduced stiffness) and +18% (increased stiffness) response
+  effect: Costal hemidiaphragm mass after 6 d stretch +48.2% (wild type), +40.5% (reduced stiffness, RBM20 dRRM), +54.3%
+    (increased stiffness, Ttn dIAjxn); the authors call these a 20% smaller and 18% larger response
   grade: promising
 limitations:
 - Mouse passive-stretch model; transfer to human loaded training at long lengths is inferential.
@@ -33,7 +35,8 @@ cited_in:
 - research/theses/strength-and-mobility/chapters/05-hypertrophy-methods.md
 - research/theses/strength-and-mobility/notes/hypertrophy-methods.md
 checked:
-  date: '2026-11-24'
-  by: verification pass
-  notes: 'Ch5 verification: PubMed abstract re-read; mouse UDD: +48% mass in 6 d, -20% (compliant titin), +18% (stiff
-    titin). Confirmed. DOI corrected to 10.1002/jcsm.12319. | Prior check: chapter 5 literature researcher 2026-11-24'
+  date: '2026-12-08'
+  by: research step A4 (full-text read)
+  notes: 'A4: full text read (Europe PMC XML, CC BY-NC 4.0). Confirmed; absolute mass gains added to the effect. | Ch5 verification:
+    PubMed abstract re-read; mouse UDD: +48% mass in 6 d, -20% (compliant titin), +18% (stiff titin). Confirmed. DOI corrected
+    to 10.1002/jcsm.12319. | Prior check: chapter 5 literature researcher 2026-11-24'

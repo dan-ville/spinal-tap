@@ -48,10 +48,11 @@ more affected. A review of 17 studies found one sleepless night had little effec
 nights of restriction reduced force in multi-joint lifts† [@knowles-2018-sleep-strength].
 
 **Quality suffers more than quantity** (promising). In 10 resistance-trained women, nine nights of 5
-hours in bed reduced volume load by less than 1%† (though significantly), but slowed lower-body
-compound lifts by up to 15%† and raised session effort ratings by 11%†; upper-body lifts were
-unaffected [@knowles-2022-sleep-restriction-females]. In 24 resistance-trained adults, 4 hours or no
-sleep reduced bar velocity at 50% 1RM by 7–13%† in men [@del-val-manzano-2026-sleep]. Higher effort at
+hours in bed reduced volume load by less than 1% (though significantly), but slowed lower-body
+compound lifts by up to 15% and raised session effort ratings by 11%; upper-body lifts were
+unaffected [@knowles-2022-sleep-restriction-females]. In 24 resistance-trained adults, a late night (in
+bed 03:00–07:00) or no sleep reduced bar velocity at 50% 1RM by 7–13% in men; jump height did not
+change [@del-val-manzano-2026-sleep]. Higher effort at
 the same load suggests a central contribution (motivation, perceived effort, sleep pressure), which
 would also explain why afternoon and multi-joint tasks suffer most (promising; not isolated directly).
 
@@ -66,8 +67,8 @@ exists in trained lifters. The only training study compared untrained middle-age
 slept about 5.8 hours with adequate sleepers, using elastic-band training and arm muscle area
 estimated from circumference and skinfolds; gains did not differ [@borba-2024-habitual-sleep]. Sleep
 extension and naps are the best-supported sleep interventions for athletes' performance, though few
-studies measured strength† [@cunha-2023-sleep-interventions]. A consensus statement recommends an
-individual sleep target based on perceived need rather than a fixed 7–9 hours†
+studies measured strength [@cunha-2023-sleep-interventions]. A consensus statement recommends an
+individual sleep target based on perceived need rather than a fixed 7–9 hours
 [@walsh-2021-sleep-consensus] (convention).
 
 ## 10.2 Protein and energy
@@ -98,20 +99,22 @@ employee among the authors; critics argue it does not justify dismissing protein
 hypertrophy once total daily protein was accounted for statistically [@schoenfeld-2013-protein-timing].
 Three to five protein meals of about 0.3–0.5 g/kg is a reasonable convention, not a requirement.
 
-**Energy deficit** (promising). Resistance training in a deficit impaired lean-mass gains (ES −0.57†,
-p = 0.02) but did not significantly impair strength gains (ES −0.31†, p = 0.28, few trials)
-[@murphy-2022-energy-deficit]. That is "not shown to be impaired", not "spared". A deficit of about 500
+**Energy deficit** (promising). Resistance training in a deficit impaired lean-mass gains (ES −0.57,
+p = 0.02) but did not significantly impair strength gains (ES −0.31, p = 0.28, five trials)
+[@murphy-2022-energy-deficit]. Those trials were mostly in sedentary older women (mean age 60), not
+trained lifters. That is "not shown to be impaired", not "spared". A deficit of about 500
 kcal/day prevented lean-mass gains in a cross-study regression (speculative). Strength depends heavily
 on neural adaptation, which needs little energy, and DXA exaggerates apparent muscle loss as glycogen
 and water fall. Higher protein helps in a deficit. In overweight young men on a 40% deficit, 2.4
 g/kg/day gained 1.2 kg† of lean mass against 0.1 kg† at 1.2 g/kg/day [@longland-2016-deficit-protein].
 In trained, energy-restricted people, fat-free mass rose with protein intake scaled to fat-free mass,
 with no clear plateau [@refalo-2025-protein-deficit] (promising for direction). Contest-prep guidance
-of 2.3–3.1 g/kg of fat-free mass, losing 0.5–1% of body mass a week, is convention†
+of 2.3–3.1 g/kg of fat-free mass, losing 0.5–1% of body mass a week, is convention
 [@helms-2014-contest-nutrition].
 
 **Energy surplus** (speculative). In trained lifters, faster weight gain over 8 weeks mainly added fat,
-with little evidence of more muscle† [@helms-2023-energy-surplus].
+with little evidence of more muscle; the trial was part-funded by two fitness companies
+[@helms-2023-energy-surplus].
 
 ## 10.3 Supplements
 
@@ -138,11 +141,12 @@ healthy people, though its authors declare industry funding [@kreider-2017-creat
 older adults (SMD 0.88 vs 0.03 in young people) [@prokopidis-2023-creatine-memory]. Both pooled
 meta-analyses double-counted non-independent outcomes; one reportedly lost its overall effect on
 reanalysis, and the other has the same error [@citherlet-2026-creatine-commentary]
-[@xu-2024-creatine-cognition] (contested overall). Benefits under sleep deprivation are speculative†
+[@xu-2024-creatine-cognition] (contested overall). Benefits under sleep deprivation are speculative: one
+high dose eased fatigue and memory loss in 15 adults kept awake until 4 a.m.
 [@gordji-nejad-2024-creatine-sleep-deprivation].
 
 **Caffeine gives a small acute boost** (established). It raised 1RM strength by SMD 0.20 (0.03 to
-0.36) [@grgic-2018-caffeine], with moderate certainty for strength in an umbrella review†
+0.36) [@grgic-2018-caffeine], with moderate certainty for strength in an umbrella review
 [@grgic-2020-caffeine-umbrella], and bar velocity by SMD 0.42 (0.19 to 0.65), more in low habitual
 users [@xiao-2025-caffeine-velocity]. The usual dose is 3–6 mg/kg, possibly as little as 2 mg/kg;
 taking it 60 minutes before is common practice rather than a tested optimum [@guest-2021-caffeine].
@@ -151,13 +155,13 @@ effort. The same mechanism disturbs sleep, so evening sessions bring a trade-off
 
 **Weaker or harmful options.**
 
-- The IOC classes only caffeine, creatine, some buffering agents and nitrate as having good
-  performance evidence, and warns of contamination with banned substances†
+- The IOC classes only caffeine, creatine, bicarbonate, nitrate and possibly beta-alanine as having
+  good performance evidence, and warns of contamination with banned substances
   [@maughan-2018-ioc-supplements]. Buffers and nitrate were not reviewed here for strength.
-- HMB showed no effect on lean mass or strength in young adults† [@jakubowski-2020-hmb].
+- HMB showed no effect on lean mass or strength in young adults [@jakubowski-2020-hmb].
 - High-dose vitamins C and E blocked markers of mitochondrial adaptation to endurance training†
-  [@paulsen-2014-antioxidants], but showed no detectable effect on resistance-training outcomes (SMD
-  −0.07†) [@clifford-2020-antioxidants] (promising for no meaningful harm).
+  [@paulsen-2014-antioxidants], but showed no detectable effect on resistance-training outcomes (lean mass
+  SMD −0.07; strength 95% CI −0.16 to 0.46) [@clifford-2020-antioxidants] (promising for no meaningful harm).
 - **Anti-inflammatory drugs: contested.** High-dose ibuprofen (1,200 mg a day) roughly halved
   quadriceps growth in young untrained adults (+3.7%† vs +7.5%†) [@lilja-2018-nsaid]. A 2025 trial in
   trained men found diclofenac *increased* growth (+8.6%† vs +3.9%†) without changing strength
@@ -167,12 +171,13 @@ effort. The same mechanism disturbs sleep, so evening sessions bring a trade-off
 
 **Regular cold-water immersion probably blunts gains** (promising). A Bayesian meta-analysis found that
 cold-water immersion after resistance training reduced gains by SMD −0.22 (−0.47 to 0.04), with a 96%
-probability of some harm [@pinero-2024-cwi]. Limb-only immersion reduced strength gains (−0.31†), while
-whole-body immersion's estimate was small and uncertain (−0.08†) [@grgic-2023-cwi-strength]; that
+probability of some harm [@pinero-2024-cwi]. Limb-only immersion reduced strength gains (−0.31), while
+whole-body immersion's estimate was small and uncertain (−0.08) [@grgic-2023-cwi-strength]; that
 concerns strength only and should not be read as safe for muscle growth. An umbrella review found
 immersion reduces soreness for up to 96 hours and speeds power recovery, but impairs strength and
 hypertrophy gains when used repeatedly, at low certainty [@berjisian-2026-cwi-umbrella]. A network
-meta-analysis ranked passive recovery best for strength in resistance training† [@yu-2026-cwi-nma].
+meta-analysis ranked passive recovery best for strength recovery in the 72 hours after resistance
+training [@yu-2026-cwi-nma].
 
 The mechanism is the best supported in this chapter. Twelve weeks of immersion after strength sessions
 removed the gains in type II fibre size (+17% with active recovery only) and myonuclei (+26%), and
@@ -192,7 +197,7 @@ Heating the trained thigh did not change hypertrophy in one small trial† [@sta
 (speculative).
 
 **The biggest lever is the session itself.** In trained men, sets taken to failure slowed the recovery
-of jump height and bar velocity by 24–48 hours compared with volume-matched sets stopped halfway†
+of jump height and bar velocity by 24–48 hours compared with volume-matched sets stopped halfway
 [@moran-navarro-2017-recovery] (promising). How close sets go to failure changes recovery needs more
 than any recovery method does (Chapter 3).
 
@@ -202,7 +207,7 @@ than any recovery method does (Chapter 3).
   blood markers or heart rate [@saw-2016-subjective] (promising), mostly in endurance and team sports
   and with validated multi-item tools. Single-item scores have largely unestablished measurement
   properties [@duignan-2020-wellness] (contested).
-- **Bar velocity at a fixed load** tracked recovery after failure versus non-failure sets†
+- **Bar velocity at a fixed load** tracked recovery after failure versus non-failure sets
   [@moran-navarro-2017-recovery] and detected sleep restriction more sensitively than volume load
   [@knowles-2022-sleep-restriction-females] (promising). It is the most specific objective readiness
   signal for lifters. Linear position transducers are the most accurate commercial devices

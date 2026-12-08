@@ -9,16 +9,20 @@ url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13122509/
 design: meta-analysis
 population: "RCTs (2014-2025) of post-exercise CWI at 20 C or colder in healthy athletes; 85% male"
 sample: {studies: 87, participants: 2313}
-read_level: abstract
+read_level: full-text
+licence: {spdx: CC-BY-NC-ND-4.0, reuse: summarise}
 findings:
-  - claim: "For resistance-training strength, passive recovery ranked best and no CWI protocol outperformed it."
+  - claim: "For strength recovery within 72 h of resistance exercise, passive recovery ranked best and no CWI protocol outperformed it."
     effect: "Medium-duration moderate-temperature CWI vs passive Hedges g 0.00 (95% CrI -0.38 to 0.38); 24 studies, 598 participants, moderate certainty"
     grade: promising
   - claim: "CWI improved perceived recovery and muscle-damage markers across modalities."
-    effect: "Perceived recovery g -0.66 (-0.98 to -0.33); damage biomarkers g -0.51 (-0.86 to -0.16); exploratory"
+    effect: "Moderate-temperature, medium-duration CWI: perceived recovery g -0.66 (-0.98 to -0.33), 47 studies; damage biomarkers g -0.51 (-0.86 to -0.16), 37 studies; exploratory"
     grade: promising
 limitations:
-  - "69-85% of comparisons indirect; mostly acute recovery outcomes, not long-term adaptation."
+  - "69-85% of comparisons indirect; all outcomes within 72 h of exercise, so no long-term adaptation outcome; 85% of studies men only."
 topics: [recovery/cold-water-immersion]
 cited_in: [research/theses/strength-and-mobility/chapters/10-recovery-and-nutrition.md, research/theses/strength-and-mobility/notes/recovery-and-nutrition.md]
-checked: {date: 2026-11-24, by: "verification pass", notes: "Spot check (abstract, PubMed): 87 studies, 2,313 participants; RT strength network 24 studies, 598 participants, moderate certainty, passive recovery ranked best; medium-duration moderate-temperature CWI vs passive g 0.00 (-0.38 to 0.38); perceived recovery g -0.66 (-0.98 to -0.33); 69-85% of comparisons indirect. Confirmed."}
+checked:
+  date: '2026-12-08'
+  by: research step A6 (full-text read)
+  notes: "A6: full text read (Europe PMC XML, CC BY-NC-ND 4.0). Confirmed. Every outcome was measured within 72 h of the session: the strength ranking is about acute recovery of strength, not training adaptation. The perceived-recovery and damage-marker effects are for moderate-temperature, medium-duration protocols (47 studies, 1,114 participants; 37 studies, 862). 51 crossover and 36 parallel trials; 74 studies men only. | Spot check (abstract, PubMed): 87 studies, 2,313 participants; RT strength network 24 studies, 598 participants, moderate certainty, passive recovery ranked best; medium-duration moderate-temperature CWI vs passive g 0.00 (-0.38 to 0.38); perceived recovery g -0.66 (-0.98 to -0.33); 69-85% of comparisons indirect. Confirmed."

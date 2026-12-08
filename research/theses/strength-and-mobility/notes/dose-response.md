@@ -123,8 +123,10 @@ thesis targets trained adults, so every extrapolation upward in training age is 
     bench P = 0.15; BF10 < 1) [@schoenfeld-2019-volume-trained] (FT).
   - Robinson 2025: 1RM +3.48 kg for 16 vs 8 sets, 95% HDI -5.1 to 12.15, only 80% posterior
     probability [@robinson-2025-volume-individual] (ABS).
-  - Barsuhn 2025: the group that kept its habitual volume had the greatest overall 1RM gain
-    [@barsuhn-2025-volume-increase] (ABS).
+  - Barsuhn 2025: no group gained more squat 1RM than the one that kept its habitual volume
+    [@barsuhn-2025-volume-increase]. (Corrected in research step A2 from the full text: the
+    abstract's "greater overall 1RM" is a main group effect from that group's higher baseline,
+    not a larger gain.)
   - Rantila 2026: extra volume favoured the lower-volume group for deadlift (P = 0.043)
     [@rantila-2026-high-volume] (speculative, ABS).
 

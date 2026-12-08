@@ -9,13 +9,18 @@ url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7285233/
 design: meta-analysis
 population: "Young adults 18-45 y in resistance training trials"
 sample: {studies: 11, participants: 302}
-read_level: abstract
+read_level: full-text
+licence: {spdx: CC-BY-4.0, reuse: copy}
 findings:
-  - claim: "HMB did not increase fat-free mass or strength gains from resistance training in young adults."
-    effect: "No significant effect on FFM, fat mass or 1RM (248 in strength analysis); small effect on total body mass only"
-    grade: promising
+- claim: "HMB did not increase fat-free mass or strength gains from resistance training in young adults."
+  effect: "FFM MD 0.29 kg (-0.01 to 0.60, p=0.06); total 1RM MD 1.11 kg (-1.90 to 4.12; 248 participants); total body mass MD 0.34 kg (0.03 to 0.66), not robust to removing one high-risk trial"
+  grade: promising
 limitations:
-  - "Three of 14 studies excluded after funnel-plot analysis; earlier positive HMB trials disputed."
+- "Of 14 eligible RCTs, one was excluded for missing data and two after visual funnel-plot inspection; 11 analysed (302 participants), mean 7.6 weeks."
+- "The fat-mass estimate is printed inconsistently (MD 0.10 kg, CI -0.42 to 0.23); short trials; FFM interval reaches 0.6 kg."
 topics: [nutrition/supplements]
 cited_in: [research/theses/strength-and-mobility/chapters/10-recovery-and-nutrition.md, research/theses/strength-and-mobility/notes/recovery-and-nutrition.md]
-checked: {date: 2026-11-24, by: "chapter 10 literature researcher", notes: ""}
+checked:
+  date: '2026-12-08'
+  by: research step A5 (full-text read)
+  notes: "A5: full text read (Europe PMC XML, CC BY 4.0). Confirmed; pooled values added. The total-body-mass effect depends on Nissen 1996 (removing it gives 0.20 kg, -0.13 to 0.54). No external funding."

@@ -16,7 +16,7 @@ population: Isometric training studies >= 3 weeks
 sample:
   studies: 26
   participants: null
-read_level: abstract
+read_level: full-text
 findings:
 - claim: Isometric training at long muscle lengths produced more hypertrophy and more transfer to dynamic performance
     than short-length training; ballistic intent increased activation and rapid force more.
@@ -25,6 +25,7 @@ findings:
   grade: promising
 limitations:
 - Systematic review without pooled estimates; few studies.
+- "Only three studies compared long vs short muscle lengths for muscle size; reported rates are pre-post changes per week within groups, not pooled between-group contrasts."
 topics:
 - strength/specificity
 - strength/joint-angle
@@ -39,8 +40,8 @@ cited_in:
 - research/theses/strength-and-mobility/notes/neuromuscular-basis-of-strength.md
 - research/theses/strength-and-mobility/notes/strength-through-range.md
 checked:
-  date: '2026-11-24'
-  by: verification pass
-  notes: 'Ch7 verification: PubMed abstract re-read; confirmed. | Prior check: verification pass 2026-11-24; Ch5 verification:
+  date: '2026-12-08'
+  by: research step A3 (full-text read)
+  notes: 'A3: full text read (accepted manuscript, AUT repository). Rates confirmed. 26 studies in the results (the abstract says 23 research outputs). Only three studies compared joint angles for muscle size, all favouring long lengths. Rates are within-group pre-post changes per week, not between-group effects. No open licence on the copy. | Ch7 verification: PubMed abstract re-read; confirmed. | Prior check: verification pass 2026-11-24; Ch5 verification:
     Spot check, PubMed abstract re-read; 26 outputs; long length 0.86-1.69%/wk vs short 0.08-0.83%/wk. Confirmed.
     | Prior check: chapter 2 researcher 2026-11-24'

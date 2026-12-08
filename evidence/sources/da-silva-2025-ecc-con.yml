@@ -19,14 +19,17 @@ population: RCTs of eccentric vs concentric training with imaging outcomes in he
 sample:
   studies: 26
   participants: 682
-read_level: abstract
+read_level: full-text
 findings:
-- claim: Eccentric and concentric training produced statistically similar hypertrophy, with very low certainty; subgroups
-    favoured eccentric work for upper limbs, short interventions, muscle-thickness outcomes and isokinetic contractions.
-  effect: SMD 0.285 (95% CI -0.131 to 0.701); I2 84.4%; GRADE very low
+- claim: Eccentric and concentric training produced statistically similar hypertrophy, with very low certainty. In the
+    preprint only the upper-limb subgroup favoured eccentric work; the published abstract also lists short interventions,
+    muscle-thickness outcomes and isokinetic contractions.
+  effect: SMD 0.285 (95% CI -0.131 to 0.701); I2 84.4%; GRADE very low. Preprint subgroups - upper limb 1.436 (0.179 to
+    2.692), 7 studies, GRADE low; lower limb -0.005 (-0.339 to 0.330), 20 studies; <=8 wk 0.472 (-0.122 to 1.065)
   grade: contested
 limitations:
 - Very high heterogeneity; isokinetic and isoinertial protocols pooled; early ultrasound changes may include oedema.
+- "Full text read is the preprint; removing Franchi 2014 made the main effect significant (0.367, 0.004 to 0.731), so the null rests partly on one trial."
 topics:
 - hypertrophy/contraction-type
 - hypertrophy/eccentric
@@ -34,8 +37,8 @@ cited_in:
 - research/theses/strength-and-mobility/chapters/05-hypertrophy-methods.md
 - research/theses/strength-and-mobility/notes/hypertrophy-methods.md
 checked:
-  date: '2026-11-24'
-  by: verification pass
-  notes: 'Ch5 verification: PubMed abstract re-read; 26 studies, 682 participants; SMD 0.285 (-0.131, 0.701), p =
+  date: '2026-12-08'
+  by: research step A3 (full-text read)
+  notes: 'A3: full text read (SportRxiv preprint, submitted version, 10.51224/srxiv.401). Main effect confirmed (26 studies, 682 participants). The preprint reports only age, limb and duration subgroups: upper limb 1.436 (0.179 to 2.692), the only significant one; <=8 wk 0.472 (-0.122 to 1.065), not significant. The published abstract''s thickness and isokinetic subgroups are not in the preprint and remain unchecked. No licence stated on the copy. | Ch5 verification: PubMed abstract re-read; 26 studies, 682 participants; SMD 0.285 (-0.131, 0.701), p =
     0.179, I2 84.4%, GRADE very low; subgroups confirmed. Not open access. | Prior check: chapter 5 literature researcher
     2026-11-24'

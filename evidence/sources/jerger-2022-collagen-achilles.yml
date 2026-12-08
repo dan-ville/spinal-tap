@@ -9,13 +9,18 @@ url: https://pubmed.ncbi.nlm.nih.gov/35403756/
 design: rct
 population: "Healthy active men (26 +/- 4 y); 14 wk high-load resistance training + 5 g/d specific collagen peptides or placebo"
 sample: {studies: null, participants: 40}
-read_level: abstract
+read_level: full-text
+licence: {spdx: CC-BY-4.0, reuse: copy}
 findings:
-  - claim: "5 g/day collagen peptides with training increased Achilles tendon CSA more than placebo; stiffness and strength gains did not differ between groups."
-    effect: "Tendon CSA +11.0% (collagen) vs +4.7% (placebo), p=0.002; stiffness and strength no between-group difference"
-    grade: contested
+- claim: "5 g/day collagen peptides with training increased Achilles tendon CSA and plantar-flexor muscle thickness more than placebo; stiffness and strength gains did not differ between groups."
+  effect: "Tendon CSA +11.0% (collagen) vs +4.7% (placebo), p=0.002; muscle thickness +7.3% vs +2.7%, p=0.014; stiffness and strength no between-group difference"
+  grade: contested
 limitations:
-  - "Co-author affiliated with a collagen manufacturer's research institute (CRI, Kiel); CSA only significant outcome; untrained-to-moderately-active men."
+- "Funded by Gelita AG (the supplement's maker); co-author from its Collagen Research Institute (CRI, Kiel); the authors declare no competing interests. CSA and muscle thickness the only significant outcomes; physically active young men."
+- "13 dropouts (6 placebo, 7 collagen; reported as a 32.5% dropout rate); the 40 completers were analysed."
 topics: [connective-tissue/collagen-supplement, connective-tissue/tendon]
 cited_in: [research/theses/strength-and-mobility/chapters/08-connective-tissue.md, research/theses/strength-and-mobility/notes/connective-tissue.md]
-checked: {date: 2026-11-24, by: "verification pass", notes: "Ch8 verification: PubMed abstract re-read: n=40, 5 g/d SCP, 14 wk; Achilles CSA +11.0% vs +4.7% (p=0.002); stiffness and strength no between-group difference. Confirmed. Author list includes S. Oesser (collagen-manufacturer research institute). | Prior check: chapter 8 literature researcher"}
+checked:
+  date: '2026-12-08'
+  by: research step A5 (full-text read)
+  notes: "A5: full text read (version of record, Brage/NVA; CC BY 4.0). Confirmed; muscle thickness result added; funding by Gelita AG added. Registered DRKS00015998. | Ch8 verification: PubMed abstract re-read: n=40, 5 g/d SCP, 14 wk; Achilles CSA +11.0% vs +4.7% (p=0.002); stiffness and strength no between-group difference. Confirmed. Author list includes S. Oesser (collagen-manufacturer research institute). | Prior check: chapter 8 literature researcher"

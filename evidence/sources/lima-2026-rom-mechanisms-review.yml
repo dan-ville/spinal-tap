@@ -13,20 +13,22 @@ population: Not applicable (narrative review)
 sample:
   studies: null
   participants: null
-read_level: abstract
+read_level: full-text
+licence: {spdx: CC-BY-4.0, reuse: copy}
 findings:
-- claim: Maximum ROM depends on sensory processing and the decision to stop a stretch as well as on tissue properties,
-    so ROM and stiffness are separate constructs; titin dominates fibre stiffness but matters less at whole-muscle level.
-  effect: Narrative synthesis; no pooled effect
+- claim: "Maximum ROM depends on sensory processing and the decision to stop a stretch as well as on tissue properties, so ROM and stiffness are separate constructs; titin dominates fibre stiffness but matters less at whole-muscle level."
+  effect: "Narrative synthesis; no pooled effect"
+  grade: speculative
+- claim: "Whole-muscle passive stiffness is mainly set by the extracellular matrix (with fascicle rotation, intramuscular fat and water); tendon stiffness does not appear to be a key determinant of joint stiffness or maximum ROM."
+  effect: "Narrative synthesis, largely from animal models"
   grade: speculative
 limitations:
-- Narrative review; abstract only.
+- "Narrative review; much of the stiffness evidence is from animal models (authors' caution); the dual-mechanism model is proposed for testing, not shown."
 topics:
 - flexibility/mechanisms
 cited_in:
 - research/theses/strength-and-mobility/chapters/06-flexibility-and-range-of-motion.md
 checked:
-  date: '2026-11-24'
-  by: verification pass
-  notes: 'Ch6 verification: record created; PubMed abstract read. Supports the notes'' point that tolerance is partly
-    built into end-ROM outcomes.'
+  date: '2026-12-08'
+  by: research step A5 (full-text read)
+  notes: "A5: full text read (Europe PMC XML, CC BY 4.0). Confirmed; second finding added (ECM, not titin or tendon, as main whole-muscle stiffness source). The review states ROMmax reflects voluntary stretch tolerance; it does not use the word circular. | Ch6 verification: record created; PubMed abstract read. Supports the notes' point that tolerance is partly built into end-ROM outcomes."

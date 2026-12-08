@@ -79,7 +79,7 @@ torque rose 8°† while extensibility at a standard torque did not change (−1
 [@folpp-2006-stretch-tolerance]. After six weeks, dorsiflexion rose from 30.9° to 36.3°† with no
 change in passive torque, fascicle length or muscle or tendon stiffness†
 [@konrad-2014-static-stretching]. A meta-analysis of programmes of 3–8 weeks concluded that
-adaptations "seem to mostly occur at a sensory level"† [@freitas-2018-chronic-stretching-mtu].
+adaptations "seem to mostly occur at a sensory level" [@freitas-2018-chronic-stretching-mtu].
 
 Not every early trial fits, though. In one, muscle stiffness fell 18% over three weeks
 [@blazevich-2014-plantar-flexor-stretch]; another attributed most of a 31%† gain to reduced passive
@@ -103,7 +103,7 @@ weeks), so volume and duration are confounded. A larger meta-analysis found no e
 −0.25 to 0.26) even though half its studies used at least 90 minutes of stretching, and attributed
 the difference to how the first handled several measurements per study
 [@ingram-2025-stretching-mechanisms]. The longest trial, six months of daily stretching, found no
-fascicle change† [@moltubakk-2021-six-month-stretching]. The strongest positive study was in
+fascicle change [@moltubakk-2021-six-month-stretching]. The strongest positive study was in
 adolescent athletes, where growth and sport training confound it [@panidi-2021-adolescent-stretching].
 
 What "tolerance" is physiologically remains unknown. Candidates include reduced sensitivity of pain
@@ -158,9 +158,9 @@ imprecise** (contested). Pooled differences were ES −0.22 (−0.55 to 0.12), s
 stretching, across 11 trials [@afonso-2021-strength-vs-stretching], and SMD 0.08 (−0.56 to 0.73)
 across 7 [@alizadeh-2023-rt-rom]. Both intervals include differences of about half a standard
 deviation either way, so "no significant difference" is not equivalence. Among recent trials, two
-small ones found similar gains† [@murakami-2025-ss-vs-rt] [@rosenfeldt-2024-rt-vs-stretch], and one
+small ones found similar gains [@murakami-2025-ss-vs-rt] [@rosenfeldt-2024-rt-vs-stretch], and one
 found a larger shoulder-flexibility gain with 15 minutes of pectoral stretching four days a week than
-with resistance training (d = 0.79†) [@wohlann-2024-pec-stretch]. The only significant head-to-head
+with resistance training (d = 0.79) [@wohlann-2024-pec-stretch]. The only significant head-to-head
 difference favours stretching. Adding stretching to resistance training did not improve ROM beyond
 stretching alone (−0.001, 4 studies) [@alizadeh-2023-rt-rom].
 
@@ -193,9 +193,10 @@ extensive passive lower-body stretching added to a warm-up reduced back-squat 1R
 moderately trained men, who also felt less stable† [@gergley-2013-squat-stretch].
 
 Proposed mechanisms include reduced voluntary activation, a shift of the force–length curve toward
-longer lengths and a more compliant muscle† [@behm-2021-stretch-impairment-mechanisms]
+longer lengths and a more compliant muscle; the review's authors judge reduced motoneurone
+excitability (persistent inward currents) the probable main driver [@behm-2021-stretch-impairment-mechanisms]
 (speculative). Part of the deficit after very long stretching may be generic fatigue: calf raises to
-failure reduced strength as much as 30 minutes of stretching† [@warneke-2024-rt-force-deficit].
+failure reduced strength as much as 30 minutes of stretching [@warneke-2024-rt-force-deficit].
 Stretching does not reduce later muscle soreness† [@herbert-2011-stretching-soreness] (established).
 
 The expert consensus is to avoid more than 60 seconds of static stretching per muscle before maximal
@@ -207,7 +208,7 @@ or explosive efforts [@warneke-2025-delphi-consensus] (convention).
 (0.14 to 0.46) across 42 studies [@warneke-2024-stretch] and SMD 0.21 (0.10 to 0.32) across 41
 [@arntz-2023-chronic-stretching-strength], with larger effects in sedentary people. Part of this is
 probably neural or test-specific. In the first quadriceps study, strength rose at one knee angle but
-not another† [@siegel-2026-quadriceps-smh], and the angle that improved was the short one, the
+not another [@siegel-2026-quadriceps-smh], and the angle that improved was the short one, the
 opposite of what lengthwise growth would predict.
 
 **Muscle: trivial to small** (contested). One meta-analysis found d = 0.20 (0.08 to 0.32; GRADE low)
@@ -224,8 +225,8 @@ training grew the lateral gastrocnemius significantly (d = 0.61 vs 0.32), at up 
 of stretching against 45 minutes of lifting [@warneke-2023-stretch-vs-rt]. MRI shows smaller effects
 than ultrasound: in one trial, d = 0.16–0.30† on MRI against 0.53–0.60† on ultrasound
 [@warneke-2023-long-lasting-stretch-trained]. A pectoral trial found about an hour a week of
-stretching matched resistance training for strength and thickness in active adults†
-[@wohlann-2024-pec-stretch], so very long doses may not be needed everywhere.
+stretching matched machine-fly training for isometric strength (tested in the fly position) and
+thickness in active adults [@wohlann-2024-pec-stretch], so very long doses may not be needed everywhere.
 
 **In trained lifters, the evidence is close to nil.** The only randomised trial of stretching added
 to training in resistance-trained men used 30-second loaded stretches between sets of chest work and
@@ -240,10 +241,10 @@ Stretching programmes show **no detectable effect on sports-injury risk** (promi
 low). The largest synthesis, of 15 studies and 9,002 participants, found OR 0.945 (0.828 to 1.078),
 with no effect on muscle, tendon or ligament injuries, and a borderline *increase* in bone injuries
 (OR 1.33, 1.00 to 1.78) [@afonso-2026-stretching-injury]. This matches earlier syntheses
-(RR 0.96†, OR 0.93†) [@lauersen-2014-injury-prevention] [@thacker-2004-stretching-injury] and a
+(RR 0.96, OR 0.93†) [@lauersen-2014-injury-prevention] [@thacker-2004-stretching-injury] and a
 trial in 1,538 army recruits (HR 0.95†) [@pope-2000-army-stretching]. About 90% of the trials were
 at high risk of bias, most participants were men, and acute stretching before activity has never been
-tested as injury prevention. Strength training reduced injuries in a separate analysis (RR 0.32†)
+tested as injury prevention. Strength training reduced injuries in a separate analysis (RR 0.32)
 [@lauersen-2014-injury-prevention], but that is a comparison across different trials, not head to
 head.
 

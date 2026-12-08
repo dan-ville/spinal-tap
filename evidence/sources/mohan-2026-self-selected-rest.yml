@@ -7,18 +7,19 @@ doi: 10.1055/a-2999-0052
 pmid: '42994440'
 url: https://pubmed.ncbi.nlm.nih.gov/42994440/
 design: rct
-population: Resistance-trained adults; 8 wk lower-body RT, 4 x 8-12; self-selected vs fixed ~2 min rest
+population: Resistance-trained men and women; 8 wk lower-body RT (squat, leg extension, two calf raises), 4 x 8-12; self-selected (n = 21) vs fixed ~2 min rest (n = 19)
 sample: {studies: null, participants: 40}
-read_level: abstract
+read_level: full-text
+licence: {spdx: CC-BY-4.0, reuse: copy}
 findings:
 - claim: Self-selected rest gave the same hypertrophy and strength as fixed ~2-min rest, but fixed-rest sessions were ~29% shorter (self-selected sessions took ~40% longer).
   effect: Hypertrophy domain -0.1 SD (95% CrI -0.2 to 0.0); performance 0.0 SD (-0.3 to 0.3); session time 56.0 +/- 4.5 vs 78.5 +/- 15.4 min
   grade: promising
 limitations:
-- Lower body only, 8 weeks.
+- Lower body only, 8 weeks. Read as the SportRxiv preprint (v. 7/2026); a journal version exists (doi 10.1055/a-2999-0052) and was not read.
 topics: [hypertrophy/rest-interval, strength/rest-interval]
 cited_in: [research/theses/strength-and-mobility/chapters/03-dose-response.md, research/theses/strength-and-mobility/notes/dose-response.md]
 checked:
-  date: 2026-11-24
-  by: verification pass
-  notes: "Ch3 verification: PubMed abstract re-read; numbers confirmed. Corrected the claim: the abstract says FIXED sessions were ~29% faster (56.0 vs 78.5 min), i.e. self-selected sessions took ~40% longer, not ~29% longer. | Earlier check by chapter 3 literature researcher"
+  date: 2026-12-07
+  by: research step A2 (full-text read)
+  notes: "A2: full text read (SportRxiv preprint PDF). Effects confirmed. Actual rest averaged 2.4 +/- 0.3 min (FIXED) vs 3.7 +/- 1.2 min (SELF); the session-time gap grew from ~19 min in week 1 to ~32 min by the end. Session RPE similar (8.2 vs 8.1)."

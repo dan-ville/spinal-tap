@@ -9,13 +9,21 @@ url: https://pubmed.ncbi.nlm.nih.gov/34125411/
 design: narrative-review
 population: Healthy adults
 sample: {studies: null, participants: null}
-read_level: abstract
+read_level: full-text
+licence: {spdx: CC-BY-4.0, reuse: copy}
 findings:
 - claim: For time-efficient training, weekly volume matters more than frequency; a minimum of 4 weekly sets per muscle group in a 6-15RM range (or 15-40 reps to failure) is recommended.
   effect: 'Recommendation: >=4 weekly sets per muscle group, 6-15RM'
   grade: convention
+- claim: Supersets, drop sets and rest-pause roughly halve session time at equal volume, but are probably better for hypertrophy than strength.
+  effect: Narrative synthesis; longitudinal evidence thin
+  grade: speculative
 limitations:
 - Narrative review; recommendations are expert synthesis.
+- "Most studies it draws on used untrained or recreationally active people; written for the time-poor general public, not athletes."
 topics: [strength/minimum-dose, hypertrophy/volume]
 cited_in: [research/theses/strength-and-mobility/chapters/03-dose-response.md, research/theses/strength-and-mobility/notes/dose-response.md]
-checked: {date: 2026-11-24, by: chapter 3 literature researcher, notes: ''}
+checked:
+  date: 2026-12-07
+  by: research step A2 (full-text read)
+  notes: "A2: full text read (Europe PMC XML, PMC8449772). Recommendation confirmed in the abstract and key points (>=4 weekly sets per muscle, 6-15RM, or 15-40 reps to failure). Added its advanced-techniques claim."

@@ -18,7 +18,8 @@ population: Trials manipulating mean muscle length via ROM or exercise selection
 sample:
   studies: 12
   participants: null
-read_level: abstract
+read_level: full-text
+licence: {spdx: CC-BY-4.0, reuse: copy}
 findings:
 - claim: Training at longer mean muscle lengths produced at most trivially more regional hypertrophy than shorter
     lengths, with an increasing trend from proximal to distal sites and most of each posterior inside the region of
@@ -37,6 +38,7 @@ limitations:
 - Effect sizes are slopes per 21.8% difference in mean muscle length; preprint v1 scaled the same model to a 50% difference
   and reported SMD 0.10/0.15/0.20 (proximal/mid/distal), with distal probability of a meaningful effect 80.75%. The
   "trivial" result is therefore contrast-specific.
+- "A non-pre-registered model of the studies that changed ROM (not exercise selection) gave a larger distal effect, SMD 0.23 (95% QI 0.07 to 0.35); the authors ask for caution."
 topics:
 - hypertrophy/muscle-length
 - hypertrophy/regional
@@ -46,9 +48,9 @@ cited_in:
 - research/theses/strength-and-mobility/notes/hypertrophy-methods.md
 - research/theses/strength-and-mobility/notes/strength-through-range.md
 checked:
-  date: '2026-11-24'
-  by: verification pass
-  notes: 'Ch5 verification: PubMed abstract re-read (published numbers confirmed). SportRxiv preprint read in full
+  date: '2026-12-08'
+  by: research step A3 (full-text read)
+  notes: 'A3: full text read (SportRxiv preprint, version of 11 Oct 2024, CC BY). This is the version the ROPE finding came from; its estimates match the published abstract except proximal SMD 0.04 vs 0.05. Added the non-pre-registered ROM-only model (distal SMD 0.23, 0.07 to 0.35). Only one of 12 studies used trained participants. | Ch5 verification: PubMed abstract re-read (published numbers confirmed). SportRxiv preprint read in full
     in two versions: v1 (2024-10-07) scaled the length slope to a 50% contrast and reported SMD 0.10/0.15/0.20 with
     42.7/29.4/18.6% in ROPE; v3 (2024-10-12) rescaled to the 21.8% average contrast and reports 0.04/0.07/0.09 with
     82.7/77.68/59.02% in ROPE. 11 of 12 studies untrained confirmed (v3). The "trivial" verdict is per 21.8% contrast;
