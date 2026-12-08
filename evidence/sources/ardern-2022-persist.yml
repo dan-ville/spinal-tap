@@ -27,5 +27,5 @@ findings:
 limitations:
   - "Examples are illustrative, not a validated standard."
 topics: [methods/reporting, methods/grading]
-cited_in: [research/method/notes.md]
+cited_in: [research/METHODS.md, research/method/notes.md]
 checked: {date: 2026-12-07, by: "research M1", notes: "Europe PMC full text read (items 7, 11, 15, 22, 24)."}

@@ -18,5 +18,5 @@ findings:
 limitations:
   - "Thresholds are written for binary risks; continuous training outcomes need a different yardstick (see swinton-2022-sc-thresholds)."
 topics: [methods/grading]
-cited_in: [research/method/notes.md]
+cited_in: [research/METHODS.md, research/method/notes.md]
 checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

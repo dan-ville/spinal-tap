@@ -19,5 +19,5 @@ limitations:
   - "Partly updated by GRADE guidance 35 (schunemann-2022-grade-imprecision)."
   - "A corrigendum was published (J Clin Epidemiol 2021;137:265); not read."
 topics: [methods/grading]
-cited_in: [research/method/notes.md]
+cited_in: [research/METHODS.md, research/method/notes.md]
 checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}

@@ -18,5 +18,5 @@ findings:
 limitations:
   - "Relevant to cohort evidence on injury and back pain; ROBINS-I is often misapplied (not read)."
 topics: [methods/grading]
-cited_in: [research/method/notes.md]
+cited_in: [research/METHODS.md, research/method/notes.md]
 checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}
