@@ -22,5 +22,5 @@ findings:
 limitations:
   - "Single trial in Australian primary care; unmasked; self-reported primary outcome. Biofeedback added no clinical benefit over CFT alone."
 topics: [low-back-pain/psychologically-informed-care]
-cited_in: [apps/spinal-tap/src/content/articles/pain-science/graded-exposure.mdx, apps/spinal-tap/src/content/articles/pain-science/sensitization.mdx, apps/spinal-tap/src/content/articles/rehab/cognitive-functional-therapy.mdx, apps/spinal-tap/src/content/articles/self-coaching/the-log.mdx]
+cited_in: [apps/spinal-tap/src/content/articles/pain-science/graded-exposure.mdx, apps/spinal-tap/src/content/articles/pain-science/sensitization.mdx, apps/spinal-tap/src/content/articles/rehab/cognitive-functional-therapy.mdx, apps/spinal-tap/src/content/articles/self-coaching/the-log.mdx, research/theses/spinal-rehab/protocol.md]
 checked: {date: 2026-12-07, by: "research runs E1 and E2", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 37146623. OpenAlex lists the article as open access ('other-oa'), not as CC BY; licence kept at summarise until confirmed. E2: evidence card kent-2023-restore maps to finding 0; card certainty 'high' was Spinal Tap's own judgement for a single trial; grade 'promising' kept. The card's -4.7 for CFT plus biofeedback disagrees with the abstract (-4.6)."}
