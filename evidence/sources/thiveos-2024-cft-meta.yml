@@ -25,7 +25,7 @@ findings:
   effect: '0-100 scales, positive favours CFT, medium term (6 trials, n = 975): disability MD 10.6 (95% CI 6.6 to 14.6), pain 13.7 (9.3 to 18.2), both moderate certainty. Short term (4 trials): disability 10.8 (6.6 to 14.9), pain 13.8 (5.5 to 22.2), low'
   grade: established
   certainty: moderate
-  caveats: Authors' GRADE. Direction firm; the size straddles the protocol's MIDs (10 for function, 15 for pain), so 'clinically important' is not established (imprecision). Three of five authors developed CFT or ran its main trial (RESTORE); the review's own risk-of-bias calls are more favourable than Devonshire 2023's (see devonshire-2023-cft-meta). Unblinded self-reported outcomes (Proposal A).
+  caveats: Authors' GRADE. Direction firm; the size straddles the protocol's MIDs (10 for function, 15 for pain), so 'clinically important' is not established (imprecision). Three of five authors developed CFT or ran its main trial (RESTORE); its GRADE rule downgrades risk of bias only when more than half the participants come from studies of 'low methodological quality' (RoB 2 judgements in supplementary appendix 2, not read), whereas Devonshire 2023 and Tran 2025 rate every such trial high risk for unblinded self-reported outcomes; under METHODS.md Proposal A that is a further serious concern. An independent review with eight trials (marelli-2025-cft-meta) rates the same contrasts low to very low.
 - claim: Against active treatments only (excluding usual care), CFT still reduces disability more, by a smaller amount.
   effect: 'Disability MD: short term 9.5 (5.0 to 14.0), medium 9.1 (5.4 to 12.8), long term 5.3 (1.3 to 9.2); moderate certainty'
   grade: established
@@ -50,4 +50,4 @@ cited_in: [research/theses/spinal-rehab/notes/pain-and-education.md]
 checked:
   date: '2026-12-10'
   by: research run R3S
-  notes: 'Full text read from PMC (PMC11649759, CC BY-NC): methods (GRADE rules), results, Table 3 (all contrasts), discussion.'
+  notes: 'Full text read from PMC (PMC11649759, CC BY-NC): methods (GRADE rules), results, Table 3 (all contrasts), discussion. | R3V (2026-12-10): Table 3 re-read; every recorded number matches. Not in the main text: per-trial risk-of-bias calls. Grade kept at established for direction only, with the risk-of-bias and conflict-of-interest concerns named; see the R3V report for the chapter grade.'

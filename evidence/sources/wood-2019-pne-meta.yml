@@ -36,4 +36,4 @@ cited_in: [research/theses/spinal-rehab/notes/pain-and-education.md]
 checked:
   date: '2026-12-10'
   by: research run R3S
-  notes: Abstract read from PubMed 30178503.
+  notes: 'Abstract read from PubMed 30178503. R3V (2026-12-10): the Nottingham repository copy returned 403 and the Keele copy 404, so the narrow CIs remain unchecked; do not use finding 0''s numbers in the chapter.'

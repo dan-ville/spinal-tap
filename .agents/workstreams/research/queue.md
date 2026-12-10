@@ -71,7 +71,7 @@ a step is done only when `main`'s copy of this table says `done`.
 | R2V | Chapter 2 verification: check its load-bearing claims against the primary sources, try to refute them, write `verification/triage-and-natural-history.md`. | #11 | R2S | ci | done |
 | R2W | Chapter 2 writing. | #11 | R2V | ci | done |
 | R3S | Chapter 3 (pain, beliefs, education; Q5-Q7): search and notes. | #11 | R1 | ci | done |
-| R3V | Chapter 3 verification. | #11 | R3S | ci | todo |
+| R3V | Chapter 3 verification. | #11 | R3S | ci | done |
 | R3W | Chapter 3 writing. | #11 | R3V | ci | todo |
 | R4S | Chapter 4 (exercise and other treatments; Q8-Q11): search and notes, reading the NG59 evidence reviews, the WHO and JOSPT texts and the 2026 Cochrane manipulation update. | #11 | R1 | ci | todo |
 | R4V | Chapter 4 verification. | #11 | R4S | ci | todo |
@@ -114,8 +114,14 @@ Runs add one line here in their PR: date, step, PR, result.
 - 2026-12-10, R2V, PR on `claude/research-R2V`: 13 load-bearing claims checked (`research/theses/spinal-rehab/verification/triage-and-natural-history.md`); 8 sources now read in full (Han, Wang, Notarangelo, Yusuf, Shraim, both Brinjikji, Wallwork re-read). None refuted; one corrected (the Notarangelo +LR 10.25 is Premkumar's history of cancer with weight loss, sensitivity 0.025). `brinjikji-2015-degeneration` regraded to established. Re-screen kept 3 of 20 excluded titles; 5 new records (Shaw 2020, Tsiang 2019, Rhon 2026, Wood 2024, Konstantinou 2012). "Below the knee" has no evidence as a red flag (a nerve-root sign). Two unread Dionne 2019 corrigenda found.
 - 2026-12-10, R2W, PR on `claude/research-R2W`: `research/theses/spinal-rehab/chapters/02-triage-and-natural-history.md` written from the R2S notes and R2V report (19 key claims: 2 established, 12 promising, 4 speculative, 1 convention; 42 records, 9 read in full). The plan's red-flag list mixes strong flags with a weak one (night pain), lists a nerve-root sign (below the knee) as a red flag and omits history of cancer; Spinal Tap text that changes is in section 2.6 for RC. Protocol section 3 names the moderate LR band (change log).
 - 2026-12-10, R3S, PR on `claude/research-R3S`: chapter 3 search logged (11 searches, 266 titles screened, 29 abstracts, 3 full texts: Ho 2022, Thiveos 2024, Smith 2017) in `research/theses/spinal-rehab/notes/pain-and-education.md`; 24 new records (PNE, CFT, graded activity and exposure, painful vs pain-free exercise). PNE added to exercise improves function and pain at the end of treatment (Ho 2022, moderate) but fades by 6-12 months; CFT probably beats usual care and other physiotherapy on disability at 6-12 months (Thiveos 2024, moderate; written by CFT's developers), size around the MID; no LBP trial compares pain-contingent with time-contingent progression, and painful vs pain-free exercise shows no clear difference (Tran 2025, very low to low). Spinal Tap's CFT article overstates RESTORE's certainty.
+- 2026-12-10, R3V, PR on `claude/research-R3V`: 11 load-bearing claims checked (`research/theses/spinal-rehab/verification/pain-and-education.md`); Tran 2025, Devonshire 2023, RESTORE and Hrkać 2022 now read in full, Ho 2022, Thiveos 2024 and Smith 2017 re-checked. None refuted. Corrected: one LBP trial does compare time-contingent with pain-contingent progression (Hrkać 2022; graded activity slightly better at 3-6 months, confounded, speculative). CFT certainty is moderate only in the developers' review; an independent review (Marelli 2025) rates it low to very low, so CFT vs active treatment is `promising`, vs usual care `established`. Tran 2025 pain regraded to promising. 4 new records; Wood 2019 unchecked.
 
 ## Notes for later steps
+
+- **For R3W (from R3V):** use the R3V report's grades and wording ("For R3W" list). Shin 2023 (PNE carryover, PubMed 37512079) was kept in the re-screen but not recorded.
+- **For all search steps (from R3V):** UNSW repository copies (`hdl.handle.net/1959.4/...`) download through the DSpace API: `unsworks.unsw.edu.au/server/api/pid/find?id=hdl:1959.4/<handle>`, then `/server/api/core/items/<uuid>/bundles?embed=bitstreams`; files are often Word documents (convert with pandoc).
+- **For R7S (from R3V):** Hrkać 2022 (`hrkac-2022-graded-activity-vs-set`) is the nearest test of time- vs pain-contingent progression; Tran 2025 lists how trials set pain ceilings and settling times.
+- **For RC (from R3V):** `rehab/cognitive-functional-therapy` also says clinicians were "trained for over a hundred hours" (the trial reports 80 hours of workshops plus mentoring).
 
 - **For R4S (from R3S):** Smith 2017's one LBP trial compares high-load lifting (deadlift) with
   low-load motor control (Aasa 2015, Michaelson 2016 24-month follow-up; no records yet): answers Q9.
