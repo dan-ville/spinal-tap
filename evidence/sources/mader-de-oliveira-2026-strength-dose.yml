@@ -1,0 +1,39 @@
+id: mader-de-oliveira-2026-strength-dose
+title: 'The efficacy of strength exercise dosage on pain and disability in people with low back pain: a systematic review of randomized controlled trials'
+authors:
+- Mader de Oliveira G
+- Rocha Paulo L
+- Martins Lourenço B
+- de Castro Magalhães F
+- Cunha Oliveira V
+year: 2026
+venue: Eur Spine J 35(11):6863-6876
+doi: 10.1007/s00586-026-09901-5
+pmid: '42113237'
+url: https://pubmed.ncbi.nlm.nih.gov/42113237/
+design: meta-analysis
+population: Adults with chronic non-specific LBP in RCTs of strength exercise vs minimal intervention (no trials of acute LBP or specific conditions)
+sample:
+  studies: 8
+  participants: null
+read_level: abstract
+licence:
+  spdx: CC-BY-4.0 (Springer open access; not checked)
+  reuse: summarise
+findings:
+- claim: Against minimal intervention, strength exercise for the back extensors at over 60% 1RM, even once a week, reduced pain and disability by clinically important amounts, on low to very low certainty
+    evidence.
+  effect: 'Lumbar extension: pain MD -19.6 (95% CI -25.4 to -13.7), disability -12.5 (-14.9 to -10.1); >60% 1RM: pain -19.3 (-27.0 to -11.6); once a week: pain -19.3 (-27.0 to -11.6); 0-100'
+  grade: speculative
+  certainty: low
+  caveats: Authors rate low to very low. Five trials in the meta-analysis; dose subgroups overlap (the same trials sit in 'high intensity' and 'once a week'), so the dose effects are not separable. Against
+    minimal intervention, not against other exercise.
+topics:
+- low-back-pain/exercise
+cited_in:
+- research/theses/spinal-rehab/notes/treatment.md
+limitations: []
+checked:
+  date: '2026-12-10'
+  by: research run R4S
+  notes: Abstract read from PubMed 42113237.

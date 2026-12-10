@@ -1,0 +1,47 @@
+id: gianola-2022-acute-lbp-nma
+title: 'Effectiveness of treatments for acute and subacute mechanical non-specific low back pain: a systematic review with network meta-analysis'
+authors:
+- Gianola S
+- Bargeri S
+- Del Castillo G
+- Corbetta D
+- Turolla A
+- Andreano A
+- Moja L
+- Castellini G
+year: 2022
+venue: Br J Sports Med 56(1):41-50
+doi: 10.1136/bjsports-2020-103596
+pmid: '33849907'
+url: https://pubmed.ncbi.nlm.nih.gov/33849907/
+design: meta-analysis
+population: Adults with acute (under 6 weeks) or subacute (6-12 weeks) non-specific LBP in RCTs of pharmacological and non-pharmacological treatments; search to October 2020
+sample:
+  studies: 46
+  participants: 8765
+read_level: full-text
+licence:
+  spdx: CC-BY-4.0
+  reuse: copy
+findings:
+- claim: In acute and subacute LBP, exercise, heat wrap, manual therapy, opioids and NSAIDs reduced pain more than inert treatment at about one week; the effects were short-term and uncertain.
+  effect: 'Pain at 1 week vs inert, SMD: exercise -1.40 (95% CI -2.41 to -0.40), heat wrap -1.38 (-2.60 to -0.17), opioids -0.86 (-1.62 to -0.10), manual therapy -0.72 (-1.40 to -0.04), NSAIDs -0.53 (-0.97
+    to -0.09)'
+  grade: promising
+  caveats: Authors' CINeMA certainty varied by contrast (per-contrast ratings in the supplement, not read); risk of bias low in only 9 of 46 trials; wide CIs. Immediate term only; at one month manual therapy
+    ranked first.
+- claim: Mild to moderate adverse events were common with opioids, NSAIDs and steroids; none were reported for exercise, education, manual therapy or acupuncture.
+  effect: Mild-moderate events in opioid arms 65.7%, NSAIDs 54.3%, steroids 46.9%; heat wrap arms reported mild events
+  grade: promising
+  caveats: 26 of 46 trials reported adverse events; absence of reports is not evidence of no harm.
+limitations:
+- Heat wrap evidence comes from 5 trials, several funded by the wrap's manufacturer (not stated in the review; see french-2006-cochrane-heat).
+topics:
+- low-back-pain/exercise
+- low-back-pain/passive-therapy
+cited_in:
+- research/theses/spinal-rehab/notes/treatment.md
+checked:
+  date: '2026-12-10'
+  by: research run R4S
+  notes: 'Full text read from PMC (PMC8685632, CC BY): abstract, results, adverse-events table and discussion.'

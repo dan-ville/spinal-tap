@@ -1,0 +1,42 @@
+id: verville-2023-who-exercise-review
+title: 'Systematic Review to Inform a World Health Organization (WHO) Clinical Practice Guideline: Benefits and Harms of Structured Exercise Programs for Chronic Primary Low Back Pain in Adults'
+authors:
+- Verville L
+- Ogilvie R
+- Hincapié CA
+- Southerst D
+- Yu H
+- Bussières A
+- Gross DP
+- Pereira P
+- Cancelliere C
+year: 2023
+venue: J Occup Rehabil 33(4):636-650
+doi: 10.1007/s10926-023-10124-4
+pmid: '37991647'
+url: https://pubmed.ncbi.nlm.nih.gov/37991647/
+design: systematic-review
+population: Adults and older adults with chronic primary LBP in RCTs at low or unclear risk of bias comparing structured exercise with sham, usual care or no intervention; search to May 2022
+sample:
+  studies: 13
+  participants: null
+read_level: abstract
+licence:
+  spdx: CC-BY-4.0
+  reuse: copy
+findings:
+- claim: Structured exercise probably reduces pain and functional limitation compared with no intervention, by a small amount.
+  effect: Pain SMD -0.33 (95% CI -0.58 to -0.08), function SMD -0.31 (-0.57 to -0.05); 8 RCTs each; moderate certainty
+  grade: established
+  certainty: moderate
+  caveats: Review's own GRADE, restricted to low or unclear risk-of-bias trials. SMD about 0.3 is small; individual exercise types were mostly very low certainty.
+limitations:
+- The WHO guideline later widened this synthesis to all 68 eligible trials and rated the recommendation low certainty (who-2023-clbp).
+topics:
+- low-back-pain/exercise
+cited_in:
+- research/theses/spinal-rehab/notes/treatment.md
+checked:
+  date: '2026-12-10'
+  by: research run R4S
+  notes: Abstract read from PubMed 37991647. Full text is open (PMC10684665, CC BY) and was retrieved but not read in R4S.

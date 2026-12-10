@@ -1,0 +1,49 @@
+id: belavy-2026-time-course-nma
+title: 'Conservative treatments for chronic non-specific low back pain: time course network meta-analysis'
+authors:
+- Belavý DL
+- Saueressig T
+- Arora NK
+- Balasundaram AP
+- Chen X
+- Diwan AD
+- Ford JJ
+- Hahne AJ
+year: 2026
+venue: BMJ Med 5(1):e001908
+doi: 10.1136/bmjmed-2025-001908
+pmid: '42404251'
+url: https://pubmed.ncbi.nlm.nih.gov/42404251/
+design: meta-analysis
+population: Adults with chronic non-specific (510 trials) or radicular (41 trials) LBP in RCTs of conservative treatments; search to July 2020
+sample:
+  studies: 551
+  participants: 71126
+read_level: full-text
+licence:
+  spdx: CC-BY-NC-4.0
+  reuse: summarise
+findings:
+- claim: Exercise, manual treatment, massage, acupuncture, electrotherapy and multidisciplinary care reduce back pain by a clinically relevant amount in the short term, but no treatment does so in the long
+    term.
+  effect: 'Short-term back pain vs true control (0-100, MID 8.5): exercise MD -15.59 (95% CrI -17.51 to -10.05), manual -19.48, massage -25.61, acupuncture -20.91; long term none exceeded the MID; GRADE
+    low (1.4%) to very low (98.6%)'
+  grade: speculative
+  certainty: very-low
+  caveats: Authors' GRADE. Their MID is 0.5 SD (8.5 points pain, 5.2 disability), much smaller than this protocol's 15 and 10. Massage, exercise and multidisciplinary care lost relevance when trials under
+    20 people were excluded.
+- claim: Treatment effects in radicular chronic LBP did not appear to differ from non-specific chronic LBP, but the radicular evidence is thin.
+  effect: 'Network meta-regression, short term: no difference, very wide credible intervals; 41 radicular trials'
+  grade: speculative
+  caveats: Absence of a detected difference with wide intervals; indirect.
+limitations:
+- Search ends July 2020; rankings unstable in threshold analyses. Three authors overlap with arora-2026-exercise-dose-nma and owen-2020-bjsm-nma.
+topics:
+- low-back-pain/exercise
+- low-back-pain/passive-therapy
+cited_in:
+- research/theses/spinal-rehab/notes/treatment.md
+checked:
+  date: '2026-12-10'
+  by: research run R4S
+  notes: 'Full text read from PMC (PMC13331119, CC BY-NC): methods (MID), results for back pain, subgroup and sensitivity analyses.'

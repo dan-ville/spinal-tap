@@ -1,28 +1,66 @@
 id: jospt-2021-lbp-cpg
-title: "Interventions for the Management of Acute and Chronic Low Back Pain: Revision 2021"
-authors: [George SZ, Fritz JM, Silfies SP, Schneider MJ, Beneciuk JM, Lentz TA, Gilliam JR, Hendren S, Norman KS]
+title: 'Interventions for the Management of Acute and Chronic Low Back Pain: Revision 2021'
+authors:
+- George SZ
+- Fritz JM
+- Silfies SP
+- Schneider MJ
+- Beneciuk JM
+- Lentz TA
+- Gilliam JR
+- Hendren S
+- Norman KS
 year: 2021
-venue: "J Orthop Sports Phys Ther 51(11):CPG1-CPG60"
-doi: "10.2519/jospt.2021.0304"
-pmid: "34719942"
+venue: J Orthop Sports Phys Ther 51(11):CPG1-CPG60
+doi: 10.2519/jospt.2021.0304
+pmid: '34719942'
 url: https://pubmed.ncbi.nlm.nih.gov/34719942/
 design: guideline
-population: "Adults with acute, subacute or chronic low back pain treated by physical therapists or in care settings that include them"
-sample: {studies: null, participants: null}
-read_level: abstract
-licence: {spdx: "publisher: free author manuscript in PMC (PMC10508241), no open licence", reuse: summarise}
+population: Adults with acute, subacute or chronic low back pain treated by physical therapists or in care settings that include them
+sample:
+  studies: null
+  participants: null
+read_level: full-text
+licence:
+  spdx: 'publisher: free author manuscript in PMC (PMC10508241), no open licence'
+  reuse: summarise
 findings:
-  - claim: "The 2021 revision of the US physical therapy (AOPT/APTA) guideline makes recommendations on non-pharmacological treatments for acute and chronic low back pain, updating the 2012 guideline from new evidence."
-    effect: "Scope only in the abstract; recommendation grades are in the full text"
-    grade: convention
-    caveats: "Spinal Tap's evidence card says trunk strengthening and endurance exercise carries a Grade A recommendation for chronic LBP. That grade was not re-read in this run and is checked when the card is mapped (step E2)."
-  - claim: "For chronic low back pain, clinicians should use exercise training that targets trunk muscle strengthening and endurance (Grade A recommendation)."
-    effect: "Grade A recommendation, as stated in Spinal Tap's card; guideline text not re-read"
-    grade: promising
-    caveats: "Grades reflect the consistency and quality of trials, not the size of effect; between-exercise-mode differences in trials are generally small. Recommendations are for the physical therapy setting and do not define dose or specific exercises."
+- claim: 'The 2021 revision of the US physical therapy (AOPT/APTA) guideline recommends non-drug treatments for acute and chronic LBP from RCTs with PEDro scores of 6 or more and systematic reviews searched
+    to June 2020; it grades recommendations A (''should''), B (''may''), C (''can'') and D (''should not'': conflicting or no evidence of benefit).'
+  effect: Grade definitions, Table 2; no meta-analysis
+  grade: convention
+  caveats: A description of the guideline's method. Grades are the panel's strength-of-evidence scheme (counts of level I and II studies), not GRADE certainty, and do not reflect effect size.
+- claim: For chronic LBP, physical therapists should use exercise training, including trunk muscle strengthening and endurance, multimodal, specific trunk muscle activation, aerobic, aquatic and general
+    exercise (grade A); no form of exercise has been shown superior to another.
+  effect: Grade A recommendation; the panel notes no clear evidence of the superiority of one exercise type and highly variable dose
+  grade: promising
+  caveats: Read in full. Grade A is strength of evidence for benefit, not GRADE certainty; consistent with hayden-2021-cochrane (moderate certainty, exercise vs no exercise), but the guideline's 'strengthening
+    and endurance' sits in a list of six equal options, so it does not single out trunk endurance work. Most included RCTs were level II, small and short-term (panel's own words).
+- claim: Physical therapists should use thrust or non-thrust joint mobilisation for acute and for chronic LBP (grade A), may use massage or soft tissue mobilisation with other treatment for short-term relief
+    (grade B), and should not use mechanical traction for chronic LBP with leg pain (grade D).
+  effect: Grades A, B and D, summary of recommendations
+  grade: promising
+  caveats: Grade A for manipulation contrasts with de-zoete-2026-cochrane-smt (low to very low certainty, little or no difference in pain vs other treatments). Recommendation strength, not certainty.
+- claim: Pain neuroscience education should be delivered alongside other physical therapy such as exercise, and active treatments (yoga, stretching, Pilates, strength training) should be used instead of
+    stand-alone education for chronic LBP (grade A).
+  effect: Grade A recommendations, education section
+  grade: promising
+  caveats: Recommendation strength, not certainty; chapter 3 (ho-2022-psychological-interventions-nma) has the graded evidence for education with exercise.
 limitations:
-  - "Written for physical therapists in the United States; recommendation grades are the panel's, from its own strength-of-evidence scheme, not GRADE certainty."
-  - "Only the abstract was read in this run; the full text (PMC10508241) was not retrievable."
-topics: [low-back-pain/guidelines]
-cited_in: [apps/spinal-tap/src/content/articles/pathology/when-imaging-is-warranted.mdx, apps/spinal-tap/src/content/articles/rehab/exercise-modes-compared.mdx, apps/spinal-tap/src/content/articles/rehab/passive-therapies.mdx, apps/spinal-tap/src/content/articles/rehab/what-the-guidelines-say.mdx, research/theses/spinal-rehab/protocol.md]
-checked: {date: 2026-12-07, by: "research runs E1 and E2", notes: "Migrated from Spinal Tap sources.yml. Metadata and abstract from PubMed 34719942. Europe PMC full text request failed (HTTP 500). E2: evidence card jospt-2021-lbp-cpg maps to finding 1; card certainty 'high' was Spinal Tap's reading of the guideline's Grade A recommendation, which is a strength of recommendation, not a GRADE certainty, so no certainty is recorded. The card's claim is a new finding graded 'promising' until the guideline text is read."}
+- Written for physical therapists in the United States; search to June 2020; recommendation grades are the panel's strength-of-evidence scheme, not GRADE certainty.
+- Only RCTs with PEDro 6 or more were included, so the evidence base is narrower than the Cochrane reviews'.
+topics:
+- low-back-pain/guidelines
+cited_in:
+- apps/spinal-tap/src/content/articles/pathology/when-imaging-is-warranted.mdx
+- apps/spinal-tap/src/content/articles/rehab/exercise-modes-compared.mdx
+- apps/spinal-tap/src/content/articles/rehab/passive-therapies.mdx
+- apps/spinal-tap/src/content/articles/rehab/what-the-guidelines-say.mdx
+- research/theses/spinal-rehab/notes/treatment.md
+- research/theses/spinal-rehab/protocol.md
+checked:
+  date: '2026-12-10'
+  by: research run R4S
+  notes: 'Migrated from Spinal Tap sources.yml (E1, E2: abstract only). R4S: full text read from the PMC author manuscript (efetch, PMC10508241): summary of recommendations, methods, Table 2 grade definitions,
+    exercise and education sections. Spinal Tap''s card said trunk strengthening and endurance carries grade A: confirmed, as one of six listed exercise types. Findings rewritten; the card''s ''high'' certainty
+    is a strength of recommendation, so no certainty is recorded.'

@@ -1,0 +1,49 @@
+id: rizzo-2025-cochrane-overview
+title: 'Non-pharmacological and non-surgical treatments for low back pain in adults: an overview of Cochrane reviews'
+authors:
+- Rizzo RR
+- Cashin AG
+- Wand BM
+- Ferraro MC
+- Sharma S
+- Lee H
+- O'Hagan E
+- Maher CG
+year: 2025
+venue: Cochrane Database Syst Rev 3(3):CD014691
+doi: 10.1002/14651858.CD014691.pub2
+pmid: '40139265'
+url: https://pubmed.ncbi.nlm.nih.gov/40139265/
+design: umbrella-review
+population: Adults with acute, subacute or chronic LBP in 31 Cochrane reviews (644 trials, 97,183 people) of non-drug, non-surgical treatments; placebo or sham as primary comparator; search to April 2023
+sample:
+  studies: 31
+  participants: 97183
+read_level: abstract
+licence:
+  spdx: 'Cochrane: abstract free, full text all rights reserved (PMC11945228)'
+  reuse: summarise
+findings:
+- claim: 'Against placebo or sham, few non-drug treatments for LBP have moderate-certainty evidence of benefit: spinal manipulation probably makes no difference to function in acute LBP, and traction probably
+    no difference to pain in chronic LBP.'
+  effect: 'Acute: manipulation vs placebo, function SMD -0.08 (95% CI -0.37 to 0.21), moderate. Chronic: traction vs sham, pain MD -4 (-17.7 to 9.7), moderate; acupuncture vs sham, function SMD -0.38 (-0.69
+    to -0.07), moderate'
+  grade: established
+  certainty: moderate
+  caveats: Overview authors' GRADE for these contrasts. Most other placebo-controlled contrasts were low or very low certainty or absent; safety was rarely reported.
+- claim: In acute LBP, advice to stay active probably reduces pain and improves function a little compared with advice to rest.
+  effect: Pain SMD -0.22 (95% CI -0.41 to -0.02), function SMD -0.29 (-0.49 to -0.09); 2 trials, about 400 people; moderate
+  grade: established
+  certainty: moderate
+  caveats: Small effects; two trials.
+limitations:
+- Overview of Cochrane reviews only; reviews older than their trials (several pre-2015) carry their age.
+topics:
+- low-back-pain/passive-therapy
+- low-back-pain/exercise
+cited_in:
+- research/theses/spinal-rehab/notes/treatment.md
+checked:
+  date: '2026-12-10'
+  by: research run R4S
+  notes: Abstract read from PubMed 40139265; PMC copy has the abstract only (efetch returned no body).

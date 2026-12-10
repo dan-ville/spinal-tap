@@ -1,0 +1,40 @@
+id: trybulski-2025-ilex-meta
+title: 'Impact of isolated lumbar extension strength training on reducing nonspecific low back pain, disability, and improving function: a systematic review and meta-analysis'
+authors:
+- Trybulski R
+- Michał W
+- Małgorzata S
+- Bogdański B
+- Bichowska-Pawęska M
+- Ryszkiel I
+- Gepfert M
+- Clemente FM
+year: 2025
+venue: Sci Rep 15(1):6426
+doi: 10.1038/s41598-025-90699-5
+pmid: '39984628'
+url: https://pubmed.ncbi.nlm.nih.gov/39984628/
+design: meta-analysis
+population: Adults with chronic LBP in RCTs of isolated lumbar extension (ILEX) resistance training vs true or active control; search to October 2024
+sample:
+  studies: 8
+  participants: 381
+read_level: abstract
+licence:
+  spdx: CC-BY-NC-ND-4.0
+  reuse: link
+findings:
+- claim: Isolated lumbar extension training reduced pain against true control, but not clearly disability or isometric strength; certainty very low.
+  effect: Pain g -0.633 (P = 0.004); disability g -0.292 (P = 0.190); isometric strength g 0.967 (P = 0.150); GRADE very low
+  grade: speculative
+  certainty: very-low
+  caveats: Authors' GRADE; eight small trials.
+topics:
+- low-back-pain/exercise
+cited_in:
+- research/theses/spinal-rehab/notes/treatment.md
+limitations: []
+checked:
+  date: '2026-12-10'
+  by: research run R4S
+  notes: Abstract read from PubMed 39984628. Open full text (PMC11845604) retrieved, not read.

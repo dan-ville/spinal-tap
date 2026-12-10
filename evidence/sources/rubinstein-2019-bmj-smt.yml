@@ -1,0 +1,39 @@
+id: rubinstein-2019-bmj-smt
+title: 'Benefits and harms of spinal manipulative therapy for the treatment of chronic low back pain: systematic review and meta-analysis of randomised controlled trials'
+authors:
+- Rubinstein SM
+- de Zoete A
+- van Middelkoop M
+- Assendelft WJJ
+- de Boer MR
+- van Tulder MW
+year: 2019
+venue: BMJ 364:l689
+doi: 10.1136/bmj.l689
+pmid: '30867144'
+url: https://pubmed.ncbi.nlm.nih.gov/30867144/
+design: meta-analysis
+population: Adults (mean 35-60 y) with chronic LBP in RCTs of spinal manipulation
+sample:
+  studies: 47
+  participants: 9211
+read_level: abstract
+licence:
+  spdx: CC-BY-NC-4.0
+  reuse: summarise
+findings:
+- claim: Spinal manipulation gives similar short-term pain relief to other recommended therapies and a small, clinically relevant improvement in function.
+  effect: 'Vs recommended therapies: pain MD -3.17 (95% CI -7.85 to 1.51), function SMD -0.25 (-0.41 to -0.09); moderate quality'
+  grade: established
+  certainty: moderate
+  caveats: Authors' GRADE. Superseded in scope by de-zoete-2026-cochrane-smt (same team), which rates similar contrasts low.
+limitations:
+- Two authors practise as chiropractors (declared).
+topics:
+- low-back-pain/passive-therapy
+cited_in:
+- research/theses/spinal-rehab/notes/treatment.md
+checked:
+  date: '2026-12-10'
+  by: research run R4S
+  notes: Abstract read from PubMed 30867144 (open full text PMC6396088 retrieved, not read).
