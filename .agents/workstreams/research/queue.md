@@ -72,7 +72,7 @@ a step is done only when `main`'s copy of this table says `done`.
 | R2W | Chapter 2 writing. | #11 | R2V | ci | done |
 | R3S | Chapter 3 (pain, beliefs, education; Q5-Q7): search and notes. | #11 | R1 | ci | done |
 | R3V | Chapter 3 verification. | #11 | R3S | ci | done |
-| R3W | Chapter 3 writing. | #11 | R3V | ci | todo |
+| R3W | Chapter 3 writing. | #11 | R3V | ci | done |
 | R4S | Chapter 4 (exercise and other treatments; Q8-Q11): search and notes, reading the NG59 evidence reviews, the WHO and JOSPT texts and the 2026 Cochrane manipulation update. | #11 | R1 | ci | todo |
 | R4V | Chapter 4 verification. | #11 | R4S | ci | todo |
 | R4W | Chapter 4 writing. | #11 | R4V | ci | todo |
@@ -115,10 +115,15 @@ Runs add one line here in their PR: date, step, PR, result.
 - 2026-12-10, R2W, PR on `claude/research-R2W`: `research/theses/spinal-rehab/chapters/02-triage-and-natural-history.md` written from the R2S notes and R2V report (19 key claims: 2 established, 12 promising, 4 speculative, 1 convention; 42 records, 9 read in full). The plan's red-flag list mixes strong flags with a weak one (night pain), lists a nerve-root sign (below the knee) as a red flag and omits history of cancer; Spinal Tap text that changes is in section 2.6 for RC. Protocol section 3 names the moderate LR band (change log).
 - 2026-12-10, R3S, PR on `claude/research-R3S`: chapter 3 search logged (11 searches, 266 titles screened, 29 abstracts, 3 full texts: Ho 2022, Thiveos 2024, Smith 2017) in `research/theses/spinal-rehab/notes/pain-and-education.md`; 24 new records (PNE, CFT, graded activity and exposure, painful vs pain-free exercise). PNE added to exercise improves function and pain at the end of treatment (Ho 2022, moderate) but fades by 6-12 months; CFT probably beats usual care and other physiotherapy on disability at 6-12 months (Thiveos 2024, moderate; written by CFT's developers), size around the MID; no LBP trial compares pain-contingent with time-contingent progression, and painful vs pain-free exercise shows no clear difference (Tran 2025, very low to low). Spinal Tap's CFT article overstates RESTORE's certainty.
 - 2026-12-10, R3V, PR on `claude/research-R3V`: 11 load-bearing claims checked (`research/theses/spinal-rehab/verification/pain-and-education.md`); Tran 2025, Devonshire 2023, RESTORE and Hrkać 2022 now read in full, Ho 2022, Thiveos 2024 and Smith 2017 re-checked. None refuted. Corrected: one LBP trial does compare time-contingent with pain-contingent progression (Hrkać 2022; graded activity slightly better at 3-6 months, confounded, speculative). CFT certainty is moderate only in the developers' review; an independent review (Marelli 2025) rates it low to very low, so CFT vs active treatment is `promising`, vs usual care `established`. Tran 2025 pain regraded to promising. 4 new records; Wood 2019 unchecked.
+- 2026-12-10, R3W, PR on `claude/research-R3W`: `research/theses/spinal-rehab/chapters/03-pain-and-education.md` written from the R3S notes and R3V report (21 key claims: 6 established, 8 promising, 4 speculative, 3 convention; 31 records, 7 read in full). Pain education with exercise probably helps function and fear short term, may fade by a year; CFT probably beats usual care, may beat active care a little (certainty moderate only in its developers' review); allowing pain may make no difference; the plan's verdict rule and pain-free gate are `convention`. Spinal Tap text that changes is in section 3.5 for RC.
 
 ## Notes for later steps
 
-- **For R3W (from R3V):** use the R3V report's grades and wording ("For R3W" list). Shin 2023 (PNE carryover, PubMed 37512079) was kept in the re-screen but not recorded.
+- **For RC (from R3W):** chapter 3 section 3.5 lists the Spinal Tap text it changes (CFT, pain-vs-damage,
+  sensitization, graded-exposure articles).
+- **For R1W (from R3W):** chapter 3 grades CFT vs active treatment `promising` by applying METHODS.md
+  Proposal A to Thiveos 2024's lenient risk-of-bias rule; the methods chapter should say how
+  developer-authored reviews were handled.
 - **For all search steps (from R3V):** UNSW repository copies (`hdl.handle.net/1959.4/...`) download through the DSpace API: `unsworks.unsw.edu.au/server/api/pid/find?id=hdl:1959.4/<handle>`, then `/server/api/core/items/<uuid>/bundles?embed=bitstreams`; files are often Word documents (convert with pandoc).
 - **For R7S (from R3V):** Hrkać 2022 (`hrkac-2022-graded-activity-vs-set`) is the nearest test of time- vs pain-contingent progression; Tran 2025 lists how trials set pain ceilings and settling times.
 - **For RC (from R3V):** `rehab/cognitive-functional-therapy` also says clinicians were "trained for over a hundred hours" (the trial reports 80 hours of workshops plus mentoring).
