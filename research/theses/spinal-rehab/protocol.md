@@ -242,8 +242,11 @@ rules say. The evidence audit runs before the synthesis, as METHODS.md step 7 re
 | R7W | Chapter 7 writing | R7V | ci |
 | R1W | Chapter 1 (introduction, methods, AI-use statement, reporting checklist) and the round's README | R2W, R3W, R4W, R5W, R6W, R7W | ci |
 | RA | Evidence audit: `check`, `doi-audit`, corrections read or listed, read levels counted | R1W | ci |
-| RS | Chapter 8 synthesis: the plan rule by rule (section 8) | RA | owner |
-| RC | List of Spinal Tap plan rules, gates, articles and cards whose claims change, with the text that changes; open an issue for the article updates (a separate follow-up, #11) | RS | ci |
+
+After the queue (owner's decision, 2026-12-10): the chapter 8 synthesis (section 8) and the list of Spinal Tap
+plan rules, gates, articles and cards whose claims change are not scheduled steps. They are done after the
+research, in sessions with the owner, once the owner has approved a plan for the synthesis (see
+[`../../../.agents/workstreams/training-program/checkpoint.md`](../../../.agents/workstreams/training-program/checkpoint.md)).
 
 ## 11. AI use
 
@@ -255,7 +258,7 @@ rules say. The evidence audit runs before the synthesis, as METHODS.md step 7 re
 - **Human checks:** the owner approves this protocol, approves the synthesis (gate `owner`), and reviews
   any merged step at will. Gate-`ci` steps merge on green checks without a human reading them; the
   AI-use statement in chapter 1 says so, and says which steps nobody checked.
-- **Owner's decision (2026-12-10):** RAISE says LLMs should not yet synthesise findings across studies [@thomas-2026-raise] (see [`../../method/m3-full-texts.md`](../../method/m3-full-texts.md)). The owner chose to have the AI do the chapter 8 synthesis, because it is what the owner's program is built from, and to approve a plan for how the synthesis and the program will be made before RS starts (step RP, gate `owner`). The AI-use statement in chapter 1 records the departure from RAISE and the safeguards that plan sets. The owner still approves the synthesis itself (gate `owner` on RS).
+- **Owner's decision (2026-12-10):** RAISE says LLMs should not yet synthesise findings across studies [@thomas-2026-raise] (see [`../../method/m3-full-texts.md`](../../method/m3-full-texts.md)). The owner chose to have the AI do the chapter 8 synthesis, because it is what the owner's program is built from. It runs after the research, in a session with the owner, once the owner has approved a plan for how the synthesis and the program will be made; the owner then approves the synthesis itself. The AI-use statement in chapter 1 records the departure from RAISE.
 
 ## Change log
 
@@ -265,4 +268,4 @@ Changes after the protocol was approved. Never edit the sections above without a
 |---|---|---|---|
 | 2026-12-10 | 3 | Diagnostic accuracy thresholds now cite their source, Jaeschke 1994 | The protocol asked the chapter 2 search step (R2S) to record one; thresholds unchanged |
 | 2026-12-10 | 3 | Diagnostic accuracy row names the moderate band (LR+ 5 to 10, LR- 0.1 to 0.2) | R2V found the protocol skipped it while several chapter 2 flags fall in it; the band is Jaeschke's, so nothing else changes (step R2W) |
-| 2026-12-10 | 11 | The open decision on who does the synthesis is settled: the AI does it, after the owner approves a synthesis and program plan (new step RP) | Owner's decision |
+| 2026-12-10 | 10, 11 | The synthesis (RS) and the change list (RC) leave the scheduled queue; they run after the research, in sessions with the owner. The AI does the synthesis once the owner approves a plan for it | Owner's decision |

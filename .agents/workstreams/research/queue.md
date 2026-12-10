@@ -79,7 +79,6 @@ a step is done only when `main`'s copy of this table says `done`.
 | R5S | Chapter 5 (trunk endurance testing; Q12-Q14): search and notes. | #11 | R1 | ci | done |
 | R5V | Chapter 5 verification. | #11 | R5S | ci | done |
 | R5W | Chapter 5 writing. | #11 | R5V | ci | done |
-| RP | Write `research/theses/spinal-rehab/synthesis-plan.md`, the plan the owner approves before RS: how RS will make each keep / convention / change / remove call (each plan rule mapped to its protocol questions and chapters, the grade a rule needs to drive a program choice, how the back's rules and the strength thesis's dose are weighed when they conflict); the safeguards for an AI-made synthesis (traceability of every call to chapter sections and records, an independent check, the AI-use statement); and how the owner's program is then built from RS and `research/theses/strength-and-mobility/chapters/12-synthesis.md` after P1 (what becomes phases, sessions, exercises, dose, progression, gates and ladders; how openGym data is read but never committed; what the owner sees and approves before anything is saved); and the program build's first step, a live grilling session in which an AI agent interviews the owner before the program is designed (the topics and questions, how hard to press on vague or inconsistent answers, how each answer feeds the program, and where the answers are kept: in the owner's private program page, never in this repository). The interview is part of the program build after P1, not a step in this table. Keep the owner's decisions in `.agents/workstreams/training-program/checkpoint.md`. Write for the owner, in plain words, and end with the questions the owner must answer, each with options and a recommendation. Add any follow-on steps the plan proposes (an independent check of RS, for example) to this table in the same PR. | #11 | R1 | owner | todo |
 | R6S | Chapter 6 (spinal loading and tissue adaptation; Q15-Q19): search and notes. | #11 | R1 | ci | todo |
 | R6V | Chapter 6 verification. | #11 | R6S | ci | todo |
 | R6W | Chapter 6 writing. | #11 | R6V | ci | todo |
@@ -88,9 +87,7 @@ a step is done only when `main`'s copy of this table says `done`.
 | R7W | Chapter 7 writing. | #11 | R7V | ci | todo |
 | R1W | Chapter 1 (introduction, methods, AI-use statement, reporting checklist) and the round's README. | #11 | R2W, R3W, R4W, R5W, R6W, R7W | ci | todo |
 | RA | Spinal rehab evidence audit (METHODS.md step 7): `check`, `doi-audit`, corrections read or listed, read levels counted. | #11 | R1W | ci | todo |
-| RS | Chapter 8 synthesis: every plan rule and gate marked keep, keep as convention, change or remove, with its grade (protocol section 8), following the owner-approved `synthesis-plan.md`. The owner decided on 2026-12-10 that the AI does the synthesis (protocol section 11). | #11 | RA, RP | owner | todo |
-| RC | List the Spinal Tap plan rules, gates, articles and cards whose claims change, with the text that changes; open an issue for the article updates. | #11 | RS | ci | todo |
-| P1 | When every other step is done: set this to `done` in a PR (gate `ci`), turn this scheduled task off, and report that the research is ready. The owner's program is then rebuilt with the owner in a normal session, not by this task. | | all others | ci | todo |
+| P1 | When every other step is done: set this to `done` in a PR (gate `ci`), turn this scheduled task off, and report that the research is ready. This task does research only: the synthesis plan, the chapter 8 synthesis, the list of Spinal Tap changes, the owner's interview and the program are done afterwards in sessions with the owner (see `.agents/workstreams/training-program/checkpoint.md`), not by this task. | | all others | ci | todo |
 
 ## Log
 
@@ -126,7 +123,7 @@ Runs add one line here in their PR: date, step, PR, result.
 
 ## Notes for later steps
 
-- **Owner decision (2026-12-10), for RP, RS and R1W:** the AI does the chapter 8 synthesis, because its result is what the owner's program is built from. RS does not start until the owner has approved a plan for how the synthesis and the program will be made (step RP, merged by the owner). Chapter 1's AI-use statement records this as a departure from RAISE [@thomas-2026-raise] and names the safeguards RP sets.
+- **Owner decision (2026-12-10), for R1W:** this queue does the research only. The chapter 8 synthesis (by the AI, after the owner approves a plan for it) and the Spinal Tap change list are done after P1, in sessions with the owner. Notes below marked "For RS" or "For RC" are for those sessions. Chapter 1's AI-use statement says the synthesis is AI-made, a departure from RAISE [@thomas-2026-raise], and that the owner approves it.
 
 - **For RC (from R5W):** chapter 5 section 5.6 lists the Spinal Tap text it changes (`gates.yml` endurance
   gates, `rehab/return-to-sport-gates`, `rehab/mcgill-approach-and-critics`, and the articles that call the

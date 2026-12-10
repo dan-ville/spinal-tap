@@ -157,14 +157,31 @@ Saturday change to "Upper Body 45" (`mrmx9ol6dpi7wu`) needs `update_routine`. Ex
 
 ## Next steps (once the research queue is finished)
 
-0. **Interview first (owner's decision, 2026-12-10).** The program is designed only after the live grilling
-   session, in which an AI agent interviews the owner. It is the first step of this workstream, run with the
-   owner present, using the approved `research/theses/spinal-rehab/synthesis-plan.md` and the
-   chapter 8 synthesis. The answers live in the private program page, not in this repository. Anything below
-   that the interview or the synthesis changes is out of date.
-1. Re-run the Lower B dry run with the back squat, show the previews, and save the routines only after
-   the owner agrees, ideally before the first load-finding session on Wed Dec 9.
-2. Update the page if the answers change the plan, for example a radicular history or a different
-   equipment set.
-3. On Sun Jan 17, run the block review: read the verdicts, retest the McGill holds, check the gates,
-   and write block 2.
+The scheduled task does research only and stops at the queue's last step (P1). Everything below is done
+afterwards, in sessions with the owner, in this order (owner's decisions, 2026-12-10):
+
+1. **The plan.** Write `research/theses/spinal-rehab/synthesis-plan.md` for the owner to approve before the
+   synthesis starts. In plain words, it says:
+   - how the synthesis will make each keep / convention / change / remove call: each Spinal Tap plan rule
+     mapped to its protocol questions and chapters, the grade a rule needs to drive a program choice, and how
+     the back's rules and the strength thesis's dose are weighed when they conflict;
+   - the safeguards for an AI-made synthesis: every call traced to chapter sections and records, an
+     independent check, and the AI-use statement;
+   - the interview: topics and questions, how hard to press on vague or inconsistent answers, how each answer
+     feeds the program, and where the answers are kept;
+   - how the program is built from the synthesis, the interview and
+     `research/theses/strength-and-mobility/chapters/12-synthesis.md`: what becomes phases, sessions,
+     exercises, dose, progression, gates and ladders; how openGym data is read but never committed; and what
+     the owner sees and approves before anything is saved;
+   - the questions the owner must answer, each with options and a recommendation.
+2. **The synthesis.** The AI writes the spinal round's chapter 8 by the approved plan (protocol section 8);
+   the owner approves it. Then list the Spinal Tap plan rules, gates, articles and cards whose claims change
+   and open an issue for the article updates (the research queue's notes marked "For RS" and "For RC").
+3. **The interview.** A live grilling session: an AI agent interviews the owner, one question at a time,
+   pressing on vague or inconsistent answers, and ends with a summary the owner confirms. The answers go to
+   the private program page, never to this repository.
+4. **The program.** Design it from the synthesis, the interview and the strength thesis; show the page and
+   the `create_routine` dry runs; save only after the owner agrees. The program described above is out of
+   date until then.
+5. **Block reviews.** At the end of each block, read the verdicts, retest what the program tests, check the
+   gates and write the next block.
