@@ -1,0 +1,39 @@
+id: wood-2019-pne-meta
+title: 'A systematic review and meta-analysis of pain neuroscience education for chronic low back pain: Short-and long-term outcomes of pain and disability'
+authors:
+- Wood L
+- Hendrick PA
+year: 2019
+venue: Eur J Pain 23(2):234-249
+doi: 10.1002/ejp.1314
+pmid: '30178503'
+url: https://pubmed.ncbi.nlm.nih.gov/30178503/
+design: meta-analysis
+population: Adults with chronic LBP in RCTs of pain neuroscience education (PNE) alone or added to physiotherapy
+sample:
+  studies: 8
+  participants: 615
+read_level: abstract
+licence:
+  spdx: CC-BY-NC (accepted manuscript in the Nottingham repository, per OpenAlex)
+  reuse: summarise
+findings:
+- claim: PNE added to physiotherapy improves disability and pain in the short term, but not in the long term.
+  effect: 'PNE plus physiotherapy vs physiotherapy: short-term pain WMD 1.32 (95% CI 1.08 to 1.56) on 0-10, n = 212; RMDQ WMD 3.94 (3.37 to 4.52); authors'' GRADE moderate. No long-term improvement in pain or disability'
+  grade: promising
+  certainty: moderate
+  caveats: Authors rate moderate, but the abstract's CIs are implausibly narrow for 212 people in a few small trials (pain 1.08 to 1.56), which suggests a fixed-effect or analysis error; R3V should check the forest plots before any number is used. Read in abstract only.
+- claim: PNE alone does not clearly reduce short-term pain compared with no PNE.
+  effect: Short-term pain WMD 0.73 (-0.14 to 1.61) on 0-10, n = 428; authors' GRADE low
+  grade: promising
+  certainty: low
+  caveats: Read in abstract only.
+limitations:
+- Few small trials; sign convention in the abstract is positive = favours PNE.
+topics:
+- pain-science/education
+cited_in: [research/theses/spinal-rehab/notes/pain-and-education.md]
+checked:
+  date: '2026-12-10'
+  by: research run R3S
+  notes: Abstract read from PubMed 30178503.

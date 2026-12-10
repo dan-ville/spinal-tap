@@ -70,7 +70,7 @@ a step is done only when `main`'s copy of this table says `done`.
 | R2S | Spinal rehab round, chapter 2 (triage, natural history, imaging; Q1-Q4): search and notes per `research/theses/spinal-rehab/protocol.md` sections 4-6. | #11 | R1 | ci | done |
 | R2V | Chapter 2 verification: check its load-bearing claims against the primary sources, try to refute them, write `verification/triage-and-natural-history.md`. | #11 | R2S | ci | done |
 | R2W | Chapter 2 writing. | #11 | R2V | ci | done |
-| R3S | Chapter 3 (pain, beliefs, education; Q5-Q7): search and notes. | #11 | R1 | ci | todo |
+| R3S | Chapter 3 (pain, beliefs, education; Q5-Q7): search and notes. | #11 | R1 | ci | done |
 | R3V | Chapter 3 verification. | #11 | R3S | ci | todo |
 | R3W | Chapter 3 writing. | #11 | R3V | ci | todo |
 | R4S | Chapter 4 (exercise and other treatments; Q8-Q11): search and notes, reading the NG59 evidence reviews, the WHO and JOSPT texts and the 2026 Cochrane manipulation update. | #11 | R1 | ci | todo |
@@ -113,8 +113,19 @@ Runs add one line here in their PR: date, step, PR, result.
 - 2026-12-10, R2S, PR on `claude/research-R2S`: chapter 2 search logged (13 searches, 448 titles screened, 38 abstracts, 2 full texts) in `research/theses/spinal-rehab/notes/triage-and-natural-history.md`; 32 new records (red flags, natural history, regression, imaging), QUADAS-2 and the LR-threshold source added. Most red flags are poor alone (night pain mostly false positive; CES flags specific, not sensitive); acute LBP improves mostly in 6 weeks (Wallwork 2024, moderate); about 2 in 3 recur within a year; 60-75% of herniations regress, loosely linked to symptoms. Only 2 full texts open; R2V has a list.
 - 2026-12-10, R2V, PR on `claude/research-R2V`: 13 load-bearing claims checked (`research/theses/spinal-rehab/verification/triage-and-natural-history.md`); 8 sources now read in full (Han, Wang, Notarangelo, Yusuf, Shraim, both Brinjikji, Wallwork re-read). None refuted; one corrected (the Notarangelo +LR 10.25 is Premkumar's history of cancer with weight loss, sensitivity 0.025). `brinjikji-2015-degeneration` regraded to established. Re-screen kept 3 of 20 excluded titles; 5 new records (Shaw 2020, Tsiang 2019, Rhon 2026, Wood 2024, Konstantinou 2012). "Below the knee" has no evidence as a red flag (a nerve-root sign). Two unread Dionne 2019 corrigenda found.
 - 2026-12-10, R2W, PR on `claude/research-R2W`: `research/theses/spinal-rehab/chapters/02-triage-and-natural-history.md` written from the R2S notes and R2V report (19 key claims: 2 established, 12 promising, 4 speculative, 1 convention; 42 records, 9 read in full). The plan's red-flag list mixes strong flags with a weak one (night pain), lists a nerve-root sign (below the knee) as a red flag and omits history of cancer; Spinal Tap text that changes is in section 2.6 for RC. Protocol section 3 names the moderate LR band (change log).
+- 2026-12-10, R3S, PR on `claude/research-R3S`: chapter 3 search logged (11 searches, 266 titles screened, 29 abstracts, 3 full texts: Ho 2022, Thiveos 2024, Smith 2017) in `research/theses/spinal-rehab/notes/pain-and-education.md`; 24 new records (PNE, CFT, graded activity and exposure, painful vs pain-free exercise). PNE added to exercise improves function and pain at the end of treatment (Ho 2022, moderate) but fades by 6-12 months; CFT probably beats usual care and other physiotherapy on disability at 6-12 months (Thiveos 2024, moderate; written by CFT's developers), size around the MID; no LBP trial compares pain-contingent with time-contingent progression, and painful vs pain-free exercise shows no clear difference (Tran 2025, very low to low). Spinal Tap's CFT article overstates RESTORE's certainty.
 
 ## Notes for later steps
+
+- **For R4S (from R3S):** Smith 2017's one LBP trial compares high-load lifting (deadlift) with
+  low-load motor control (Aasa 2015, Michaelson 2016 24-month follow-up; no records yet): answers Q9.
+  Rizzo 2025 (Cochrane overview of non-drug LBP treatments, CD014691.pub2, open in PMC) and Niederer
+  2026 (`niederer-2026-tailored-exercise-nma`, exercise NMA) also belong to chapter 4.
+- **For R7S (from R3S):** the plan's next-day verdict resembles Silbernagel's pain-monitoring model
+  (`silbernagel-2007-pain-monitoring`); its pain ceiling and next-morning rule are in the full text
+  (AJSM, closed here). Smith 2017 lists trials that required pain to settle by the next day.
+- **For RC (from R3S):** `rehab/cognitive-functional-therapy` calls RESTORE "high certainty"; the
+  record is `promising` and the pooled CFT evidence is moderate. Details in the R3S notes.
 
 - **For R7S (from R2W):** the red-flags article's "the window ... is measured in hours" for cauda
   equina decompression (cites StatPearls) was outside chapter 2's questions and is unchecked; search

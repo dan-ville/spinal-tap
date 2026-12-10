@@ -1,0 +1,40 @@
+id: leeuw-2008-exposure-vs-graded-activity
+title: 'Exposure in vivo versus operant graded activity in chronic low back pain patients: results of a randomized controlled trial'
+authors:
+- Leeuw M
+- Goossens MEJB
+- van Breukelen GJP
+- de Jong JR
+- Heuts PHTG
+- Smeets RJEM
+- Köke AJA
+- Vlaeyen JWS
+year: 2008
+venue: Pain 138(1):192-207
+doi: 10.1016/j.pain.2007.12.009
+pmid: '18242858'
+url: https://pubmed.ncbi.nlm.nih.gov/18242858/
+design: rct
+population: 85 adults in the Netherlands with disabling chronic non-specific LBP and at least moderate pain-related fear
+sample:
+  studies: null
+  participants: 85
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: In fearful people with chronic LBP, graded exposure to feared movements and operant graded activity improved disability about equally; exposure reduced catastrophising and perceived harmfulness of activities more.
+  effect: No significant difference in functional disability, main complaints, pain or activity at 6 months (disability 'almost significant' favouring exposure); about half of each group improved clinically; effect mediated by catastrophising and perceived harmfulness
+  grade: promising
+  caveats: Single small trial (imprecision); estimates not in the abstract. Read in abstract only.
+limitations:
+- Six-month follow-up.
+topics:
+- low-back-pain/graded-activity
+- pain-science/fear-avoidance
+cited_in: [research/theses/spinal-rehab/notes/pain-and-education.md]
+checked:
+  date: '2026-12-10'
+  by: research run R3S
+  notes: Abstract read from PubMed 18242858.

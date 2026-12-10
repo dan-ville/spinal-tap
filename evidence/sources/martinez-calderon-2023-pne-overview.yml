@@ -1,0 +1,37 @@
+id: martinez-calderon-2023-pne-overview
+title: 'A Call for Improving Research on Pain Neuroscience Education and Chronic Pain: An Overview of Systematic Reviews'
+authors:
+- Martinez-Calderon J
+- Ho EK
+- Ferreira PH
+- Garcia-Muñoz C
+- Villar-Alises O
+- Matias-Soto J
+year: 2023
+venue: J Orthop Sports Phys Ther 53(6):353-368
+doi: 10.2519/jospt.2023.11833
+pmid: '37161889'
+url: https://pubmed.ncbi.nlm.nih.gov/37161889/
+design: umbrella-review
+population: Systematic reviews with meta-analysis of RCTs of PNE, alone or combined, for chronic pain (LBP, spine pain, fibromyalgia and others)
+sample:
+  studies: 8
+  participants: null
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: The meta-analyses of PNE are of critically low methodological quality, overlap heavily and disagree, so no clear recommendation can be drawn from them.
+  effect: 8 reviews, 30 meta-analyses, 28 distinct trials; AMSTAR 2 critically low for all; overlap CCA 40% for chronic LBP reviews; some meta-analyses found effects on pain, catastrophising and kinesiophobia, others none
+  grade: promising
+  caveats: A judgement about the review literature, not about PNE's effect. Read in abstract only.
+limitations:
+- Covers chronic pain broadly; to November 2022.
+topics:
+- pain-science/education
+cited_in: [research/theses/spinal-rehab/notes/pain-and-education.md]
+checked:
+  date: '2026-12-10'
+  by: research run R3S
+  notes: Abstract read from PubMed 37161889.

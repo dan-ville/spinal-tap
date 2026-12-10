@@ -1,0 +1,42 @@
+id: macedo-2012-motor-control-vs-graded-activity
+title: 'Effect of motor control exercises versus graded activity in patients with chronic nonspecific low back pain: a randomized controlled trial'
+authors:
+- Macedo LG
+- Latimer J
+- Maher CG
+- Hodges PW
+- McAuley JH
+- Nicholas MK
+- Tonkin L
+- Stanton CJ
+- Stanton TR
+- Stafford R
+year: 2012
+venue: Phys Ther 92(3):363-377
+doi: 10.2522/ptj.20110290
+pmid: '22135712'
+url: https://pubmed.ncbi.nlm.nih.gov/22135712/
+design: rct
+population: 172 adults in Australian primary care with chronic (over 12 weeks) non-specific LBP; 14 supervised sessions in each arm
+sample:
+  studies: null
+  participants: 172
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: Motor control exercise and time-contingent graded activity gave similar results for chronic LBP at every time point to 12 months.
+  effect: No between-group differences on any outcome at 2, 6 or 12 months; pain (0-10) at 2 months 0.0 (95% CI -0.7 to 0.8)
+  grade: promising
+  caveats: Single trial; assessor-blinded, clinicians not. Read in abstract only.
+limitations:
+- No subgrouping.
+topics:
+- low-back-pain/graded-activity
+- low-back-pain/exercise
+cited_in: [research/theses/spinal-rehab/notes/pain-and-education.md]
+checked:
+  date: '2026-12-10'
+  by: research run R3S
+  notes: Abstract read from PubMed 22135712.

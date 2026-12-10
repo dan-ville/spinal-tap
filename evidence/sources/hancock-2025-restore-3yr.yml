@@ -1,0 +1,43 @@
+id: hancock-2025-restore-3yr
+title: 'Cognitive functional therapy with or without movement sensor biofeedback versus usual care for chronic, disabling low back pain (RESTORE): 3-year follow-up of a randomised, controlled trial'
+authors:
+- Hancock M
+- Smith A
+- O'Sullivan P
+- Schütze R
+- Caneiro JP
+- Laird R
+- O'Sullivan K
+- Hartvigsen J
+- Campbell A
+- Wareham D
+- Chang R
+- Kent P
+year: 2025
+venue: Lancet Rheumatol 7(11):e789-e798
+doi: 10.1016/S2665-9913(25)00135-3
+pmid: '40780241'
+url: https://pubmed.ncbi.nlm.nih.gov/40780241/
+design: rct
+population: RESTORE participants (Australian primary care physiotherapy, chronic LBP with at least moderate activity limitation and pain 4/10 or more) followed to 3 years; 312 of 492 (63%) followed up; mean age 48, 60% women
+sample:
+  studies: null
+  participants: 312
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: CFT's advantage over usual care on activity limitation and pain was still present 3 years after treatment.
+  effect: 'At 3 years vs usual care, RMDQ (0-24): CFT -3.5 (95% CI -4.9 to -2.0), CFT plus biofeedback -4.1 (-5.6 to -2.6); pain (0-10): -1.0 (-1.6 to -0.5) and -1.5 (-2.1 to -0.9)'
+  grade: promising
+  caveats: Single trial; 37% lost or not consenting by 3 years (risk of bias from attrition); unmasked. Up to 7 sessions over 12 weeks plus a booster. Read in abstract only.
+limitations:
+- Adverse events not collected at 3 years.
+topics:
+- low-back-pain/psychologically-informed-care
+cited_in: [research/theses/spinal-rehab/notes/pain-and-education.md]
+checked:
+  date: '2026-12-10'
+  by: research run R3S
+  notes: Abstract read from PubMed 40780241. Extends kent-2023-restore.

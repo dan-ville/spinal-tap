@@ -1,0 +1,35 @@
+id: cancela-2025-pne-umbrella
+title: 'The effectiveness of pain neuroscience education in people with chronic non-specific low back pain: An umbrella review with meta-analysis'
+authors:
+- Cancela JG
+- Vázquez OC
+- Ledesma SN
+- Pruimboom L
+year: 2025
+venue: Ann Phys Rehabil Med 68(8):102020
+doi: 10.1016/j.rehab.2025.102020
+pmid: '41005108'
+url: https://pubmed.ncbi.nlm.nih.gov/41005108/
+design: umbrella-review
+population: Systematic reviews of RCTs of PNE in adults with chronic non-specific LBP, April 2014 to April 2024
+sample:
+  studies: 19
+  participants: 5200
+read_level: abstract
+licence:
+  spdx: CC-BY-4.0
+  reuse: copy
+findings:
+- claim: PNE combined with exercise reduces pain modestly; its effect on disability is unclear.
+  effect: 'Six reviews pooled: pain MD -1.11 (95% CI -1.57 to -0.66) on 0-10; disability SMD -0.42 (-1.09 to 0.24). PNE alone: short-term pain reductions, inconsistent long term'
+  grade: promising
+  caveats: Overlapping reviews pooled (double counting of trials likely); pain effect about 11 points on 0-100, under the 15-point MID; disability CI includes no effect (imprecision). Read in abstract only.
+limitations:
+- Pools reviews rather than trials; overlap not reported in the abstract.
+topics:
+- pain-science/education
+cited_in: [research/theses/spinal-rehab/notes/pain-and-education.md]
+checked:
+  date: '2026-12-10'
+  by: research run R3S
+  notes: Abstract read from PubMed 41005108. Open access (CC BY, per OpenAlex); full text not read in R3S.

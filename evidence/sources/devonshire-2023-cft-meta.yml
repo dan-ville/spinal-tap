@@ -1,0 +1,39 @@
+id: devonshire-2023-cft-meta
+title: 'Effectiveness of Cognitive Functional Therapy for Reducing Pain and Disability in Chronic Low Back Pain: A Systematic Review and Meta-analysis'
+authors:
+- Devonshire JJ
+- Wewege MA
+- Hansford HJ
+- Odemis HA
+- Wand BM
+- Jones MD
+- McAuley JH
+year: 2023
+venue: J Orthop Sports Phys Ther 53(5):244-285
+doi: 10.2519/jospt.2023.11447
+pmid: '36812100'
+url: https://pubmed.ncbi.nlm.nih.gov/36812100/
+design: meta-analysis
+population: Adults with chronic LBP in RCTs of CFT; search to March 2022
+sample:
+  studies: 5
+  participants: 507
+read_level: abstract
+licence:
+  spdx: CC-BY (accepted manuscript in the UNSW repository, per OpenAlex)
+  reuse: summarise
+findings:
+- claim: Before RESTORE, the evidence that CFT beats manual therapy plus core exercise was very uncertain.
+  effect: 'CFT vs manual therapy plus core exercise (2 trials, n = 265): pain MD -1.02/10 (95% CI -14.75 to 12.70), disability -6.95/100 (-58.58 to 44.68); very low certainty; all studies high risk of bias'
+  grade: speculative
+  certainty: very-low
+  caveats: Authors' rating (risk of bias, imprecision with the Hartung-Knapp adjustment on 2 trials). Superseded in size by Thiveos 2024, which added RESTORE and later trials; the two reviews judged risk of bias differently. Read in abstract only.
+limitations:
+- Only 5 of 15 trials had data; RESTORE not yet published.
+topics:
+- low-back-pain/psychologically-informed-care
+cited_in: [research/theses/spinal-rehab/notes/pain-and-education.md]
+checked:
+  date: '2026-12-10'
+  by: research run R3S
+  notes: Abstract read from PubMed 36812100. A repository copy exists (UNSW); not read in R3S.

@@ -1,0 +1,44 @@
+id: castro-2022-cft-vs-core
+title: 'Cognitive functional therapy compared with core exercise and manual therapy in patients with chronic low back pain: randomised controlled trial'
+authors:
+- Castro J
+- Correia L
+- Donato BS
+- Arruda B
+- Agulhari F
+- Pellegrini MJ
+- Belache FTC
+- de Souza CP
+- Fernandez J
+- Nogueira LAC
+- Reis FJJ
+- Ferreira AS
+- Meziat-Filho N
+year: 2022
+venue: Pain 163(12):2430-2437
+doi: 10.1097/j.pain.0000000000002644
+pmid: '35384931'
+url: https://pubmed.ncbi.nlm.nih.gov/35384931/
+design: rct
+population: 148 adults in Brazil with chronic LBP; five 1-hour sessions over 8 weeks in each arm
+sample:
+  studies: null
+  participants: 148
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: CFT reduced disability slightly more than core exercise with manual therapy at 8 weeks, not by a clinically important amount, and not pain; the difference did not last.
+  effect: ODI (0-100) at 8 weeks MD -4.75 (95% CI -8.38 to -1.11); pain MD -0.04 (-0.79 to 0.71); not maintained at 6 and 12 months
+  grade: promising
+  caveats: Single trial; unmasked; newly trained CFT therapist (see thiveos-2024-cft-meta). Read in abstract only.
+limitations:
+- Short treatment dose.
+topics:
+- low-back-pain/psychologically-informed-care
+cited_in: [research/theses/spinal-rehab/notes/pain-and-education.md]
+checked:
+  date: '2026-12-10'
+  by: research run R3S
+  notes: Abstract read from PubMed 35384931.

@@ -1,0 +1,41 @@
+id: niederer-2026-tailored-exercise-nma
+title: 'Comparative Effectiveness of Tailored Exercise Therapies Alone or Combined With Psychological Interventions for Chronic, Nonspecific Low Back Pain: A Systematic Review With Network Meta-analysis'
+authors:
+- Niederer D
+- Fleckenstein J
+- Floessel P
+- Tomschi F
+- Krempel L
+- Stoll J
+- Behrens M
+- Engel T
+year: 2026
+venue: J Orthop Sports Phys Ther 56(1):16-27
+doi: 10.2519/jospt.2025.13281
+pmid: '41476427'
+url: https://pubmed.ncbi.nlm.nih.gov/41476427/
+design: meta-analysis
+population: Adults with chronic non-specific LBP in RCTs of tailored exercise therapies, alone or with psychological interventions; usual care as reference; search to August 2024
+sample:
+  studies: 58
+  participants: 10510
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: Compared with usual care, CFT (with or without biofeedback) ranked as the most effective tailored exercise approach for disability and pain.
+  effect: 'Vs usual care: CFT disability SMD -0.89 (95% CI -1.11 to -0.66), pain -0.71 (-0.97 to -0.45); CFT with biofeedback disability -1.00 (-1.36 to -0.64); CINeMA moderate'
+  grade: established
+  certainty: moderate
+  caveats: Authors' CINeMA rating; risk of bias high across trials for these outcomes. The CFT estimates rest largely on RESTORE. Against usual care, not against other active treatments. Read in abstract only.
+limitations:
+- 29 treatment nodes; tailoring defined broadly.
+topics:
+- low-back-pain/psychologically-informed-care
+- low-back-pain/exercise
+cited_in: [research/theses/spinal-rehab/notes/pain-and-education.md]
+checked:
+  date: '2026-12-10'
+  by: research run R3S
+  notes: Abstract read from PubMed 41476427. Also relevant to chapter 4 (Q8).

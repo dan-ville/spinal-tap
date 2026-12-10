@@ -1,0 +1,37 @@
+id: tran-2025-painful-exercise-update
+title: 'Effectiveness of Painful Versus Nonpainful Exercise on Pain Intensity, Disability, and Other Patient-Reported Outcomes in Adults With Chronic Musculoskeletal Pain: An Updated Systematic Review With Meta-Analysis'
+authors:
+- Tran I
+- Gibbs MT
+- Yu N
+- Powell JK
+- Smith BE
+- Jones MD
+year: 2025
+venue: J Orthop Sports Phys Ther 55(8):1-11
+doi: 10.2519/jospt.2025.13253
+pmid: '40699606'
+url: https://pubmed.ncbi.nlm.nih.gov/40699606/
+design: meta-analysis
+population: Adults with chronic musculoskeletal pain in RCTs comparing painful with non-painful exercise; search October 2016 to May 2024 (updates smith-2017-painful-exercise)
+sample:
+  studies: 16
+  participants: null
+read_level: abstract
+licence:
+  spdx: 'publisher: paywalled; accepted manuscript in the UNSW repository (per OpenAlex)'
+  reuse: link
+findings:
+- claim: Whether painful or non-painful exercise gives better pain and disability outcomes in chronic musculoskeletal pain is unclear; neither has been shown better.
+  effect: No difference in pain or disability at short, medium or long term, or in catastrophising or fear avoidance short term; wide CIs; all trials high risk of bias; certainty very low to low
+  grade: speculative
+  caveats: Authors' certainty very low to low (risk of bias, imprecision). Conditions mixed; how many trials were in LBP is not in the abstract. Supersedes Smith 2017's small short-term pain benefit. Read in abstract only.
+limitations:
+- Search from 2016; results to be read with Smith 2017.
+topics:
+- low-back-pain/exercise-and-pain
+cited_in: [research/theses/spinal-rehab/notes/pain-and-education.md]
+checked:
+  date: '2026-12-10'
+  by: research run R3S
+  notes: Abstract read from PubMed 40699606. Accepted manuscript at UNSW (hdl 1959.4/105795) not reached in R3S.
