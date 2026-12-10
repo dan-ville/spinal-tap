@@ -255,10 +255,7 @@ rules say. The evidence audit runs before the synthesis, as METHODS.md step 7 re
 - **Human checks:** the owner approves this protocol, approves the synthesis (gate `owner`), and reviews
   any merged step at will. Gate-`ci` steps merge on green checks without a human reading them; the
   AI-use statement in chapter 1 says so, and says which steps nobody checked.
-- **Decision for the owner before RS** (from M3, [`../../method/m3-full-texts.md`](../../method/m3-full-texts.md)):
-  RAISE says LLMs should not yet synthesise findings across studies [@thomas-2026-raise]. Either the
-  owner does or checks the chapter 8 synthesis, or the AI-use statement records the departure. The
-  `owner` gate on RS is where that choice is made.
+- **Owner's decision (2026-12-10):** RAISE says LLMs should not yet synthesise findings across studies [@thomas-2026-raise] (see [`../../method/m3-full-texts.md`](../../method/m3-full-texts.md)). The owner chose to have the AI do the chapter 8 synthesis, because it is what the owner's program is built from, and to approve a plan for how the synthesis and the program will be made before RS starts (step RP, gate `owner`). The AI-use statement in chapter 1 records the departure from RAISE and the safeguards that plan sets. The owner still approves the synthesis itself (gate `owner` on RS).
 
 ## Change log
 
@@ -268,3 +265,4 @@ Changes after the protocol was approved. Never edit the sections above without a
 |---|---|---|---|
 | 2026-12-10 | 3 | Diagnostic accuracy thresholds now cite their source, Jaeschke 1994 | The protocol asked the chapter 2 search step (R2S) to record one; thresholds unchanged |
 | 2026-12-10 | 3 | Diagnostic accuracy row names the moderate band (LR+ 5 to 10, LR- 0.1 to 0.2) | R2V found the protocol skipped it while several chapter 2 flags fall in it; the band is Jaeschke's, so nothing else changes (step R2W) |
+| 2026-12-10 | 11 | The open decision on who does the synthesis is settled: the AI does it, after the owner approves a synthesis and program plan (new step RP) | Owner's decision |
