@@ -38,5 +38,5 @@ topics:
 cited_in: [research/theses/spinal-rehab/notes/triage-and-natural-history.md]
 checked:
   date: '2026-12-10'
-  by: research run R2S
-  notes: Abstract read from Europe PMC (PubMed 31208917).
+  by: research runs R2S and R2V
+  notes: 'R2V: abstract re-read (PubMed 31208917), numbers confirmed. The publisher PDF is gold open access (CC BY-NC-ND) but ScienceDirect and the Macquarie repository returned 403 here. R2S: abstract read from Europe PMC (PubMed 31208917).'

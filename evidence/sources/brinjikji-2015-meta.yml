@@ -9,13 +9,13 @@ url: https://pubmed.ncbi.nlm.nih.gov/26359154/
 design: meta-analysis
 population: "Adults aged 50 or younger with and without self-reported low back pain, with lumbar MRI"
 sample: {studies: 14, participants: 3097}
-read_level: abstract
+read_level: full-text
 licence: {spdx: "publisher: free to read (bronze OA; author manuscript PMC7964277), no open licence", reuse: summarise}
 findings:
   - claim: "In adults aged 50 or younger, several MRI findings are more common in people with low back pain than in people without."
     effect: "OR disc bulge 7.54 (95% CI 1.28-44.56); spondylolysis 5.06 (1.65-15.53); disc extrusion 4.38 (1.98-9.68); Modic 1 4.01 (1.10-14.55); protrusion 2.65 (1.52-4.62); disc degeneration 2.24 (1.21-4.15)"
     grade: promising
-    caveats: "Wide confidence intervals; an association in groups does not show that a finding causes a given person's pain."
+    caveats: "Imprecision: wide confidence intervals (disc bulge 1.28 to 44.56). Risk of bias: case-control comparisons across studies with different imaging protocols. An association in groups does not show that a finding causes a given person's pain."
   - claim: "Any Modic change, central canal stenosis, high-intensity zone, annular fissure and spondylolisthesis were not significantly associated with low back pain."
     effect: "e.g. annular fissure OR 1.79 (0.97-3.31); spondylolisthesis OR 1.59 (0.78-3.24)"
     grade: speculative
@@ -23,4 +23,4 @@ limitations:
   - "Case-control comparisons across 14 studies; symptomatic groups included radicular symptoms; imprecise estimates."
 topics: [low-back-pain/imaging]
 cited_in: [apps/spinal-tap/src/content/articles/pain-science/pain-vs-damage.mdx, apps/spinal-tap/src/content/articles/pain-science/what-imaging-tells-you.mdx, apps/spinal-tap/src/content/articles/pathology/bulge-protrusion-extrusion.mdx, apps/spinal-tap/src/content/articles/pathology/degeneration-and-asymptomatic-findings.mdx, research/theses/spinal-rehab/notes/triage-and-natural-history.md, research/theses/spinal-rehab/protocol.md]
-checked: {date: 2026-12-07, by: "research runs E1 and E2", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 26359154. E2: evidence card brinjikji-2015-meta maps to finding 0; card certainty 'moderate' was Spinal Tap's own judgement; grade 'promising' kept. The card lists Modic 1 change (OR about 4) as significant; finding 1 records that any Modic change was not, so check the Modic 1 subgroup in the full text."}
+checked: {date: 2026-12-10, by: "research runs E1 and E2", notes: "R2V (2026-12-10): author manuscript read from PMC (PMC7964277, NCBI HTML page): results and Table 2; all six odds ratios confirmed. Modic 1 (OR 4.01) was significant while any Modic change (1.62) was not, so the card and finding 1 agree. The results text gives P = .03 for disc bulge in the abstract and .01 in the body. Grade stays promising. | Migrated from Spinal Tap sources.yml. Abstract read from PubMed 26359154. E2: evidence card brinjikji-2015-meta maps to finding 0; card certainty 'moderate' was Spinal Tap's own judgement; grade 'promising' kept. The card lists Modic 1 change (OR about 4) as significant; finding 1 records that any Modic change was not, so check the Modic 1 subgroup in the full text."}

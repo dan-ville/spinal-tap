@@ -21,15 +21,15 @@ population: Adults with cancer presenting with low back pain; 70 studies, mostly
 sample:
   studies: 70
   participants: null
-read_level: abstract
+read_level: full-text
 licence:
   spdx: CC-BY-4.0
   reuse: copy
 findings:
 - claim: A previous history of cancer is the most useful single red flag for spinal malignancy, other red flags are inconsistent, and combinations (for example history of cancer with unexplained weight loss) rule in better than single flags; red flags help rule in more than rule out.
-  effect: Cancer prevalence in LBP 0.1% to 1.6%; history of cancer specificity up to 0.99; combination LR+ 10.25 in one study
+  effect: 'Cancer prevalence in LBP 0.1% to 1.6% (the 1.6% is one emergency-department cohort, 13 of 790); history of cancer specificity up to 0.99 (Premkumar 2018: sensitivity 0.32, specificity 0.956, LR+ 7.25). The combination LR+ 10.25 (3.60 to 29.21) is Premkumar 2018''s history of cancer with unexplained weight loss: sensitivity 0.025, LR- 0.98, so it rules in but almost never fires'
   grade: promising
-  caveats: Scoping review of mostly case-based studies (risk of bias); single-study combination estimate (imprecision). Read in abstract only. Agrees with verhagen-2017-malignancy-red-flags.
+  caveats: Scoping review of mostly case-based studies (risk of bias); single-study combination estimate (imprecision). Agrees with verhagen-2017-malignancy-red-flags.
 limitations:
 - 'Scoping design: no risk-of-bias appraisal or pooling.'
 topics:
@@ -37,5 +37,5 @@ topics:
 cited_in: [research/theses/spinal-rehab/notes/triage-and-natural-history.md]
 checked:
   date: '2026-12-10'
-  by: research run R2S
-  notes: Abstract read from Europe PMC (PubMed 41156041).
+  by: research runs R2S and R2V
+  notes: 'R2V: full text read from PMC (PMC12565147, NCBI E-utilities): results and Tables 6 and 8; numbers confirmed and their sources named in the effect. It calls Premkumar 2018 a retrospective cohort. R2S: abstract read from Europe PMC (PubMed 41156041).'

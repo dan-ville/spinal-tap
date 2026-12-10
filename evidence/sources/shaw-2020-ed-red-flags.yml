@@ -1,0 +1,33 @@
+id: shaw-2020-ed-red-flags
+title: 'Back pain "red flags": which are most predictive of serious pathology in the Emergency Department?'
+authors:
+- Shaw B
+- Kinsella R
+- Henschke N
+- Walby A
+- Cowan S
+year: 2020
+venue: Eur Spine J 29(8):1870-1878
+doi: 10.1007/s00586-020-06452-1
+pmid: '32495276'
+url: https://pubmed.ncbi.nlm.nih.gov/32495276/
+design: cohort
+population: 1,000 consecutive adults presenting with back pain to one Melbourne emergency department over 14 months
+sample:
+  studies: null
+  participants: 1000
+read_level: abstract
+findings:
+- claim: In an emergency department, most people with back pain had at least one red flag, serious spinal pathology was uncommon, and a few flags (saddle anaesthesia, tuberculosis history, IV drug use, acute urinary retention, loss of anal tone) raised its probability.
+  effect: '69% had a red flag; serious spinal pathology 3.3%, serious non-spinal 14.6%. Serious spinal pathology: saddle anaesthesia +LR 11.0, tuberculosis history 9.8, IV drug use 6.9, acute-onset urinary retention 6.4, anal tone loss 6.3. Any serious pathology: fever +LR 68.8, unexplained weight loss 5.2'
+  grade: promising
+  caveats: 'Risk of bias: retrospective extraction from medical records (flags recorded by treating clinicians, not a standard checklist). Imprecision: 33 serious spinal cases, CIs not in the abstract. Indirectness: an emergency department, not a lifter screening themselves. Read in abstract only.'
+limitations:
+- Single centre; diagnosis from the record, without systematic follow-up of everyone.
+topics:
+- low-back-pain/red-flags
+cited_in: [research/theses/spinal-rehab/verification/triage-and-natural-history.md]
+checked:
+  date: '2026-12-10'
+  by: research run R2V
+  notes: Found in R2V's re-screen of excluded titles (PubMed row 2); R2S would have kept it. Abstract read from PubMed 32495276.
