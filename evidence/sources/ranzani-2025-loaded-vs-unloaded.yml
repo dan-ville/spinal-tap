@@ -40,6 +40,7 @@ findings:
 topics:
 - low-back-pain/exercise
 cited_in:
+- research/theses/spinal-rehab/chapters/04-treatment.md
 - research/theses/spinal-rehab/notes/treatment.md
 limitations:
 - 778 participants in the abstract; the discussion counts 395 in the loaded arms. Per-trial RoB 2 judgements are in Appendix E (not read).

@@ -75,7 +75,7 @@ a step is done only when `main`'s copy of this table says `done`.
 | R3W | Chapter 3 writing. | #11 | R3V | ci | done |
 | R4S | Chapter 4 (exercise and other treatments; Q8-Q11): search and notes, reading the NG59 evidence reviews, the WHO and JOSPT texts and the 2026 Cochrane manipulation update. | #11 | R1 | ci | done |
 | R4V | Chapter 4 verification. | #11 | R4S | ci | done |
-| R4W | Chapter 4 writing. | #11 | R4V | ci | todo |
+| R4W | Chapter 4 writing. | #11 | R4V | ci | done |
 | R5S | Chapter 5 (trunk endurance testing; Q12-Q14): search and notes. | #11 | R1 | ci | todo |
 | R5V | Chapter 5 verification. | #11 | R5S | ci | todo |
 | R5W | Chapter 5 writing. | #11 | R5V | ci | todo |
@@ -118,8 +118,17 @@ Runs add one line here in their PR: date, step, PR, result.
 - 2026-12-10, R3W, PR on `claude/research-R3W`: `research/theses/spinal-rehab/chapters/03-pain-and-education.md` written from the R3S notes and R3V report (21 key claims: 6 established, 8 promising, 4 speculative, 3 convention; 31 records, 7 read in full). Pain education with exercise probably helps function and fear short term, may fade by a year; CFT probably beats usual care, may beat active care a little (certainty moderate only in its developers' review); allowing pain may make no difference; the plan's verdict rule and pain-free gate are `convention`. Spinal Tap text that changes is in section 3.5 for RC.
 - 2026-12-10, R4S, PR on `claude/research-R4S`: chapter 4 search logged (9 searches, 307 titles screened, 32 abstracts, 4 full texts: WHO 2023 and JOSPT 2021 guidelines, Gianola 2022, Belavý 2026) in `research/theses/spinal-rehab/notes/treatment.md`; 22 new records, WHO and JOSPT records now full text. Exercise beats no exercise in chronic LBP by about the pain MID (Hayden 2021, moderate) and fades by 12 months; no mode clearly beats another; the one deadlift trial (Aasa 2015, Michaelson 2016) matched low-load motor control to 24 months, and loaded training is no better than unloaded (Ranzani 2025). WHO rates most recommendations low or very low; JOSPT's grade A lists trunk strengthening and endurance as one of six exercise types. The 2026 Cochrane manipulation update (76 trials) finds less than the MID vs sham, very low. NICE NG59 evidence reviews still unreachable (403).
 - 2026-12-10, R4V, PR on `claude/research-R4V`: 10 load-bearing claims checked (`research/theses/spinal-rehab/verification/treatment.md`); Michaelson 2016 (deadlift trial, 24 months) and Ranzani 2025 now read in full, Belavý, WHO and JOSPT re-read. None refuted. Hayden's 15/10 thresholds confirmed, but the pain CI crosses 15 ("at least the MID" is promising). Ranzani's loaded-vs-unloaded pain effect is very low certainty by its authors (regraded speculative). The deadlift arm was pain-guided, 10 kg up to about 70-85% 1RM, in mildly affected patients. Corrected: recurrence prevention does have evidence (Steffens 2016, moderate; WalkBack 2024); no trial recruited lifters, a second barbell trial (Gibbs 2022) agrees. 6 new records.
+- 2026-12-10, R4W, PR on `claude/research-R4W`: `research/theses/spinal-rehab/chapters/04-treatment.md` written from the R4S notes and R4V report (27 key claims: 7 established, 8 promising, 8 speculative, 3 convention, 1 mixed; 38 records, 7 read in full). Exercise probably beats no exercise by about the pain MID, less for function; no mode wins; effects shrink by a year; exercise with education probably prevents the next episode. Pain-guided heavy deadlifting matched motor control to 24 months in one small trial; loaded vs unloaded very uncertain. The plan's RDL rule, axial frequency, RPE cap and big 3 daily are `convention`. Spinal Tap text that changes is in section 4.6 for RC.
 
 ## Notes for later steps
+
+- **For RC (from R4W):** chapter 4 section 4.6 lists the Spinal Tap text it changes (exercise modes,
+  McGill, guidelines, passive therapies). New since R4V: `rehab/what-the-guidelines-say` says manual
+  therapy carries weaker JOSPT grades, but mobilisation is grade A; `rehab/passive-therapies` key point 4
+  says exercise's benefit "lasts".
+- **For R6S and R7S (from R4W):** no trial sets frequency, effort cap or progression for a painful back;
+  the deadlift trial's protocol (10 kg start, progress when pain has not increased, about 70-85% 1RM, 12
+  sessions in 8 weeks) is the nearest dose evidence (`michaelson-2016-hll-24-month`).
 
 - **For R4W (from R4V):** the verification report ends with grades per question; quote the deadlift protocol from
   `michaelson-2016-hll-24-month`, keep Hayden's MID claim at `promising`, and add recurrence prevention (Steffens 2016, WalkBack).

@@ -23,5 +23,5 @@ findings:
 limitations:
   - "Network meta-analysis of mostly small trials with high risk of bias; NMA had 70 trials for pain and 63 for function, only 4 for trunk strength."
 topics: [low-back-pain/exercise]
-cited_in: [apps/spinal-tap/src/content/articles/rehab/exercise-modes-compared.mdx, apps/spinal-tap/src/content/articles/rehab/mcgill-approach-and-critics.mdx, research/theses/spinal-rehab/notes/treatment.md, research/theses/spinal-rehab/protocol.md]
+cited_in: [apps/spinal-tap/src/content/articles/rehab/exercise-modes-compared.mdx, apps/spinal-tap/src/content/articles/rehab/mcgill-approach-and-critics.mdx, research/theses/spinal-rehab/chapters/04-treatment.md, research/theses/spinal-rehab/notes/treatment.md, research/theses/spinal-rehab/protocol.md]
 checked: {date: 2026-12-07, by: "research runs E1 and E2", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 31666220; GRADE rating (low) is the authors' own, so it is recorded as certainty. Licence CC BY-NC per OpenAlex. E2: evidence card owen-2020-bjsm-nma maps to finding 0; card certainty 'low' is the review's own rating and matches finding 0."}
