@@ -69,7 +69,7 @@ a step is done only when `main`'s copy of this table says `done`.
 | R1 | Write `research/theses/spinal-rehab/protocol.md` from the METHODS template: the questions Spinal Tap's plan and articles need answered (including its phases, exit gates, axial budget, RPE cap, regression ladders and McGill ratios), population, outcomes, inclusion rules, databases, date window and chapter plan. Add the round's steps to this table: per chapter, search and notes, then a separate verification step, then writing; then synthesis, an evidence audit, and a list of Spinal Tap claims that change. Give the synthesis step gate `owner`. | #11 | M2, E3 | owner | done |
 | R2S | Spinal rehab round, chapter 2 (triage, natural history, imaging; Q1-Q4): search and notes per `research/theses/spinal-rehab/protocol.md` sections 4-6. | #11 | R1 | ci | done |
 | R2V | Chapter 2 verification: check its load-bearing claims against the primary sources, try to refute them, write `verification/triage-and-natural-history.md`. | #11 | R2S | ci | done |
-| R2W | Chapter 2 writing. | #11 | R2V | ci | todo |
+| R2W | Chapter 2 writing. | #11 | R2V | ci | done |
 | R3S | Chapter 3 (pain, beliefs, education; Q5-Q7): search and notes. | #11 | R1 | ci | todo |
 | R3V | Chapter 3 verification. | #11 | R3S | ci | todo |
 | R3W | Chapter 3 writing. | #11 | R3V | ci | todo |
@@ -112,8 +112,18 @@ Runs add one line here in their PR: date, step, PR, result.
 - 2026-12-08, R1, PR on `claude/research-R1` (gate owner): `research/theses/spinal-rehab/protocol.md` with 25 questions in six evidence chapters (triage and natural history; pain and education; treatment; trunk endurance testing; spinal loading and adaptation; monitoring and return to lifting), thresholds, eligibility, planned queries, and a synthesis that marks each plan rule keep, convention, change or remove. 22 follow-on steps (R2S-RC) added; they wait for the owner's merge.
 - 2026-12-10, R2S, PR on `claude/research-R2S`: chapter 2 search logged (13 searches, 448 titles screened, 38 abstracts, 2 full texts) in `research/theses/spinal-rehab/notes/triage-and-natural-history.md`; 32 new records (red flags, natural history, regression, imaging), QUADAS-2 and the LR-threshold source added. Most red flags are poor alone (night pain mostly false positive; CES flags specific, not sensitive); acute LBP improves mostly in 6 weeks (Wallwork 2024, moderate); about 2 in 3 recur within a year; 60-75% of herniations regress, loosely linked to symptoms. Only 2 full texts open; R2V has a list.
 - 2026-12-10, R2V, PR on `claude/research-R2V`: 13 load-bearing claims checked (`research/theses/spinal-rehab/verification/triage-and-natural-history.md`); 8 sources now read in full (Han, Wang, Notarangelo, Yusuf, Shraim, both Brinjikji, Wallwork re-read). None refuted; one corrected (the Notarangelo +LR 10.25 is Premkumar's history of cancer with weight loss, sensitivity 0.025). `brinjikji-2015-degeneration` regraded to established. Re-screen kept 3 of 20 excluded titles; 5 new records (Shaw 2020, Tsiang 2019, Rhon 2026, Wood 2024, Konstantinou 2012). "Below the knee" has no evidence as a red flag (a nerve-root sign). Two unread Dionne 2019 corrigenda found.
+- 2026-12-10, R2W, PR on `claude/research-R2W`: `research/theses/spinal-rehab/chapters/02-triage-and-natural-history.md` written from the R2S notes and R2V report (19 key claims: 2 established, 12 promising, 4 speculative, 1 convention; 42 records, 9 read in full). The plan's red-flag list mixes strong flags with a weak one (night pain), lists a nerve-root sign (below the knee) as a red flag and omits history of cancer; Spinal Tap text that changes is in section 2.6 for RC. Protocol section 3 names the moderate LR band (change log).
 
 ## Notes for later steps
+
+- **For R7S (from R2W):** the red-flags article's "the window ... is measured in hours" for cauda
+  equina decompression (cites StatPearls) was outside chapter 2's questions and is unchecked; search
+  it with return-to-lifting or leave it for RS.
+- **For RC (from R2W):** chapter 2 section 2.6 lists the Spinal Tap text it changes (red-flag list,
+  resorption article, imaging articles).
+- **For R1W (from R2W):** chapter 2 kept Wallwork's prognostic GRADE start (inception cohorts start
+  high), a departure from METHODS.md's "non-randomised studies start low" that R2S flagged for the
+  owner; the methods chapter should state it.
 
 - **For RA (from R2V):** `dionne-2019-ces-red-flags` has two corrigenda nobody has read (doi
   10.1016/j.msksp.2019.07.001 and 10.1016/j.msksp.2021.102355; publisher blocked here). List them as
