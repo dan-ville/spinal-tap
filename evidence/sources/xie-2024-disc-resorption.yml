@@ -22,5 +22,5 @@ findings:
 limitations:
   - "Simple pooling of proportions without a meta-analytic model; heterogeneous imaging intervals and definitions of resorption."
 topics: [low-back-pain/disc-herniation]
-cited_in: [apps/spinal-tap/src/content/articles/pathology/natural-history-and-resorption.mdx, research/theses/spinal-rehab/notes/triage-and-natural-history.md, research/theses/spinal-rehab/protocol.md]
+cited_in: [apps/spinal-tap/src/content/articles/pathology/natural-history-and-resorption.mdx, research/theses/spinal-rehab/chapters/02-triage-and-natural-history.md, research/theses/spinal-rehab/notes/triage-and-natural-history.md, research/theses/spinal-rehab/protocol.md]
 checked: {date: 2026-12-07, by: "research runs E1 and E2", notes: "Replaces Spinal Tap's resorption-2025-review (described as 'Spontaneous regression of lumbar disc herniation: systematic review (2025)', PMC11820193). PMC11820193 is this paper (PubMed 39944739), published 2024, so the id follows the first author and year. Spinal Tap citations need the new id (step E3). Abstract read from PubMed. E2: evidence card resorption-2025-review maps to finding 0; card resorption-2025-review maps here; its certainty 'moderate' was Spinal Tap's own judgement; grade 'promising' kept. The card's 'most within about six months' is not in the abstract."}

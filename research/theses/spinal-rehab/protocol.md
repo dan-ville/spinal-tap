@@ -74,7 +74,7 @@ training.
 | Pain intensity | 0-100 VAS or NRS (0-10 converted) | MID 15 points, as Hayden 2021 used [@hayden-2021-cochrane]; differences under 15 are "little to no difference" for the patient | To be checked against the review's full text in the chapter 4 search step; a source's own MID wins where it states one |
 | Function | 0-100 (Oswestry, Roland-Morris converted) | MID 10 points [@hayden-2021-cochrane] | As above |
 | Fear of movement | Tampa Scale, Fear-Avoidance Beliefs Questionnaire | The source's MID; otherwise direction only | Each source |
-| Diagnostic accuracy | Sensitivity, specificity, LR+ and LR- | Useful to rule in: LR+ 10 or more; useful to rule out: LR- 0.1 or less; 2 to 5 and 0.2 to 0.5 small | Common clinical convention [@jaeschke-1994-diagnostic-lr] (recorded in step R2S; confirmed against the paper in R2V) |
+| Diagnostic accuracy | Sensitivity, specificity, LR+ and LR- | Useful to rule in: LR+ 10 or more; useful to rule out: LR- 0.1 or less; 5 to 10 and 0.1 to 0.2 moderate; 2 to 5 and 0.2 to 0.5 small | Common clinical convention [@jaeschke-1994-diagnostic-lr] (recorded in step R2S; confirmed against the paper in R2V) |
 | Reliability | ICC, SEM, minimal detectable change | ICC under 0.5 poor, 0.5-0.75 moderate, 0.75-0.9 good, over 0.9 excellent | Common convention, this project's choice; the chapter 5 search step records a source for it. A retest change smaller than the MDC is noise |
 | Prevalence and natural history | Proportion with 95% CI; time course | No threshold: the target is a range ("about two in three within a year") | — |
 | Prediction (endurance tests, load spikes) | Odds or risk ratio; area under the curve | AUC under 0.7 is not useful for an individual decision | Common convention, this project's choice |
@@ -267,3 +267,4 @@ Changes after the protocol was approved. Never edit the sections above without a
 | Date | Section | Change | Reason |
 |---|---|---|---|
 | 2026-12-10 | 3 | Diagnostic accuracy thresholds now cite their source, Jaeschke 1994 | The protocol asked the chapter 2 search step (R2S) to record one; thresholds unchanged |
+| 2026-12-10 | 3 | Diagnostic accuracy row names the moderate band (LR+ 5 to 10, LR- 0.1 to 0.2) | R2V found the protocol skipped it while several chapter 2 flags fall in it; the band is Jaeschke's, so nothing else changes (step R2W) |
