@@ -77,7 +77,7 @@ a step is done only when `main`'s copy of this table says `done`.
 | R4V | Chapter 4 verification. | #11 | R4S | ci | done |
 | R4W | Chapter 4 writing. | #11 | R4V | ci | done |
 | R5S | Chapter 5 (trunk endurance testing; Q12-Q14): search and notes. | #11 | R1 | ci | done |
-| R5V | Chapter 5 verification. | #11 | R5S | ci | todo |
+| R5V | Chapter 5 verification. | #11 | R5S | ci | done |
 | R5W | Chapter 5 writing. | #11 | R5V | ci | todo |
 | R6S | Chapter 6 (spinal loading and tissue adaptation; Q15-Q19): search and notes. | #11 | R1 | ci | todo |
 | R6V | Chapter 6 verification. | #11 | R6S | ci | todo |
@@ -120,8 +120,15 @@ Runs add one line here in their PR: date, step, PR, result.
 - 2026-12-10, R4V, PR on `claude/research-R4V`: 10 load-bearing claims checked (`research/theses/spinal-rehab/verification/treatment.md`); Michaelson 2016 (deadlift trial, 24 months) and Ranzani 2025 now read in full, Belavý, WHO and JOSPT re-read. None refuted. Hayden's 15/10 thresholds confirmed, but the pain CI crosses 15 ("at least the MID" is promising). Ranzani's loaded-vs-unloaded pain effect is very low certainty by its authors (regraded speculative). The deadlift arm was pain-guided, 10 kg up to about 70-85% 1RM, in mildly affected patients. Corrected: recurrence prevention does have evidence (Steffens 2016, moderate; WalkBack 2024); no trial recruited lifters, a second barbell trial (Gibbs 2022) agrees. 6 new records.
 - 2026-12-10, R4W, PR on `claude/research-R4W`: `research/theses/spinal-rehab/chapters/04-treatment.md` written from the R4S notes and R4V report (27 key claims: 7 established, 8 promising, 8 speculative, 3 convention, 1 mixed; 38 records, 7 read in full). Exercise probably beats no exercise by about the pain MID, less for function; no mode wins; effects shrink by a year; exercise with education probably prevents the next episode. Pain-guided heavy deadlifting matched motor control to 24 months in one small trial; loaded vs unloaded very uncertain. The plan's RDL rule, axial frequency, RPE cap and big 3 daily are `convention`. Spinal Tap text that changes is in section 4.6 for RC.
 - 2026-12-10, R5S, PR on `claude/research-R5S`: chapter 5 search logged (12 searches, 524 titles screened, 42 abstracts, 5 full texts) in `research/theses/spinal-rehab/notes/trunk-endurance.md`; 28 new records (reliability, norms, prediction, responsiveness) and Koo 2016 as the source of the protocol's ICC bands. The holds have good ICCs but large absolute error (MDC about 15 s side bridge, 20-26 s flexor and extensor; Sørensen critical difference 54-57%), so the 5% side-bridge symmetry gate and "ratios held" are inside the noise; healthy and trained samples, including 70 recreational lifters, have flexor/extensor ratios of about 1.3-1.5, not below 1.0; prediction of LBP by endurance is inconsistent (a review of 24 cohorts found no relationship) and no study tests the ratios; endurance gains do not track recovery. McGill 1999 is still abstract only; where the plan's ratio targets come from is left to R5V.
+- 2026-12-10, R5V, PR on `claude/research-R5V`: 8 load-bearing claims checked (`research/theses/spinal-rehab/verification/trunk-endurance.md`); Oliveira 2018, Abdelraouf 2026 and Pairot de Fontenay 2023 re-read in full, Brumitt 2013 and Zadeh 2026 read in full. None refuted. Corrected: the plan's ratio targets are McGill's textbook guidance on his 1999 data (Brumitt 2013), and the side bridge rule is an upper limit (< 0.75), not a target; a prospective swimmer cohort (Zadeh 2026) tests a ratio and finds a larger flexor share protective, the opposite of the plan's direction; Pairot's flexor gain exceeds the MDC. MDC arithmetic confirmed (symmetry needs about 15 s, ratio MDC 0.32). Abdelraouf's lifter SDs and BMI split are implausible. 5 new records; McGill 1999 still closed.
 
 ## Notes for later steps
+
+- **For R5W (from R5V):** the verification report ends with grades per question. Cite the ratio targets
+  to `brumitt-2013-core-stabilization` (McGill's textbook) as well as McGill 1999, say the side bridge rule
+  was "< 0.75", and do not lean on Abdelraouf 2026 alone for lifter norms.
+- **For RC (from R5V):** `gates.yml` `p1-ratio-bridge-ext` says "about 0.75"; the source says below 0.75.
+  The gates' `source:` should name the textbook rule, not only the 1999 data.
 
 - **For R5V (from R5S):** the notes end with a checklist. First find the source of the plan's ratio targets (McGill 1999 is paywalled; the targets may come from McGill's books, in which case the gates' `source:` is wrong).
 - **For RS and RC (from R5S):** all four endurance gates (`p1-ratio-flex-ext`, `p1-ratio-bridge-ext`, `p1-bridge-symmetry`, `p2-ratios-held`) look unsupported as exit criteria; the symmetry and "held" gates ask for more precision than the tests have.

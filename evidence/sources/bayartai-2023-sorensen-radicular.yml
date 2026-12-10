@@ -1,0 +1,29 @@
+id: bayartai-2023-sorensen-radicular
+title: Association of accelerometer-measured physical activity, back static muscular endurance and abdominal obesity with radicular pain and non-specific low back pain
+authors: [Bayartai ME, Määttä J, Karppinen J, Oura P, Takatalo J, Auvinen J, Raija K, Niemelä M, Luomajoki H]
+year: 2023
+venue: Sci Rep 13:7736
+doi: 10.1038/s41598-023-34733-4
+pmid: '37173344'
+url: https://pubmed.ncbi.nlm.nih.gov/37173344/
+design: cross-sectional
+population: 3385 adults aged about 46 from the Northern Finland Birth Cohort 1966, with and without LBP
+sample: {studies: null, participants: 3385}
+read_level: abstract
+licence:
+  spdx: CC-BY-4.0
+  reuse: copy
+findings:
+- claim: In a large population sample, Biering-Sørensen time was associated with radicular pain but not with non-specific low back pain.
+  effect: Each 10 s longer hold, 5% lower odds of radicular pain; no association with non-specific LBP
+  grade: promising
+  caveats: 'Cross-sectional, so direction unknown; abstract only.'
+limitations:
+- Cross-sectional; abstract only.
+topics:
+- low-back-pain/assessment
+cited_in: [research/theses/spinal-rehab/verification/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5V
+  notes: Abstract read from PubMed 37173344. Kept from R5V's re-screen of R5S's excluded titles (search row 3).

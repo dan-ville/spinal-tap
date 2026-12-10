@@ -1,0 +1,29 @@
+id: vanti-2025-bridge-responsiveness
+title: 'Bridge maneuvers in low back pain: assessment of internal and external responsiveness'
+authors: [Vanti C, Ferrari S, Marinelli F, Cappello G, Corvasce V, Girardi F, Guccione AA, Pillastrini P]
+year: 2025
+venue: J Manipulative Physiol Ther 48(6-9):956-966
+doi: 10.1016/j.jmpt.2025.11.002
+pmid: '41317160'
+url: https://pubmed.ncbi.nlm.nih.gov/41317160/
+design: cohort
+population: 139 patients with subacute or chronic LBP before and after about 7.5 sessions of stabilisation physiotherapy
+sample: {studies: null, participants: 139}
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: Bridge holds, including the side bridges, changed with treatment and correlated weakly with pain and disability, but separated patients who improved from those who did not poorly.
+  effect: AUC 0.56 (supine bridge) to 0.61 (prone and right side bridge); right side bridge cut-off 29.5 s, sensitivity 55%, specificity 67%; correlations with pain and disability -0.23 to -0.39
+  grade: promising
+  caveats: 'Single cohort with no control; abstract only. Agrees with Pairot de Fontenay 2023.'
+limitations:
+- Abstract only.
+topics:
+- low-back-pain/assessment
+cited_in: [research/theses/spinal-rehab/verification/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5V
+  notes: Abstract read from PubMed 41317160. Kept from R5V's re-screen of R5S's excluded titles (search row 3).

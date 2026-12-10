@@ -1,0 +1,29 @@
+id: brumitt-2013-core-stabilization
+title: 'Core stabilization exercise prescription, part I: current concepts in assessment and intervention'
+authors: [Brumitt J, Matheson JW, Meira EP]
+year: 2013
+venue: Sports Health 5(6):504-509
+doi: 10.1177/1941738113502451
+pmid: '24427424'
+url: https://pubmed.ncbi.nlm.nih.gov/24427424/
+design: narrative-review
+population: Clinicians treating athletes with low back pain (narrative review of core stabilisation approaches)
+sample: {studies: null, participants: null}
+read_level: full-text
+licence:
+  spdx: 'publisher: free full text in PMC, © the authors, no open licence'
+  reuse: link
+findings:
+- claim: The McGill endurance ratio targets (flexion/extension below 1.0, side bridge/extension below 0.75, left/right side bridge within 0.05 of each other) come from McGill's textbook and his 1999 normative paper, and are offered as signs of "muscular imbalance".
+  effect: '"flexion/extension < 1.0 and lateral/extensor < 0.75, and the lateral tests should be nearly symmetrical (< 0.05)", citing McGill, Low Back Disorders, 2nd ed. (2007) and McGill 1999'
+  grade: convention
+  caveats: Secondary attribution in a narrative review; no data support the ratios as targets. Gives 0.75 as an upper limit, not a target.
+limitations:
+- Narrative review; not a systematic search for evidence that the ratios matter.
+topics:
+- low-back-pain/assessment
+cited_in: [research/theses/spinal-rehab/verification/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5V
+  notes: Full text read (PMC3806181, Europe PMC XML). Used only for where the plan's ratio targets come from; references 16 and 17 checked.

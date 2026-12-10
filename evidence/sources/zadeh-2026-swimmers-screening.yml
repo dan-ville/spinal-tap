@@ -1,0 +1,30 @@
+id: zadeh-2026-swimmers-screening
+title: 'Multidimensional pre-season screening to predict musculoskeletal injuries in competitive swimmers: a prospective cohort study'
+authors: [Zadeh HC, Naderi A]
+year: 2026
+venue: BMC Sports Sci Med Rehabil 18:642
+doi: 10.1186/s13102-026-02069-x
+pmid: '43133428'
+url: https://pubmed.ncbi.nlm.nih.gov/43133428/
+design: cohort
+population: 170 competitive swimmers aged 18-60, followed 9 months with the OSTRC overuse questionnaire; 52 injured (57% shoulder, 14% lumbar)
+sample: {studies: null, participants: 170}
+read_level: full-text
+licence:
+  spdx: CC-BY-NC-ND-4.0
+  reuse: summarise
+findings:
+- claim: In a prospective cohort of swimmers, a larger flexor share of trunk endurance went with fewer musculoskeletal injuries, the opposite direction to a "flexor below extensor" target.
+  effect: 'Flexor-to-total ratio (flexor/(flexor+extensor) × 100): adjusted OR 0.957 per point (95% CI 0.922-0.992); injured flexor 120 s, extensor 99 s; uninjured 161 s, 99 s'
+  grade: speculative
+  caveats: 'Indirectness: swimmers, any injury (mostly shoulder; 8 lumbar), not LBP. Risk of bias: LASSO-selected model, not externally validated; ratio entered with its components. Imprecision: 52 events.'
+limitations:
+- The only prospective test of a McGill-battery ratio found; outcome is any injury, not back pain.
+topics:
+- low-back-pain/assessment
+- low-back-pain/athletes
+cited_in: [research/theses/spinal-rehab/verification/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5V
+  notes: Full text read (PMC13835852, CC BY-NC-ND 4.0). Methods, Table 1 (univariable) and Table 4 (multivariable) used. Group flexor/extensor ratios computed here from means (injured 1.21, uninjured 1.62).

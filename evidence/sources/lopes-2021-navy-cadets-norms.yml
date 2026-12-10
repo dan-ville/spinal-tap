@@ -1,0 +1,29 @@
+id: lopes-2021-navy-cadets-norms
+title: 'Physical performance measures of flexibility, hip strength, lower limb power, and trunk endurance in healthy Navy cadets: normative data and differences between sex and limb dominance'
+authors: [Lopes TJA, Simic M, Alves DS, Bunn PDS, Rodrigues AI, Terra BS, Lima MDS, Ribeiro FM, Vilão P, Pappas E]
+year: 2021
+venue: J Strength Cond Res 35(2):458-464
+doi: 10.1519/JSC.0000000000002365
+pmid: '29351158'
+url: https://pubmed.ncbi.nlm.nih.gov/29351158/
+design: cross-sectional
+population: 545 healthy Brazilian Navy cadets (394 men), 79% of the academy
+sample: {studies: null, participants: 545}
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: In healthy young cadets, left and right side plank times did not differ by a clinically relevant amount.
+  effect: '"No clinically relevant differences between limbs" (side plank among the tests); values in the full text'
+  grade: speculative
+  caveats: Abstract only; the size of the left-right difference and its spread are not given.
+limitations:
+- Abstract only.
+topics:
+- low-back-pain/assessment
+cited_in: [research/theses/spinal-rehab/verification/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5V
+  notes: Abstract read from PubMed 29351158. Found in R5V's search for side bridge asymmetry.
