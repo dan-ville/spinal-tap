@@ -1,0 +1,40 @@
+id: malfliet-2018-pne-motor-control
+title: 'Effect of Pain Neuroscience Education Combined With Cognition-Targeted Motor Control Training on Chronic Spinal Pain: A Randomized Clinical Trial'
+authors:
+- Malfliet A
+- Kregel J
+- Coppieters I
+- De Pauw R
+- Meeus M
+- Roussel N
+- Cagnie B
+- Danneels L
+- Nijs J
+year: 2018
+venue: JAMA Neurol 75(7):808-817
+doi: 10.1001/jamaneurol.2018.0492
+pmid: '29710099'
+url: https://pubmed.ncbi.nlm.nih.gov/29710099/
+design: rct
+population: 120 adults (mean age 40, 61% women) with chronic non-specific spinal pain (neck or low back) in two Belgian hospital outpatient clinics
+sample:
+  studies: null
+  participants: 120
+read_level: abstract
+licence:
+  spdx: 'publisher: free to read (bronze OA), all rights reserved'
+  reuse: summarise
+findings:
+- claim: PNE combined with cognition-targeted motor control training reduced disability more than back and neck education with general exercise, up to 12 months.
+  effect: 'Pain Disability Index (0-70) EM mean difference: -5.1 (95% CI -10.0 to -0.2) at 3 months, -6.4 (-11.2 to -1.6) at 6, -5.8 (-10.3 to -1.2) at 12; NRS pain not reported as different in the abstract'
+  grade: promising
+  caveats: Single trial; neck and back pain mixed (indirectness); the experimental arm changed both education and exercise, so PNE's own share is unknown; therapists and patients unblinded. Read in abstract only.
+limitations:
+- Many primary outcomes; NRS pain result not given in the abstract.
+topics:
+- pain-science/education
+cited_in: [research/theses/spinal-rehab/notes/pain-and-education.md]
+checked:
+  date: '2026-12-10'
+  by: research run R3S
+  notes: Abstract read from PubMed 29710099.

@@ -1,0 +1,36 @@
+id: adenis-2024-pne-vs-ergonomics
+title: 'Pain neuroscience education is not superior to spinal physiology and ergonomics education within a short multidisciplinary rehabilitation program: A randomized controlled trial'
+authors:
+- Adenis N
+- Wieczorek V
+- Corbinau S
+- Mortain L
+- Thevenon A
+year: 2024
+venue: Musculoskelet Sci Pract 74:103176
+doi: 10.1016/j.msksp.2024.103176
+pmid: '39260006'
+url: https://pubmed.ncbi.nlm.nih.gov/39260006/
+design: rct
+population: 88 adults in France with persistent LBP for at least 1 year in a one-week multidisciplinary rehabilitation programme
+sample:
+  studies: null
+  participants: 88
+read_level: abstract
+licence:
+  spdx: 'publisher: free to read (bronze OA), all rights reserved'
+  reuse: summarise
+findings:
+- claim: Within a one-week rehabilitation programme, PNE did not reduce disability at 90 days more than spinal physiology and ergonomics education.
+  effect: Disability at day 90, between-group difference -1.7 (95% CI -4.0 to 0.5), P = 0.12; no differences in secondary outcomes
+  grade: promising
+  caveats: Single small trial (imprecision); scale of the disability measure not given in the abstract. Read in abstract only.
+limitations:
+- Short programme; one centre.
+topics:
+- pain-science/education
+cited_in: [research/theses/spinal-rehab/notes/pain-and-education.md]
+checked:
+  date: '2026-12-10'
+  by: research run R3S
+  notes: Abstract read from PubMed 39260006.

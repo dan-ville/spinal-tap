@@ -1,0 +1,36 @@
+id: macedo-2010-graded-activity-review
+title: 'Graded activity and graded exposure for persistent nonspecific low back pain: a systematic review'
+authors:
+- Macedo LG
+- Smeets RJ
+- Maher CG
+- Latimer J
+- McAuley JH
+year: 2010
+venue: Phys Ther 90(6):860-879
+doi: 10.2522/ptj.20090303
+pmid: '20395306'
+url: https://pubmed.ncbi.nlm.nih.gov/20395306/
+design: meta-analysis
+population: RCTs of graded activity (time-contingent, quota-based exercise progression) or graded exposure in persistent (over 6 weeks or recurrent) non-specific LBP
+sample:
+  studies: 15
+  participants: 1654
+read_level: abstract
+licence:
+  spdx: 'publisher: paywalled; repository copy at Maastricht University (per OpenAlex)'
+  reuse: link
+findings:
+- claim: Graded activity is slightly better than minimal or no intervention, but no better than other forms of exercise.
+  effect: 'Vs minimal intervention (6 trials), 0-100: pain short term -6.2 (95% CI -9.4 to -3.0), intermediate -5.5 (-9.9 to -1.0); disability -6.5 (-10.1 to -3.0) and -3.9 (-7.4 to -0.4). Vs other exercise (6 trials) and vs graded exposure (4 trials): no significant differences'
+  grade: promising
+  caveats: Effects vs minimal intervention are under the 15- and 10-point MIDs. Median PEDro 6 (risk of bias); heterogeneous interventions. Pre-2015, kept because it is the main pooled answer to graded activity vs other exercise. Read in abstract only.
+limitations:
+- Search to 2009.
+topics:
+- low-back-pain/graded-activity
+cited_in: [research/theses/spinal-rehab/notes/pain-and-education.md]
+checked:
+  date: '2026-12-10'
+  by: research run R3S
+  notes: Abstract read from PubMed 20395306. Two Cochrane protocols for graded activity (CD015507, CD015509, 2025) exist; no review yet.

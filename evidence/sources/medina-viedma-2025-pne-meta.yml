@@ -1,0 +1,38 @@
+id: medina-viedma-2025-pne-meta
+title: 'Effectiveness of Pain Neuroscience Education in Reducing Pain, Disability, Kinesiophobia, and Catastrophizing in Patients with Chronic Low Back Pain: A Systematic Review and Meta-Analysis'
+authors:
+- Medina-Viedma L
+- Cortés-Pérez I
+- Obrero-Gaitán E
+- Osuna-Pérez MC
+- Díaz-Fernández Á
+- López-Ruiz MDC
+- Zagalaz-Anula N
+year: 2025
+venue: Med Sci (Basel) 13(4):290
+doi: 10.3390/medsci13040290
+pmid: '41440522'
+url: https://pubmed.ncbi.nlm.nih.gov/41440522/
+design: meta-analysis
+population: Adults with chronic LBP (mean age 44, 61% women) in RCTs and pilot RCTs of PNE vs physiotherapy or no intervention; search to June 2025
+sample:
+  studies: 15
+  participants: 810
+read_level: abstract
+licence:
+  spdx: CC-BY-4.0
+  reuse: copy
+findings:
+- claim: PNE reduces pain, disability and kinesiophobia at the end of treatment and up to 3 months, compared with physiotherapy or no intervention.
+  effect: 'End of treatment SMD: pain -0.65, disability -0.6, kinesiophobia -1.12, catastrophising -0.9; at 3 months pain -1.0, disability -0.84, kinesiophobia -1.57 (CIs not in the abstract)'
+  grade: promising
+  caveats: No certainty rating; selection, performance and detection bias named by the authors (risk of bias); pilot trials included; comparators mix active and no treatment (indirectness for 'added to exercise'). Large SMDs from small trials suggest small-study effects. Read in abstract only.
+limitations:
+- Small trials; mixed comparators.
+topics:
+- pain-science/education
+cited_in: [research/theses/spinal-rehab/notes/pain-and-education.md]
+checked:
+  date: '2026-12-10'
+  by: research run R3S
+  notes: Abstract read from PubMed 41440522. Open access (CC BY); full text not read in R3S.

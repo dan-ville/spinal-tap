@@ -1,0 +1,39 @@
+id: de-lira-2025-cft-sham
+title: 'Efficacy of cognitive functional therapy for pain intensity and disability in patients with non-specific chronic low back pain: a randomised sham-controlled trial'
+authors:
+- de Lira MR
+- Meziat-Filho N
+- Zuelli Martins Silva G
+- Castro J
+- Fernandez J
+- Guirro RRJ
+- Berg R
+- Chaves TC
+year: 2025
+venue: Br J Sports Med 59(13):912-920
+doi: 10.1136/bjsports-2024-109012
+pmid: '40049758'
+url: https://pubmed.ncbi.nlm.nih.gov/40049758/
+design: rct
+population: 152 adults with chronic non-specific LBP in Brazilian public primary care
+sample:
+  studies: null
+  participants: 152
+read_level: abstract
+licence:
+  spdx: 'publisher: free to read (bronze OA), all rights reserved'
+  reuse: summarise
+findings:
+- claim: CFT reduced pain and disability more than a sham (neutral talking and detuned laser) at 6 weeks, and the difference held to 6 months.
+  effect: 'At 6 weeks: pain MD -1.8 (95% CI -2.5 to -1.1) on 0-10, disability -9.9 (-13.2 to -6.5); maintained at 3 and 6 months (values not in the abstract)'
+  grade: promising
+  caveats: Single trial; a sham for a talking-and-movement therapy cannot match expectations fully (risk of bias); disability scale assumed 0-100 (ODI) from the magnitude, to be checked. Read in abstract only.
+limitations:
+- Six 1-hour sessions; both groups had a self-management booklet.
+topics:
+- low-back-pain/psychologically-informed-care
+cited_in: [research/theses/spinal-rehab/notes/pain-and-education.md]
+checked:
+  date: '2026-12-10'
+  by: research run R3S
+  notes: Abstract read from PubMed 40049758. Free to read at the publisher (bronze); full text not read in R3S.

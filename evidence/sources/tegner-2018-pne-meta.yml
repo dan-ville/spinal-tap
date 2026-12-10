@@ -1,0 +1,40 @@
+id: tegner-2018-pne-meta
+title: 'Neurophysiological Pain Education for Patients With Chronic Low Back Pain: A Systematic Review and Meta-Analysis'
+authors:
+- Tegner H
+- Frederiksen P
+- Esbensen BA
+- Juhl C
+year: 2018
+venue: Clin J Pain 34(8):778-786
+doi: 10.1097/AJP.0000000000000594
+pmid: '29443723'
+url: https://pubmed.ncbi.nlm.nih.gov/29443723/
+design: meta-analysis
+population: RCTs in which at least half the patients had chronic LBP; neurophysiological pain education vs no intervention or usual care
+sample:
+  studies: 7
+  participants: null
+read_level: abstract
+licence:
+  spdx: CC-BY-NC-ND-4.0
+  reuse: summarise
+findings:
+- claim: Neurophysiological pain education reduces pain slightly compared with no intervention or usual care, below the size most patients would notice.
+  effect: Pain (0-10) after treatment WMD -1.03 (95% CI -1.52 to -0.55), authors' GRADE moderate; at 3 months -1.09 (-2.17 to 0.00). Disability SMD -0.47 (-0.80 to -0.13) after treatment, low; -0.38 (-0.74 to -0.02) at 3 months
+  grade: promising
+  certainty: moderate
+  caveats: About 10 points on 0-100, under the protocol's 15-point pain MID. 6 of 7 trials rated low quality by the authors (risk of bias); kept at promising for imprecision at 3 months. Read in abstract only.
+- claim: Pain education did not clearly reduce kinesiophobia.
+  effect: Tampa Scale WMD -5.73 (-13.60 to 2.14) after treatment; -0.94 (-6.28 to 4.40) at 3 months
+  grade: speculative
+  caveats: Wide CIs (imprecision), few trials, risk of bias. Read in abstract only.
+limitations:
+- Seven trials, six of low quality.
+topics:
+- pain-science/education
+cited_in: [research/theses/spinal-rehab/notes/pain-and-education.md]
+checked:
+  date: '2026-12-10'
+  by: research run R3S
+  notes: Abstract read from PubMed 29443723.

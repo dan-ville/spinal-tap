@@ -1,0 +1,53 @@
+id: thiveos-2024-cft-meta
+title: 'Cognitive Functional Therapy for Chronic Low Back Pain: A Systematic Review and Meta-Analysis'
+authors:
+- Thiveos L
+- Kent P
+- Pocovi NC
+- O'Sullivan P
+- Hancock MJ
+year: 2024
+venue: Phys Ther 104(12):pzae128
+doi: 10.1093/ptj/pzae128
+pmid: '39236249'
+url: https://pubmed.ncbi.nlm.nih.gov/39236249/
+design: meta-analysis
+population: Adults with chronic non-specific LBP in RCTs of cognitive functional therapy (CFT) vs usual care or another treatment (manual therapy and exercise, group exercise and education, movement-system-impairment treatment); search to October 2023
+sample:
+  studies: 7
+  participants: 1011
+read_level: full-text
+licence:
+  spdx: CC-BY-NC-4.0
+  reuse: summarise
+findings:
+- claim: CFT probably reduces disability and pain more than usual care or other physiotherapy treatments at 6 to 12 months.
+  effect: '0-100 scales, positive favours CFT, medium term (6 trials, n = 975): disability MD 10.6 (95% CI 6.6 to 14.6), pain 13.7 (9.3 to 18.2), both moderate certainty. Short term (4 trials): disability 10.8 (6.6 to 14.9), pain 13.8 (5.5 to 22.2), low'
+  grade: established
+  certainty: moderate
+  caveats: Authors' GRADE. Direction firm; the size straddles the protocol's MIDs (10 for function, 15 for pain), so 'clinically important' is not established (imprecision). Three of five authors developed CFT or ran its main trial (RESTORE); the review's own risk-of-bias calls are more favourable than Devonshire 2023's (see devonshire-2023-cft-meta). Unblinded self-reported outcomes (Proposal A).
+- claim: Against active treatments only (excluding usual care), CFT still reduces disability more, by a smaller amount.
+  effect: 'Disability MD: short term 9.5 (5.0 to 14.0), medium 9.1 (5.4 to 12.8), long term 5.3 (1.3 to 9.2); moderate certainty'
+  grade: established
+  certainty: moderate
+  caveats: As finding 0. Long-term difference is under the 10-point MID. The pain advantage over active treatments was low certainty.
+- claim: At 12 months or more, CFT's advantage on disability is smaller and less certain, and on pain it is not clear.
+  effect: 'Long term (4 trials, n = 804): disability 8.8 (1.8 to 15.9), low; pain 7.8 (-0.2 to 15.8), low'
+  grade: promising
+  certainty: low
+  caveats: Authors rate low (imprecision, inconsistency).
+- claim: CFT increases pain self-efficacy at 6 to 12 months and beyond.
+  effect: 'Pain Self-Efficacy (0-100 converted): MD 12.3 (8.4 to 16.2) medium term, 12.5 (8.6 to 16.5) long term; 2 trials, n = 535; high certainty'
+  grade: established
+  certainty: high
+  caveats: Two trials only, one of them RESTORE; authors' rating.
+limitations:
+- Seven trials; one (rowers) excluded from pooling; variable therapist training and competency checks across trials.
+- Authors include CFT's developers.
+topics:
+- low-back-pain/psychologically-informed-care
+cited_in: [research/theses/spinal-rehab/notes/pain-and-education.md]
+checked:
+  date: '2026-12-10'
+  by: research run R3S
+  notes: 'Full text read from PMC (PMC11649759, CC BY-NC): methods (GRADE rules), results, Table 3 (all contrasts), discussion.'
