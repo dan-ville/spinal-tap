@@ -1,0 +1,42 @@
+id: jenkins-2025-long-term-nonsurgical
+title: 'Long-term effectiveness of non-surgical interventions for chronic low back pain: a systematic review and meta-analysis'
+authors:
+- Jenkins HJ
+- Corrêa L
+- Brown BT
+- Ferreira GE
+- Nim C
+- Aspinall SL
+- Wareham D
+- Choi J
+- Maher CG
+- Hancock MJ
+year: 2025
+venue: Lancet Rheumatol 7(9):e607-e617
+doi: 10.1016/S2665-9913(25)00064-5
+pmid: '40449512'
+url: https://pubmed.ncbi.nlm.nih.gov/40449512/
+design: meta-analysis
+population: Adults with chronic LBP in RCTs of non-surgical interventions with outcomes at 1-2 years or later, vs placebo, adjuvant, no intervention or usual care; search to May 2024
+sample:
+  studies: 75
+  participants: 15395
+read_level: abstract
+licence:
+  spdx: 'publisher: unknown'
+  reuse: link
+findings:
+- claim: At 1-2 years, cognitive behavioural therapy and mindfulness probably still reduce pain and disability a little in chronic non-specific LBP; few other treatments show a long-term effect.
+  effect: 'Long term (1-2 years), 0-100 scales: CBT pain MD -7.2 (95% CI -9.8 to -4.6), disability -5.7 (-7.7 to -3.7); mindfulness pain -10.0 (-14.4 to -5.6), disability -9.3 (-14.4 to -4.1); goal setting disability -8.3 (-12.8 to -3.9); moderate certainty. Very long term (2 years or more): multidisciplinary care pain -10.1 and exercise disability -10.2, low certainty'
+  grade: established
+  certainty: moderate
+  caveats: Authors' GRADE moderate (rule 3 allows it from the abstract). Every long-term effect is below the protocol's MIDs (15 pain, 10 function); 68% of trials at high risk of bias. Comparators include usual care and no intervention, so these are not add-on effects over exercise. Read in abstract only.
+limitations:
+- Pain education and CFT are not named in the abstract's long-term results.
+topics:
+- low-back-pain/psychologically-informed-care
+cited_in: [research/theses/spinal-rehab/verification/pain-and-education.md]
+checked:
+  date: '2026-12-10'
+  by: research run R3V
+  notes: Abstract read from PubMed 40449512, found in R3V's forward-citation screen of kent-2023-restore.

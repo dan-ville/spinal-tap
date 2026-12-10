@@ -1,0 +1,36 @@
+id: hrkac-2022-graded-activity-vs-set
+title: 'Comparison of supervised exercise therapy with or without biopsychosocial approach for chronic nonspecific low back pain: a randomized controlled trial'
+authors:
+- Hrkać A
+- Bilić D
+- Černy-Obrdalj E
+- Baketarić I
+- Puljak L
+year: 2022
+venue: BMC Musculoskelet Disord 23(1):966
+doi: 10.1186/s12891-022-05908-3
+pmid: '36348309'
+url: https://pubmed.ncbi.nlm.nih.gov/36348309/
+design: rct
+population: 'Adults (18 or over) in primary care in Mostar, Bosnia and Herzegovina, with chronic non-specific LBP for 3 months or more and pain at least 40/100; baseline RMDQ about 9/24; no exercise programme in the past 6 months'
+sample:
+  studies: null
+  participants: 180
+read_level: full-text
+licence:
+  spdx: CC-BY-4.0
+  reuse: copy
+findings:
+- claim: In chronic LBP, graded activity (time-contingent quotas with cognitive-behavioural principles) gave slightly better pain and disability than the same group exercises progressed by pain (kept mostly pain-free) at 3 and 6 months, though not at the end of the 4-week programme.
+  effect: 'Graded activity minus pain-contingent supervised exercise, ITT: pain (VAS 0-100) end of treatment -1.6 (95% CI -8.0 to 4.9); 3 months -6.6 (-12.5 to -0.6); 6 months -6.6 (-12.5 to -0.7). RMDQ (0-24) 3 months -1.6 (-3.5 to 0.4); 6 months -2.5 (-4.5 to -0.6). Both beat usual care by about 20 points of pain at the end of treatment'
+  grade: speculative
+  caveats: 'Single trial (imprecision; every difference is under the 15-point pain MID); participants and therapists unblinded and outcomes self-reported (risk of bias, Proposal A); the arms differ in more than contingency (graded activity also used individual quotas, goal setting and operant reinforcement), so the contrast is not pain-contingent vs time-contingent progression alone (indirectness). Classed as painful vs non-painful exercise in tran-2025-painful-exercise-update.'
+limitations:
+- Programme only 4 weeks (8 sessions); follow-up 6 months; harms not reported.
+topics:
+- low-back-pain/exercise-and-pain
+cited_in: []
+checked:
+  date: '2026-12-10'
+  by: research run R3V
+  notes: 'Full text read from PMC (PMC9641911, CC BY): methods (Table 1 contrasts the arms: time- vs pain-contingent, quotas, pain-free exercise in SET), Table 3 (pain) and Table 4 (RMDQ). Found as one of the three LBP trials in Tran 2025; closest thing to a head-to-head test of the contingency rule (Q7).'

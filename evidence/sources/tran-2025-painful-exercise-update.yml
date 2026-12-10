@@ -13,25 +13,36 @@ doi: 10.2519/jospt.2025.13253
 pmid: '40699606'
 url: https://pubmed.ncbi.nlm.nih.gov/40699606/
 design: meta-analysis
-population: Adults with chronic musculoskeletal pain in RCTs comparing painful with non-painful exercise; search October 2016 to May 2024 (updates smith-2017-painful-exercise)
+population: 'Adults with chronic (over 3 months) musculoskeletal pain in RCTs comparing exercise where pain was allowed, tolerated or encouraged with exercise kept pain-free; 16 trials: shoulder 8, lower limb 5, low back 3 (Aasa 2015 deadlift vs motor control; Macedo 2012 graded activity vs motor control; Hrkać 2022 graded activity vs pain-contingent supervised exercise). Search October 2016 to May 2024 (updates smith-2017-painful-exercise)'
 sample:
   studies: 16
-  participants: null
-read_level: abstract
+  participants: 1026
+read_level: full-text
 licence:
-  spdx: 'publisher: paywalled; accepted manuscript in the UNSW repository (per OpenAlex)'
+  spdx: 'publisher: paywalled; accepted manuscript in the UNSW repository (hdl 1959.4/105795)'
   reuse: link
 findings:
-- claim: Whether painful or non-painful exercise gives better pain and disability outcomes in chronic musculoskeletal pain is unclear; neither has been shown better.
-  effect: No difference in pain or disability at short, medium or long term, or in catastrophising or fear avoidance short term; wide CIs; all trials high risk of bias; certainty very low to low
+- claim: Exercise in which pain is allowed gives pain outcomes no different from pain-free exercise, in the short, medium or long term.
+  effect: 'Pain on 0-100, painful minus non-painful: short term MD -1.26 (95% CI -4.53 to 2.31, as printed), I2 38%; medium term -0.36 (-5.41 to 4.68); long term 2.03 (-2.50 to 6.56); all low certainty. No subgroup difference by body region (shoulder, back, lower limb)'
+  grade: promising
+  certainty: low
+  caveats: 'Authors'' GRADE low (risk of bias: every trial high, unblinded self-report; indirectness). Only 3 of 16 trials in LBP, and in two of them (Macedo 2012, Hrkać 2022) the "painful" arm was graded activity, so pain permission is mixed with time-contingent progression and behavioural methods. Only 5 trials used near-identical exercises in both arms. The printed short-term CI is asymmetric about -1.26 (probably a typo in one bound); either way it sits well inside the 15-point MID.'
+- claim: Whether pain is allowed during exercise makes no clear difference to disability, pain catastrophising or fear avoidance.
+  effect: 'Disability SMD: short term -0.21 (-0.48 to 0.06), I2 62%, very low; medium -0.12 (-0.55 to 0.30), very low; long term 0.07 (-0.10 to 0.25), low. Short-term catastrophising MD -0.21 (-1.81 to 1.38) on 0-52, fear avoidance SMD -0.29 (-0.72 to 0.13), very low'
   grade: speculative
-  caveats: Authors' certainty very low to low (risk of bias, imprecision). Conditions mixed; how many trials were in LBP is not in the abstract. Supersedes Smith 2017's small short-term pain benefit. Read in abstract only.
+  certainty: very-low
+  caveats: Authors' GRADE very low (risk of bias, inconsistency, indirectness).
+- claim: Adverse events were few, minor and similar whether or not pain was allowed, but only 9 of 16 trials recorded them.
+  effect: 'Aasa 2015: 2 of 35 events in the deadlift (painful) arm, 0 of 35 in the motor control arm; Macedo 2012: 17 of 86 vs 19 of 86 mild events (mostly temporary pain flare)'
+  grade: speculative
+  caveats: Narrative synthesis only; incomplete reporting.
 limitations:
-- Search from 2016; results to be read with Smith 2017.
+- Prescriptions of painful exercise varied (pain ceiling, time allowed for pain to settle); no trial compared those rules with each other.
+- Mostly shoulder trials; the authors say the effect in LBP is still largely unclear.
 topics:
 - low-back-pain/exercise-and-pain
 cited_in: [research/theses/spinal-rehab/notes/pain-and-education.md]
 checked:
   date: '2026-12-10'
-  by: research run R3S
-  notes: Abstract read from PubMed 40699606. Accepted manuscript at UNSW (hdl 1959.4/105795) not reached in R3S.
+  by: research runs R3S and R3V
+  notes: 'R3S: abstract read from PubMed 40699606. R3V: accepted manuscript read in full from the UNSW repository (Word file via the DSpace API; methods, results, discussion, reference list). Supplementary tables and forest plots (OSF) not read, so per-region estimates are not recorded. Finding 0 regraded from speculative to promising: the authors rate pain low, not very low; disability is very low (finding 1).'

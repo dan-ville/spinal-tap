@@ -9,18 +9,19 @@ url: https://pubmed.ncbi.nlm.nih.gov/37146623/
 design: rct
 population: "Adults in Australia with low back pain for more than 3 months and at least moderate pain-related activity limitation; 20 primary care physiotherapy clinics"
 sample: {studies: null, participants: 492}
-read_level: abstract
+read_level: full-text
 licence: {spdx: "open access at the publisher (OpenAlex: other-oa); CC BY 4.0 per sources.yml, not confirmed", reuse: summarise}
 findings:
   - claim: "Cognitive functional therapy, with or without movement-sensor biofeedback, reduced activity limitation more than usual care at 13 weeks, with similar effects at 52 weeks."
-    effect: "RMDQ (0-24) mean difference vs usual care at 13 weeks: CFT -4.6 (95% CI -5.9 to -3.4); CFT plus biofeedback -4.6 (-5.8 to -3.3)"
+    effect: "RMDQ (0-24) mean difference vs usual care at 13 weeks: CFT -4.6 (95% CI -5.9 to -3.4); CFT plus biofeedback -4.6 (-5.8 to -3.3). At 52 weeks: -4.8 (-6.0 to -3.5) and -5.4 (-6.6 to -4.1). Pain (0-10, mean of 3 items) at 52 weeks -1.4 (-1.9 to -1.0) and -1.8 (-2.3 to -1.4); pain self-efficacy +8.1 and +8.8 (0-60). 85% completed the 13-week outcome"
     grade: promising
-    caveats: "One trial; therapists and patients were not masked. Spinal Tap's card gives -4.7 for CFT plus biofeedback; the abstract says -4.6."
+    caveats: "One trial; therapists and patients were not masked and the outcomes are self-reported (Proposal A); comparator usual care. CFT training was 80 hours of workshops plus online resources and mentoring, with competency checks, run by CFT's developers. Pain differences sit around the 1.5-point MID. Spinal Tap's card gave -4.7 for CFT plus biofeedback; the trial says -4.6."
   - claim: "Both CFT arms gained more QALYs than usual care and cost society less."
     effect: "Societal cost difference: CFT -AU$5276 (-10 529 to -24); CFT plus biofeedback -AU$8211 (-12 923 to -3500)"
     grade: promising
 limitations:
   - "Single trial in Australian primary care; unmasked; self-reported primary outcome. Biofeedback added no clinical benefit over CFT alone."
+  - "33% declined consent for Medicare and PBS data, which limits the cost analysis."
 topics: [low-back-pain/psychologically-informed-care]
 cited_in: [apps/spinal-tap/src/content/articles/pain-science/graded-exposure.mdx, apps/spinal-tap/src/content/articles/pain-science/sensitization.mdx, apps/spinal-tap/src/content/articles/rehab/cognitive-functional-therapy.mdx, apps/spinal-tap/src/content/articles/self-coaching/the-log.mdx, research/theses/spinal-rehab/notes/pain-and-education.md, research/theses/spinal-rehab/protocol.md]
-checked: {date: 2026-12-07, by: "research runs E1 and E2", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 37146623. OpenAlex lists the article as open access ('other-oa'), not as CC BY; licence kept at summarise until confirmed. E2: evidence card kent-2023-restore maps to finding 0; card certainty 'high' was Spinal Tap's own judgement for a single trial; grade 'promising' kept. The card's -4.7 for CFT plus biofeedback disagrees with the abstract (-4.6). | R3S (2026-12-10): the 3-year follow-up is recorded as hancock-2025-restore-3yr; pooled CFT evidence in thiveos-2024-cft-meta and niederer-2026-tailored-exercise-nma."}
+checked: {date: 2026-12-07, by: "research runs E1 and E2", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 37146623. OpenAlex lists the article as open access ('other-oa'), not as CC BY; licence kept at summarise until confirmed. E2: evidence card kent-2023-restore maps to finding 0; card certainty 'high' was Spinal Tap's own judgement for a single trial; grade 'promising' kept. The card's -4.7 for CFT plus biofeedback disagrees with the abstract (-4.6). | R3S (2026-12-10): the 3-year follow-up is recorded as hancock-2025-restore-3yr; pooled CFT evidence in thiveos-2024-cft-meta and niederer-2026-tailored-exercise-nma. | R3V (2026-12-10): accepted manuscript read in full from the University of Southern Denmark repository (findresearcher.sdu.dk, CC BY-NC-ND for that copy): Table 2, methods (training), follow-up. 13-week numbers confirmed; 52-week numbers added."}

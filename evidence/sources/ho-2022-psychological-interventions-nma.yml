@@ -26,12 +26,12 @@ licence:
   reuse: summarise
 findings:
 - claim: Pain education added to physiotherapy care (mainly exercise) improves physical function and pain more than physiotherapy care alone at the end of treatment.
-  effect: 'Network SMD vs physiotherapy care alone, post-intervention: function 0.62 (95% CI 0.08 to 1.17; about 12 points on 0-100), pain 0.91 (0.37 to 1.45); both moderate certainty (CINeMA). Pain at 2-6 months 1.04 (0.19 to 1.88), moderate'
+  effect: 'Network SMD vs physiotherapy care alone, post-intervention: function 0.62 (95% CI 0.08 to 1.17; about 12 points on 0-100), pain 0.91 (0.37 to 1.45); both moderate certainty (CINeMA). Short term (2 to under 6 months after treatment): pain 1.04 (0.19 to 1.88), moderate; function 0.63 (0.25 to 1.00), low (0.85, 0.56 to 1.15, after resolving inconsistency)'
   grade: established
   certainty: moderate
   caveats: 'Authors'' CINeMA rating. The direction is firm; the size is not: the function CI runs from trivial (0.08) to large, so whether it clears the protocol''s 10-point MID is uncertain (imprecision). Most trials had ''some concerns'' for risk of bias (unblinded self-report, Proposal A). ''Pain education'' is a node that includes pain neuroscience education among other education programmes. Indirect to lifters.'
 - claim: 'The added benefit of pain education fades: by 6-12 months after treatment the function effect is no longer clear, and no trial measured it beyond a year.'
-  effect: 'Function at 6-12 months: SMD 0.67 (-0.03 to 1.37), low certainty; sensitivity analysis 0.39 (-0.17 to 0.95). Pain at 6-12 months 0.41 (0.13 to 0.95), moderate, below the review''s 0.5 threshold for clinical importance. No long-term (12 months or more) data'
+  effect: 'Function at 6-12 months: SMD 0.67 (-0.03 to 1.37), low certainty; sensitivity analysis 0.39 (-0.17 to 0.95). Pain at 6-12 months 0.41 (0.13 to 0.95), moderate, below the review''s 0.5 threshold for clinical importance. No long-term (12 months or more) data. The pain CI is printed asymmetric about 0.41 (0.13 to 0.95), probably a typo in one bound'
   grade: promising
   certainty: low
   caveats: Authors rate low (imprecision, inconsistency at short and mid-term resolved by sensitivity analysis).
@@ -44,7 +44,7 @@ findings:
   effect: 'Pain, 6-12 months: SMD 1.01 (0.41 to 1.60), high certainty; post-intervention 1.08 (0.22 to 1.94), low'
   grade: established
   certainty: high
-  caveats: Authors' rating. Which programmes the 'behavioural' node holds (operant graded activity, for example) is in the protocol paper and supplementary B, not read here; R3V to check before chapter 3 uses this for graded activity.
+  caveats: "Authors' rating. The 'behavioural therapy' node is defined (Table 1) as approaches that remove positive reinforcement of pain behaviours and promote health behaviours without cognitive strategies, i.e. operant approaches such as graded activity; the trial list (supplementary B) was not read. Short-term pain 2.15 (0.27 to 4.03) could not be checked for inconsistency (node disconnected); long term 0.86 (-1.12 to 2.84), not significant."
 limitations:
 - 'Network meta-analysis: many comparisons rest on indirect evidence; inconsistency at short and mid-term was resolved by sensitivity analyses.'
 - Clinical importance set at SMD 0.5, not the protocol's 15-point (pain) and 10-point (function) MIDs.
@@ -55,4 +55,4 @@ cited_in: [research/theses/spinal-rehab/notes/pain-and-education.md]
 checked:
   date: '2026-12-10'
   by: research run R3S
-  notes: 'Full text read from PMC (PMC8965745, CC BY-NC): methods, results for function, pain and fear avoidance, limitations. Supplementary files not read.'
+  notes: 'Full text read from PMC (PMC8965745, CC BY-NC): methods, results for function, pain and fear avoidance, limitations. Supplementary files not read. | R3V (2026-12-10): full text re-read (PMC XML); every recorded number matches the text; time windows confirmed (post-intervention under 2 months, short term 2-6, mid-term 6-12, long term 12 or more months after treatment); node definitions read in Table 1 (the pain education node is broader than PNE: any education aimed at reconceptualising pain, including biomechanical explanations); short-term function and the printed pain CI noted.'

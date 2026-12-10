@@ -18,16 +18,16 @@ population: Adults with chronic LBP in RCTs of CFT; search to March 2022
 sample:
   studies: 5
   participants: 507
-read_level: abstract
+read_level: full-text
 licence:
   spdx: CC-BY (accepted manuscript in the UNSW repository, per OpenAlex)
   reuse: summarise
 findings:
 - claim: Before RESTORE, the evidence that CFT beats manual therapy plus core exercise was very uncertain.
-  effect: 'CFT vs manual therapy plus core exercise (2 trials, n = 265): pain MD -1.02/10 (95% CI -14.75 to 12.70), disability -6.95/100 (-58.58 to 44.68); very low certainty; all studies high risk of bias'
+  effect: 'CFT vs manual therapy plus core exercise (2 trials; 238 analysed at end of treatment): pain MD -1.02 on 0-10 (95% CI -14.75 to 12.70; I2 94%), disability -6.95 on 0-100 (-58.58 to 44.68); 12 months pain -0.55 (-12.62 to 11.52); very low certainty; all studies high risk of bias'
   grade: speculative
   certainty: very-low
-  caveats: Authors' rating (risk of bias, imprecision with the Hartung-Knapp adjustment on 2 trials). Superseded in size by Thiveos 2024, which added RESTORE and later trials; the two reviews judged risk of bias differently. Read in abstract only.
+  caveats: "Authors' rating: down two levels for risk of bias (every trial high, because participants rated their own outcomes unblinded and analyses were not prespecified), one each for imprecision (under 400 people), inconsistency and indirectness. The CIs are wider than the scale because the Hartung-Knapp adjustment on two discordant trials (Vibe Fersum 2013, Castro 2022) inflates them; they are as printed, not a unit error. Superseded in size by Thiveos 2024, which added RESTORE and later trials and excluded two of Devonshire's five (Khodadad, group CFT; Sheeran, conference abstract)."
 limitations:
 - Only 5 of 15 trials had data; RESTORE not yet published.
 topics:
@@ -36,4 +36,4 @@ cited_in: [research/theses/spinal-rehab/notes/pain-and-education.md]
 checked:
   date: '2026-12-10'
   by: research run R3S
-  notes: Abstract read from PubMed 36812100. A repository copy exists (UNSW); not read in R3S.
+  notes: 'Abstract read from PubMed 36812100 (R3S). R3V (2026-12-10): accepted manuscript read in full from the UNSW repository (Word file via the DSpace API): results, risk of bias, GRADE reasons. The pain CI is on 0-10 as recorded; n = 238 analysed at end of treatment (265 randomised).'
