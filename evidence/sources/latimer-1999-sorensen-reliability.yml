@@ -1,0 +1,40 @@
+id: latimer-1999-sorensen-reliability
+title: The reliability and validity of the Biering-Sorensen test in asymptomatic subjects and subjects reporting current or previous nonspecific low back pain
+authors:
+- Latimer J
+- Maher CG
+- Refshauge K
+- Colaco I
+year: 1999
+venue: Spine 24(20):2085-2089
+doi: 10.1097/00007632-199910150-00004
+pmid: '10543003'
+url: https://pubmed.ncbi.nlm.nih.gov/10543003/
+design: cross-sectional
+population: '63 adults: 23 with current non-specific LBP, 20 with a past episode, 20 never; two raters, two trials 15 minutes apart'
+sample:
+  studies: null
+  participants: 63
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: The Biering-Sørensen hold is reliable within a session in people with and without LBP, but its measurement error is 12 to 17 seconds.
+  effect: ICC(1,1) 0.88 (95% CI 0.73-0.95), SEM 11.6 s (current LBP); 0.77 (0.52-0.90), SEM 17.5 s (past LBP); 0.83 (0.62-0.93), SEM 17.4 s (asymptomatic)
+  grade: promising
+  caveats: 'Imprecision: about 20 per group, wide ICC intervals. Indirectness: trials 15 minutes apart, not between days as a monthly retest needs.'
+- claim: People with current or past LBP held the Biering-Sørensen position for less time than people who never had LBP.
+  effect: Asymptomatic group held significantly longer than both LBP groups (P < 0.05); group means are in the full text
+  grade: speculative
+  caveats: Case-control comparison in 63 people; no estimate of how well the time separates individuals (no AUC).
+limitations:
+- Abstract only; hold times by group are in the full text.
+- Same-session retest only.
+topics:
+- low-back-pain/assessment
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Abstract read from PubMed 10543003.

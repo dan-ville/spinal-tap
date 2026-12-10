@@ -1,0 +1,39 @@
+id: cuenca-garcia-2022-field-test-reliability
+title: 'Reliability of field-based fitness tests in adults: a systematic review'
+authors:
+- Cuenca-Garcia M
+- Marin-Jimenez N
+- Perez-Bey A
+- Sánchez-Oliva D
+- Camiletti-Moiron D
+- Alvarez-Gallardo IC
+- Ortega FB
+- Castro-Piñero J
+year: 2022
+venue: Sports Med 52(8):1961-1979
+doi: 10.1007/s40279-021-01635-2
+pmid: '35064915'
+url: https://pubmed.ncbi.nlm.nih.gov/35064915/
+design: systematic-review
+population: 129 reliability studies of field fitness tests in adults aged 19-64; search to June 2021; PROSPERO CRD42019118480
+sample:
+  studies: 129
+  participants: null
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: There is strong evidence that the Sørensen and sustained trunk flexion tests are highly reliable, and that the side bridge and prone bridge are moderately reliable.
+  effect: 'Strong evidence: Sørensen and trunk flexion sustained high reliability; bilateral side bridge and prone bridge moderate'
+  grade: promising
+  caveats: Abstract only; the review's own levels of evidence count studies and consistency, not GRADE.
+limitations:
+- Abstract only.
+topics:
+- low-back-pain/assessment
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Abstract read from PubMed 35064915.

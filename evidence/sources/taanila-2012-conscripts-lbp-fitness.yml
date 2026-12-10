@@ -1,0 +1,39 @@
+id: taanila-2012-conscripts-lbp-fitness
+title: Predictors of low back pain in physically active conscripts with special emphasis on muscular fitness
+authors:
+- Taanila HP
+- Suni JH
+- Pihlajamäki HK
+- Mattila VM
+- Ohrankämmen O
+- Vuorinen P
+- Parkkari JP
+year: 2012
+venue: Spine J 12(9):737-748
+doi: 10.1016/j.spinee.2012.01.006
+pmid: '22297262'
+url: https://pubmed.ncbi.nlm.nih.gov/22297262/
+design: cohort
+population: 982 Finnish male conscripts aged 18-28 followed through 6 months of military training
+sample:
+  studies: null
+  participants: 982
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: Young men with both low dynamic trunk endurance and low aerobic or push-up fitness had a higher risk of LBP during military training.
+  effect: 'Coimpairment of back-lift and push-up endurance: HR 2.8 (95% CI 1.4-5.9); cumulative LBP incidence 16%'
+  grade: speculative
+  caveats: 'Indirectness: dynamic back-lift repetitions, not the McGill holds; men only. Several combinations tested; single trunk tests alone not reported as predictors in the abstract.'
+limitations:
+- Abstract only.
+topics:
+- low-back-pain/assessment
+- low-back-pain/epidemiology
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Abstract read from PubMed 22297262.

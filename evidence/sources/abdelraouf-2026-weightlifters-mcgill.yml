@@ -1,0 +1,42 @@
+id: abdelraouf-2026-weightlifters-mcgill
+title: 'Evaluating raw versus body-weight-normalized McGill core endurance composite scores in recreational weightlifters: implications for strength and functional performance'
+authors:
+- Abdelraouf OR
+- Ali OI
+- Dawood RS
+- Ibrahim ZM
+- Alkhamees NH
+- Aboelela EM
+- Radwan RE
+year: 2026
+venue: BMC Sports Sci Med Rehabil 18
+doi: 10.1186/s13102-026-01951-y
+pmid: '42844628'
+url: https://pubmed.ncbi.nlm.nih.gov/42844628/
+design: cross-sectional
+population: 70 recreational resistance-trained adults (40 men, 30 women) aged 18-30 with at least 2 years' training, no current pain, split by BMI 28.2
+sample:
+  studies: null
+  participants: 70
+read_level: full-text
+licence:
+  spdx: CC-BY-NC-ND-4.0
+  reuse: summarise
+findings:
+- claim: In recreational lifters the flexor hold is longer than the extensor hold and each side bridge is about 60% of the extensor hold.
+  effect: 'Lower-BMI group: flexor 196 s, extensor 146 s, side bridges 88-90 s; higher-BMI group: 190, 140, 84-87 s (flexor/extensor about 1.35, side bridge/extensor about 0.61)'
+  grade: speculative
+  caveats: 'Indirectness: men and women pooled; one sample. The SDs (about 12-30 s) are much narrower than in other samples, which R5V should check. Ratios computed here from means.'
+- claim: Raw McGill composite time tracks absolute squat and bench strength; body-weight-normalised time tracks relative strength and jumping.
+  effect: Raw composite r = 0.71 with back squat 1RM; normalised r = 0.70 with relative squat
+  grade: speculative
+  caveats: Cross-sectional correlations in 70 people.
+limitations: []
+topics:
+- low-back-pain/assessment
+- low-back-pain/athletes
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Full text read (PMC13643958, CC BY-NC-ND 4.0). The only sample of lifters found in R5S. Ratios computed from group means.

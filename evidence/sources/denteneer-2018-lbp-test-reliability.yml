@@ -1,0 +1,41 @@
+id: denteneer-2018-lbp-test-reliability
+title: 'Reliability of physical functioning tests in patients with low back pain: a systematic review'
+authors:
+- Denteneer L
+- Van Daele U
+- Truijen S
+- De Hertogh W
+- Meirte J
+- Stassijns G
+year: 2018
+venue: Spine J 18(1):190-207
+doi: 10.1016/j.spinee.2017.08.257
+pmid: '28882521'
+url: https://pubmed.ncbi.nlm.nih.gov/28882521/
+design: systematic-review
+population: 20 studies of 38 physical tests in people with LBP; search to June 2017; COSMIN quality
+sample:
+  studies: 20
+  participants: null
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: In people with LBP, the extensor and flexor endurance holds have good test-retest reliability by ICC.
+  effect: Extensor endurance ICC 0.93-0.97; flexor endurance 0.90-0.97 (test-retest); Biering-Sørensen inter-rater 0.88-0.99
+  grade: promising
+  caveats: Abstract only; ICC is relative reliability; side bridge not reported in the abstract.
+- claim: None of the 38 tests showed good intra-rater reliability once study quality and protocol consistency were taken into account.
+  effect: No test concluded to have good intra-rater reliability
+  grade: promising
+  caveats: Abstract only; the reasons per test are in the full text.
+limitations:
+- Abstract only.
+topics:
+- low-back-pain/assessment
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Abstract read from PubMed 28882521.

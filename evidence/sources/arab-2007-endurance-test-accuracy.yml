@@ -1,0 +1,35 @@
+id: arab-2007-endurance-test-accuracy
+title: Sensitivity, specificity and predictive value of the clinical trunk muscle endurance tests in low back pain
+authors:
+- Arab AM
+- Salavati M
+- Ebrahimi I
+- Ebrahim Mousavi M
+year: 2007
+venue: Clin Rehabil 21(7):640-647
+doi: 10.1177/0269215507076353
+pmid: '17702706'
+url: https://pubmed.ncbi.nlm.nih.gov/17702706/
+design: cross-sectional
+population: '200 adults in Tehran: 50 men and 50 women with LBP, 50 and 50 without; five static endurance tests'
+sample:
+  studies: null
+  participants: 200
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: Of five static trunk endurance tests, the prone double straight-leg raise separated people with and without LBP best; the Sørensen test did less well.
+  effect: Accuracy figures in the full text
+  grade: speculative
+  caveats: Case-control design inflates accuracy; abstract gives no numbers; 'predictive value' here is cross-sectional.
+limitations:
+- Abstract only.
+topics:
+- low-back-pain/assessment
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Abstract read from PubMed 17702706.

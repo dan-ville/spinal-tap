@@ -1,0 +1,38 @@
+id: mcgill-2015-police-back-injury
+title: Can fitness and movement quality prevent back injury in elite task force police officers? A 5-year longitudinal study
+authors:
+- McGill S
+- Frost D
+- Lam T
+- Finlay T
+- Darby K
+- Cannon J
+year: 2015
+venue: Ergonomics 58(10):1682-1689
+doi: 10.1080/00140139.2015.1035760
+pmid: '25952105'
+url: https://pubmed.ncbi.nlm.nih.gov/25952105/
+design: cohort
+population: 53 elite police officers followed 5 years; 14 back injuries
+sample:
+  studies: null
+  participants: 53
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: Torso endurance, strength, hip range and movement quality together predicted later back injury only modestly; no single measure was enough.
+  effect: 'Seven-variable model: sensitivity 64%, specificity 95%; authors call prediction ''not high'''
+  grade: speculative
+  caveats: 'Imprecision: 14 injuries for a seven-variable model (overfitting); no validation sample.'
+limitations:
+- Abstract only.
+topics:
+- low-back-pain/assessment
+- low-back-pain/athletes
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Abstract read from PubMed 25952105.

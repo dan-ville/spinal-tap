@@ -1,0 +1,39 @@
+id: gruther-2009-clbp-endurance-accuracy
+title: Diagnostic accuracy and reliability of muscle strength and endurance measurements in patients with chronic low back pain
+authors:
+- Gruther W
+- Wick F
+- Paul B
+- Leitner C
+- Posch M
+- Matzner M
+- Crevenna R
+- Ebenbichler G
+year: 2009
+venue: J Rehabil Med 41(8):613-619
+doi: 10.2340/16501977-0391
+pmid: '19565154'
+url: https://pubmed.ncbi.nlm.nih.gov/19565154/
+design: cross-sectional
+population: 32 adults with chronic LBP, 19 healthy controls and 15 with chronic headache, matched for age, sex and BMI; retest after 3 weeks
+sample:
+  studies: null
+  participants: 66
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: The Biering-Sørensen test separated people with chronic LBP from healthy controls well and showed no learning effect on retest.
+  effect: AUC 0.93; no learning effect over 3 weeks (dynamometer tests did show learning effects)
+  grade: speculative
+  caveats: Case-control design with small groups inflates accuracy; not a test of prediction.
+limitations:
+- Abstract only.
+topics:
+- low-back-pain/assessment
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Abstract read from PubMed 19565154.

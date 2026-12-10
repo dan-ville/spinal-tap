@@ -1,0 +1,35 @@
+id: mannion-2011-psychology-sorensen
+title: The relationship between psychological factors and performance on the Biering-Sørensen back muscle endurance test
+authors:
+- Mannion AF
+- O'Riordan D
+- Dvorak J
+- Masharawi Y
+year: 2011
+venue: Spine J 11(9):849-857
+doi: 10.1016/j.spinee.2011.08.004
+pmid: '21903483'
+url: https://pubmed.ncbi.nlm.nih.gov/21903483/
+design: cross-sectional
+population: 148 adults with chronic non-specific LBP at the baseline of an exercise trial
+sample:
+  studies: null
+  participants: 148
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: In chronic LBP, part of a short Biering-Sørensen time reflects psychological factors rather than muscle fatigue.
+  effect: Psychological disturbance and negative back beliefs explained 22.3% of the variance in 'underperformance' (actual minus EMG-predicted time)
+  grade: promising
+  caveats: Abstract only; the EMG-predicted time is a modelling assumption.
+limitations:
+- Abstract only.
+topics:
+- low-back-pain/assessment
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Abstract read from PubMed 21903483.

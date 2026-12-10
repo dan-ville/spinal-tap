@@ -1,0 +1,40 @@
+id: juan-recio-2022-side-bridge-validity
+title: Is the side bridge test valid and reliable for assessing trunk lateral flexor endurance in recreational female athletes?
+authors:
+- Juan-Recio C
+- Prat-Luri A
+- Galindo A
+- Manresa-Rocamora A
+- Barbado D
+- Vera-Garcia FJ
+year: 2022
+venue: Biology (Basel) 11(7):1043
+doi: 10.3390/biology11071043
+pmid: '36101422'
+url: https://pubmed.ncbi.nlm.nih.gov/36101422/
+design: cross-sectional
+population: 24 physically active women aged about 25; one-week test-retest with surface EMG of eight muscles
+sample:
+  studies: null
+  participants: 24
+read_level: full-text
+licence:
+  spdx: CC-BY-4.0
+  reuse: copy
+findings:
+- claim: The side bridge has good relative but poor absolute reliability between sessions one week apart.
+  effect: ICC(3,1) 0.81; typical error 10.95 s; mean time fell from about 75 s to 69 s between sessions (P = 0.015)
+  grade: promising
+  caveats: 'Imprecision: 24 women. Indirectness: women only.'
+- claim: Side bridge time depends partly on the shoulder and on body size, not only on the trunk lateral flexors.
+  effect: Time predicted by external oblique and deltoid fatigue (adjusted R² 0.67) and by body mass and trunk height (R² 0.22); deltoids fatigued as fast as the obliques
+  grade: speculative
+  caveats: Small sample; EMG fatigue indices as a validity criterion.
+limitations: []
+topics:
+- low-back-pain/assessment
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: 'Full text read (PMC9312545, CC BY 4.0). '

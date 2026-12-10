@@ -1,0 +1,35 @@
+id: keller-2001-sorensen-critical-difference
+title: 'Reliability of the isokinetic trunk extensor test, Biering-Sørensen test, and Astrand bicycle test: assessment of intraclass correlation coefficient and critical difference in patients with chronic
+  low back pain and healthy individuals'
+authors:
+- Keller A
+- Hellesnes J
+- Brox JI
+year: 2001
+venue: Spine 26(7):771-777
+doi: 10.1097/00007632-200104010-00017
+pmid: '11295899'
+url: https://pubmed.ncbi.nlm.nih.gov/11295899/
+design: cross-sectional
+population: 31 adults with chronic LBP and 31 age- and sex-matched healthy adults; three sessions 5-10 days apart, same examiner and time of day
+sample:
+  studies: null
+  participants: 62
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: Between days, a person's Biering-Sørensen time must change by more than about half to exceed measurement error, even when its ICC is high.
+  effect: Critical difference 57% (chronic LBP) and 54% (healthy); ICC 0.93-0.98 in patients, lower in healthy for the Sørensen test
+  grade: promising
+  caveats: 'Imprecision: 31 per group, one examiner. The authors argue the critical difference is the better reliability measure because ICC can mislead.'
+limitations:
+- Abstract only.
+topics:
+- low-back-pain/assessment
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Abstract read from PubMed 11295899.

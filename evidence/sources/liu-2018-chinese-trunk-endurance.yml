@@ -1,0 +1,36 @@
+id: liu-2018-chinese-trunk-endurance
+title: Trunk muscle endurance in Chinese adults
+authors:
+- Liu F
+- Jones AYM
+- Evans K
+- Tsang RCC
+- Ao L
+year: 2018
+venue: J Back Musculoskelet Rehabil 31(4):593-602
+doi: 10.3233/BMR-170872
+pmid: '30103298'
+url: https://pubmed.ncbi.nlm.nih.gov/30103298/
+design: cross-sectional
+population: 188 Chinese adults aged 20-59, with and without LBP history; Biering-Sørensen, plank and both side bridges
+sample:
+  studies: null
+  participants: 188
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: A summed endurance time separated people with and without LBP only modestly.
+  effect: 'Sum of four holds: AUC 0.723; cut-off 288 s, sensitivity and specificity 0.75'
+  grade: speculative
+  caveats: Cross-sectional (cannot show prediction); one sample; AUC just above the protocol's 0.7 usefulness line, with no CI in the abstract.
+limitations:
+- Abstract only.
+topics:
+- low-back-pain/assessment
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Abstract read from PubMed 30103298.

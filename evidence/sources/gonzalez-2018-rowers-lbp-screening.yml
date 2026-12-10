@@ -1,0 +1,36 @@
+id: gonzalez-2018-rowers-lbp-screening
+title: Musculoskeletal screening to identify female collegiate rowers at risk for low back pain
+authors:
+- Gonzalez SL
+- Diaz AM
+- Plummer HA
+- Michener LA
+year: 2018
+venue: J Athl Train 53(12):1173-1180
+doi: 10.4085/1062-6050-50-17
+pmid: '30525938'
+url: https://pubmed.ncbi.nlm.nih.gov/30525938/
+design: cohort
+population: 31 NCAA Division I female rowers screened before the season; 18 had an LBP injury
+sample:
+  studies: null
+  participants: 31
+read_level: abstract
+licence:
+  spdx: 'publisher: free full text in PMC (PMC6365069)'
+  reuse: summarise
+findings:
+- claim: Preseason Sørensen and plank times did not differ between rowers who did and did not develop LBP.
+  effect: No differences in any impairment measure between injured and uninjured rowers
+  grade: speculative
+  caveats: 'Imprecision: 31 athletes.'
+limitations:
+- Abstract only.
+topics:
+- low-back-pain/assessment
+- low-back-pain/athletes
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Abstract read from PubMed 30525938.

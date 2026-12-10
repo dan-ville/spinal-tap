@@ -1,0 +1,36 @@
+id: alaranta-1994-trunk-performance-norms
+title: 'Non-dynamometric trunk performance tests: reliability and normative data'
+authors:
+- Alaranta H
+- Hurri H
+- Heliövaara M
+- Soukka A
+- Harju R
+year: 1994
+venue: Scand J Rehabil Med 26(4):211-215
+doi: null
+pmid: '7878396'
+url: https://pubmed.ncbi.nlm.nih.gov/7878396/
+design: cross-sectional
+population: 508 Finnish white- and blue-collar employees aged 35-54
+sample:
+  studies: null
+  participants: 508
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: Static back endurance is reliable and falls with age; men hold longer than women and blue-collar workers less than white-collar workers.
+  effect: Fairly good to excellent test-retest reliability; normative values by age, sex and occupation in the full text
+  grade: promising
+  caveats: Abstract only; a modified static back endurance test, not necessarily McGill's protocol.
+limitations:
+- Abstract only; no DOI found.
+topics:
+- low-back-pain/assessment
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Abstract read from PubMed 7878396.

@@ -1,0 +1,36 @@
+id: steiger-2012-performance-outcome-review
+title: Is a positive clinical outcome after exercise therapy for chronic non-specific low back pain contingent upon a corresponding improvement in the targeted aspect(s) of performance? A systematic review
+authors:
+- Steiger F
+- Wirth B
+- de Bruin ED
+- Mannion AF
+year: 2012
+venue: Eur Spine J 21(4):575-598
+doi: 10.1007/s00586-011-2045-6
+pmid: '22072093'
+url: https://pubmed.ncbi.nlm.nih.gov/22072093/
+design: systematic-review
+population: 16 exercise trials (1476 people) with chronic non-specific LBP; search to April 2010
+sample:
+  studies: 16
+  participants: 1476
+read_level: abstract
+licence:
+  spdx: 'publisher: PMC copy (PMC3326132); text not served by E-utilities here'
+  reuse: link
+findings:
+- claim: After exercise therapy for chronic LBP, changes in back muscle endurance do not track changes in pain or disability.
+  effect: 'Back muscle endurance vs pain or function: no correlation in 7 studies, weak correlation in 0; similar for strength and mobility'
+  grade: promising
+  caveats: Abstract only; vote counting of correlations; trials not designed to test this.
+limitations:
+- Abstract only.
+topics:
+- low-back-pain/assessment
+- low-back-pain/exercise
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Abstract read from PubMed 22072093.

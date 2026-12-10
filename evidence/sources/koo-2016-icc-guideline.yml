@@ -1,0 +1,35 @@
+id: koo-2016-icc-guideline
+title: A guideline of selecting and reporting intraclass correlation coefficients for reliability research
+authors:
+- Koo TK
+- Li MY
+year: 2016
+venue: J Chiropr Med 15(2):155-163
+doi: 10.1016/j.jcm.2016.02.012
+pmid: '27330520'
+url: https://pubmed.ncbi.nlm.nih.gov/27330520/
+design: other
+population: Methods guidance
+sample:
+  studies: null
+  participants: null
+read_level: abstract
+licence:
+  spdx: 'publisher: free full text in PMC (PMC4913118)'
+  reuse: summarise
+findings:
+- claim: ICC values below 0.5, 0.5-0.75, 0.75-0.9 and above 0.9 indicate poor, moderate, good and excellent reliability, judged on the 95% CI of the estimate.
+  effect: 'Bands: < 0.5 poor; 0.5-0.75 moderate; 0.75-0.9 good; > 0.9 excellent'
+  grade: convention
+- claim: The ICC form (model, type, definition) must be reported, because different forms give different values.
+  effect: 10 forms of ICC
+  grade: convention
+limitations: []
+topics:
+- methods/statistics
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Source for the protocol's reliability bands (protocol section 3 asked the chapter 5 search step to record one). The bands are applied to the 95% CI, not the point estimate. Abstract read from PubMed
+    27330520.

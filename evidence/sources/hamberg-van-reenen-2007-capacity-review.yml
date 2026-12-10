@@ -1,0 +1,37 @@
+id: hamberg-van-reenen-2007-capacity-review
+title: A systematic review of the relation between physical capacity and future low back and neck/shoulder pain
+authors:
+- Hamberg-van Reenen HH
+- Ariëns GA
+- Blatter BM
+- van Mechelen W
+- Bongers PM
+year: 2007
+venue: Pain 130(1-2):93-107
+doi: 10.1016/j.pain.2006.11.004
+pmid: '17222512'
+url: https://pubmed.ncbi.nlm.nih.gov/17222512/
+design: systematic-review
+population: 26 prospective cohorts (24 on LBP) of physical capacity measures and future pain
+sample:
+  studies: 26
+  participants: null
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: Across prospective cohorts, trunk muscle endurance did not predict future low back pain.
+  effect: '"Strong evidence" (review''s own level-of-evidence scheme) of no relationship between trunk muscle endurance and risk of LBP; strength and lumbar mobility inconclusive'
+  grade: promising
+  caveats: Abstract only; best-evidence synthesis, not GRADE; heterogeneity noted by the authors; search ends about 2005.
+limitations:
+- Abstract only.
+topics:
+- low-back-pain/assessment
+- low-back-pain/epidemiology
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Abstract read from PubMed 17222512.
