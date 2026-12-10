@@ -55,4 +55,6 @@ checked:
   by: research run R4S
   notes: 'E1/E2 read only WHO''s overview page. R4S: full guideline PDF (ISBN 978-92-4-008178-9, 13.9 MB) downloaded through WHO IRIS''s DSpace API (server/api/core/items/<uuid>/bundles) and read: executive
     summary Table 1 (every recommendation with strength and certainty), section B.1 on exercise (definition, remarks, evidence summary). Spinal Tap''s card list (education, exercise, needling, manipulation,
-    massage, CBT for; braces, traction, TENS, opioids against; mostly low or very low) is confirmed.'
+    massage, CBT for; braces, traction, TENS, opioids against; mostly low or very low) is confirmed. R4V (2026-12-10): guideline text re-read (IRIS TEXT bundle): exercise is conditional, low certainty;
+    "insufficient evidence to conclude that one exercise modality is more or less beneficial"; of 35 graded recommendations 33 rest on low or very low certainty (2 moderate: NSAIDs for, opioids against).
+    Confirmed.'

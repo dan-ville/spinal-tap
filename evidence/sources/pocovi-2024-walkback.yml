@@ -1,0 +1,47 @@
+id: pocovi-2024-walkback
+title: 'Effectiveness and cost-effectiveness of an individualised, progressive walking and education intervention for the prevention of low back pain recurrence in Australia (WalkBack): a randomised controlled
+  trial'
+authors:
+- Pocovi NC
+- Lin CC
+- French SD
+- Graham PL
+- van Dongen JM
+- Latimer J
+- Merom D
+- Tiedemann A
+- Maher CG
+- Clavisi O
+- Tong SYK
+- Hancock MJ
+year: 2024
+venue: Lancet 404(10448):134-144
+doi: 10.1016/S0140-6736(24)00755-4
+pmid: '38908392'
+url: https://pubmed.ncbi.nlm.nih.gov/38908392/
+design: rct
+population: 701 Australian adults recently recovered from an episode of non-specific LBP lasting at least 24 h; 81% women, mean age 54. Individualised progressive walking plus education with six physiotherapist
+  sessions over 6 months vs no treatment; followed 12-36 months
+sample:
+  studies: null
+  participants: 701
+read_level: abstract
+licence:
+  spdx: CC-BY-4.0
+  reuse: copy
+findings:
+- claim: A progressive walking and education programme delays recurrence of activity-limiting LBP compared with no treatment.
+  effect: Activity-limiting recurrence HR 0.72 (95% CI 0.60 to 0.85); median 208 vs 112 days to recurrence; adverse events similar overall (52% vs 54%) but more lower-limb events with walking (100 vs 54)
+  grade: promising
+  caveats: One large, well-run trial read in abstract (rule 3); unblinded, self-reported monthly recurrence against no treatment (Proposal A). Walking, not resistance training; mostly middle-aged women,
+    not lifters.
+topics:
+- low-back-pain/exercise
+cited_in:
+- research/theses/spinal-rehab/verification/treatment.md
+limitations: []
+checked:
+  date: '2026-12-10'
+  by: research run R4V
+  notes: Abstract read from PubMed 38908392 (open access, CC BY 4.0; full text not read). Found by R4V's recurrence search. A 2025 JOSPT secondary analysis (PubMed 40875587) on recurrence duration and severity
+    was seen and not recorded.

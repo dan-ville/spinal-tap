@@ -63,4 +63,5 @@ checked:
   by: research run R4S
   notes: 'Migrated from Spinal Tap sources.yml (E1, E2: abstract only). R4S: full text read from the PMC author manuscript (efetch, PMC10508241): summary of recommendations, methods, Table 2 grade definitions,
     exercise and education sections. Spinal Tap''s card said trunk strengthening and endurance carries grade A: confirmed, as one of six listed exercise types. Findings rewritten; the card''s ''high'' certainty
-    is a strength of recommendation, so no certainty is recorded.'
+    is a strength of recommendation, so no certainty is recorded. R4V (2026-12-10): full text re-checked (PMC10508241): chronic LBP "should" (grade A) lists trunk strengthening and endurance with multimodal,
+    specific trunk activation, aerobic, aquatic and general exercise, unranked; movement control and trunk mobility are "may". Confirmed.'

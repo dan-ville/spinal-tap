@@ -1,0 +1,39 @@
+id: de-campos-2021-lbp-prevention
+title: 'Prevention strategies to reduce future impact of low back pain: a systematic review and meta-analysis'
+authors:
+- de Campos TF
+- Maher CG
+- Fuller JT
+- Steffens D
+- Attwell S
+- Hancock MJ
+year: 2021
+venue: Br J Sports Med 55(9):468-476
+doi: 10.1136/bjsports-2019-101436
+pmid: '32646887'
+url: https://pubmed.ncbi.nlm.nih.gov/32646887/
+design: meta-analysis
+population: RCTs of prevention programmes against no or minimal intervention, outcomes at least 3 months after randomisation; trials recruiting only people with current LBP excluded; searched to October
+  2018
+sample:
+  studies: 25
+  participants: 8341
+read_level: abstract
+licence:
+  spdx: 'publisher: not checked'
+  reuse: link
+findings:
+- claim: Exercise programmes reduce future LBP intensity and exercise with education reduces future disability, by small amounts.
+  effect: Future pain MD -4.50 on 0-100 (95% CI -7.26 to -1.74; 3 RCTs, 612); future disability MD -6.28 (-9.51 to -3.06; 4 RCTs, 471); moderate quality
+  grade: promising
+  certainty: moderate
+  caveats: The review rates moderate, but both effects are well below the protocol's MIDs and rest on 3-4 trials (imprecision, few trials); abstract only.
+topics:
+- low-back-pain/exercise
+cited_in:
+- research/theses/spinal-rehab/verification/treatment.md
+limitations: []
+checked:
+  date: '2026-12-10'
+  by: research run R4V
+  notes: Abstract read from PubMed 32646887. Found by R4V's recurrence search.

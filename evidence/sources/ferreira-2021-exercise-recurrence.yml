@@ -1,0 +1,40 @@
+id: ferreira-2021-exercise-recurrence
+title: 'Exercise Is Medicine, But Perhaps Not for Preventing Low Back Pain: A Randomized Trial of Exercise and Education to Prevent Low Back Pain Recurrence'
+authors:
+- Ferreira GE
+- Lin CC
+- Stevens ML
+- Hancock MJ
+- Latimer J
+- Kelly P
+- Wisbey-Roth T
+- Maher CG
+year: 2021
+venue: J Orthop Sports Phys Ther 51(4):188-195
+doi: 10.2519/jospt.2021.10187
+pmid: '33789433'
+url: https://pubmed.ncbi.nlm.nih.gov/33789433/
+design: rct
+population: 111 adults (planned 160) recovered from LBP within the previous week; 12 weeks of exercise and education (8 supervised exercise sessions, 3 one-to-one sessions) vs an education booklet; 1-year
+  follow-up
+sample:
+  studies: null
+  participants: 111
+read_level: abstract
+licence:
+  spdx: 'publisher: paywalled'
+  reuse: link
+findings:
+- claim: A 12-week exercise and education programme did not delay LBP recurrence compared with a booklet.
+  effect: Recurrence 63% vs 57%; time to recurrence HR 1.09 (95% CI 0.7 to 1.8); no effect on recurrences with activity limitation, care seeking or work absence
+  grade: speculative
+  caveats: One small trial that missed its sample size (111 of 160), so the CI includes a meaningful benefit and harm (imprecision, very serious); abstract only.
+topics:
+- low-back-pain/exercise
+cited_in:
+- research/theses/spinal-rehab/verification/treatment.md
+limitations: []
+checked:
+  date: '2026-12-10'
+  by: research run R4V
+  notes: Abstract read from PubMed 33789433. Found by R4V's recurrence search; contradicts the direction of steffens-2016-lbp-prevention and pocovi-2024-walkback.

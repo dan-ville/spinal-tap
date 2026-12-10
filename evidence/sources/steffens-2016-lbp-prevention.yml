@@ -1,0 +1,41 @@
+id: steffens-2016-lbp-prevention
+title: 'Prevention of Low Back Pain: A Systematic Review and Meta-analysis'
+authors:
+- Steffens D
+- Maher CG
+- Pereira LS
+- Stevens ML
+- Oliveira VC
+- Chapple M
+- Teixeira-Salmela LF
+- Hancock MJ
+year: 2016
+venue: JAMA Intern Med 176(2):199-208
+doi: 10.1001/jamainternmed.2015.7431
+pmid: '26752509'
+url: https://pubmed.ncbi.nlm.nih.gov/26752509/
+design: meta-analysis
+population: RCTs of strategies to prevent non-specific LBP, in people with or without previous LBP (primary and secondary prevention pooled); searched to November 2014
+sample:
+  studies: 21
+  participants: 30850
+read_level: abstract
+licence:
+  spdx: 'publisher: paywalled'
+  reuse: link
+findings:
+- claim: Exercise combined with education probably reduces the risk of a new episode of LBP over the following year; education alone, back belts and shoe insoles do not.
+  effect: LBP episode RR 0.55 (95% CI 0.41 to 0.74), moderate; exercise alone RR 0.65 (0.50 to 0.86), low to very low; education alone RR 1.03 (0.83 to 1.27); back belts RR 1.01 (0.71 to 1.44)
+  grade: established
+  certainty: moderate
+  caveats: 'Grade from the review''s own moderate rating. Indirect for recurrence: trials of people without LBP are pooled with trials of people recovering from it. Short-term (up to 12 months) effects;
+    the authors'' text says effects may not last.'
+topics:
+- low-back-pain/exercise
+cited_in:
+- research/theses/spinal-rehab/verification/treatment.md
+limitations: []
+checked:
+  date: '2026-12-10'
+  by: research run R4V
+  notes: Abstract read from PubMed 26752509. Found by R4V's recurrence search (Q8 outcome).
