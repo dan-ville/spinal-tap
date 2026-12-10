@@ -38,7 +38,7 @@ limitations:
 - Ratios not reported by the authors; computed from Table 3 group means in R5S.
 topics:
 - low-back-pain/assessment
-cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md, research/theses/spinal-rehab/verification/trunk-endurance.md]
+cited_in: [research/theses/spinal-rehab/chapters/05-trunk-endurance.md, research/theses/spinal-rehab/notes/trunk-endurance.md, research/theses/spinal-rehab/verification/trunk-endurance.md]
 checked:
   date: '2026-12-10'
   by: research run R5S
