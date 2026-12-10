@@ -1,0 +1,36 @@
+id: berglund-2015-deadlift-predictors
+title: Which Patients With Low Back Pain Benefit From Deadlift Training?
+authors:
+- Berglund L
+- Aasa B
+- Hellqvist J
+- Michaelson P
+- Aasa U
+year: 2015
+venue: J Strength Cond Res 29(7):1803-11
+doi: 10.1519/JSC.0000000000000837
+pmid: '25559899'
+url: https://pubmed.ncbi.nlm.nih.gov/25559899/
+design: cohort
+population: The 35 participants of the deadlift arm of aasa-2015-hll-vs-lmc (mechanical LBP), 8 weeks of supervised deadlift training
+sample:
+  studies: null
+  participants: 35
+read_level: abstract
+licence:
+  spdx: 'publisher: paywalled'
+  reuse: link
+findings:
+- claim: People with less pain and disability and better back-extensor endurance at baseline did better with deadlift training.
+  effect: Baseline Biering-Sorensen performance entered every regression model for activity, disability and pain at follow-up; baseline pain intensity entered two
+  grade: speculative
+  caveats: Exploratory prediction models in one arm of 35 people with no comparison arm, so they cannot show who benefits more from deadlifts than from other exercise (effect modification); no validation;
+    abstract only.
+topics:
+- low-back-pain/exercise
+cited_in: []
+limitations: []
+checked:
+  date: '2026-12-10'
+  by: research run R4V
+  notes: Abstract read from PubMed 25559899. Found in R4V's re-screen of search row 2 (excluded by title in R4S). Relevant to the plan's entry gates for heavy hinging, but too weak to support them.

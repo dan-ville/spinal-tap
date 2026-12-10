@@ -74,7 +74,7 @@ a step is done only when `main`'s copy of this table says `done`.
 | R3V | Chapter 3 verification. | #11 | R3S | ci | done |
 | R3W | Chapter 3 writing. | #11 | R3V | ci | done |
 | R4S | Chapter 4 (exercise and other treatments; Q8-Q11): search and notes, reading the NG59 evidence reviews, the WHO and JOSPT texts and the 2026 Cochrane manipulation update. | #11 | R1 | ci | done |
-| R4V | Chapter 4 verification. | #11 | R4S | ci | todo |
+| R4V | Chapter 4 verification. | #11 | R4S | ci | done |
 | R4W | Chapter 4 writing. | #11 | R4V | ci | todo |
 | R5S | Chapter 5 (trunk endurance testing; Q12-Q14): search and notes. | #11 | R1 | ci | todo |
 | R5V | Chapter 5 verification. | #11 | R5S | ci | todo |
@@ -117,8 +117,15 @@ Runs add one line here in their PR: date, step, PR, result.
 - 2026-12-10, R3V, PR on `claude/research-R3V`: 11 load-bearing claims checked (`research/theses/spinal-rehab/verification/pain-and-education.md`); Tran 2025, Devonshire 2023, RESTORE and Hrkać 2022 now read in full, Ho 2022, Thiveos 2024 and Smith 2017 re-checked. None refuted. Corrected: one LBP trial does compare time-contingent with pain-contingent progression (Hrkać 2022; graded activity slightly better at 3-6 months, confounded, speculative). CFT certainty is moderate only in the developers' review; an independent review (Marelli 2025) rates it low to very low, so CFT vs active treatment is `promising`, vs usual care `established`. Tran 2025 pain regraded to promising. 4 new records; Wood 2019 unchecked.
 - 2026-12-10, R3W, PR on `claude/research-R3W`: `research/theses/spinal-rehab/chapters/03-pain-and-education.md` written from the R3S notes and R3V report (21 key claims: 6 established, 8 promising, 4 speculative, 3 convention; 31 records, 7 read in full). Pain education with exercise probably helps function and fear short term, may fade by a year; CFT probably beats usual care, may beat active care a little (certainty moderate only in its developers' review); allowing pain may make no difference; the plan's verdict rule and pain-free gate are `convention`. Spinal Tap text that changes is in section 3.5 for RC.
 - 2026-12-10, R4S, PR on `claude/research-R4S`: chapter 4 search logged (9 searches, 307 titles screened, 32 abstracts, 4 full texts: WHO 2023 and JOSPT 2021 guidelines, Gianola 2022, Belavý 2026) in `research/theses/spinal-rehab/notes/treatment.md`; 22 new records, WHO and JOSPT records now full text. Exercise beats no exercise in chronic LBP by about the pain MID (Hayden 2021, moderate) and fades by 12 months; no mode clearly beats another; the one deadlift trial (Aasa 2015, Michaelson 2016) matched low-load motor control to 24 months, and loaded training is no better than unloaded (Ranzani 2025). WHO rates most recommendations low or very low; JOSPT's grade A lists trunk strengthening and endurance as one of six exercise types. The 2026 Cochrane manipulation update (76 trials) finds less than the MID vs sham, very low. NICE NG59 evidence reviews still unreachable (403).
+- 2026-12-10, R4V, PR on `claude/research-R4V`: 10 load-bearing claims checked (`research/theses/spinal-rehab/verification/treatment.md`); Michaelson 2016 (deadlift trial, 24 months) and Ranzani 2025 now read in full, Belavý, WHO and JOSPT re-read. None refuted. Hayden's 15/10 thresholds confirmed, but the pain CI crosses 15 ("at least the MID" is promising). Ranzani's loaded-vs-unloaded pain effect is very low certainty by its authors (regraded speculative). The deadlift arm was pain-guided, 10 kg up to about 70-85% 1RM, in mildly affected patients. Corrected: recurrence prevention does have evidence (Steffens 2016, moderate; WalkBack 2024); no trial recruited lifters, a second barbell trial (Gibbs 2022) agrees. 6 new records.
 
 ## Notes for later steps
+
+- **For R4W (from R4V):** the verification report ends with grades per question; quote the deadlift protocol from
+  `michaelson-2016-hll-24-month`, keep Hayden's MID claim at `promising`, and add recurrence prevention (Steffens 2016, WalkBack).
+- **For the owner (from R4V):** the 2026 Lancet Rheumatology guideline overview (PubMed 42203385, CC BY; thelancet.com 403 here)
+  would complete Q10. WHO IRIS items have a `TEXT` bundle (`.pdf.txt`) that is quicker to read than the PDF.
+- **For RA (from R4V):** `owen-2020-bjsm-nma` and `tataryn-2021` lack PubMed ids (31666220, 33683497).
 
 - **For R4V (from R4S):** the R4S notes end with a checklist. Hayden 2021's 15/10 MIDs are unchecked (the Cochrane
   full text is not in PMC); Belavý 2026 and Arora 2026 use much smaller MIDs (8.5 and 5 points), so their

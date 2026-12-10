@@ -16,21 +16,35 @@ population: Adults with chronic non-specific LBP in RCTs of externally loaded re
 sample:
   studies: 13
   participants: 778
-read_level: abstract
+read_level: full-text
 licence:
-  spdx: CC-BY-NC-4.0 (journal default; not checked)
+  spdx: CC-BY-NC-4.0
   reuse: summarise
 findings:
 - claim: Externally loaded resistance training gives similar pain, disability and psychological outcomes to unloaded exercise; a small pain advantage after seven weeks is below any clinical threshold.
-  effect: Pain beyond 7 weeks MD -0.52 on 0-10 (95% CI -0.92 to -0.08); no difference short term or after washout; disability inconsistent
-  grade: promising
-  caveats: Abstract only and no certainty stated (rule 3); 13 small trials; 5 points on 0-100 is a third of the protocol's pain MID. The closest direct test of 'load matters' for Q9.
+  effect: 'Pain, programmes followed up at 7 weeks or more (7 RCTs, 474): MD -0.52 on 0-10 (95% CI -0.92 to -0.08; I2 67%; PI -1.88 to 0.83); 6 weeks or less (6 RCTs, 282): -0.48 (-1.15 to 0.18; I2 97%);
+    post-washout, at least 6 months (5 RCTs, 345): -0.36 (-1.18 to 0.47). Disability SMD -2.04 (-3.92 to -0.16; 3 RCTs, I2 93%) short programmes, -0.40 (-1.00 to 0.20; 7 RCTs) longer ones. Authors'' GRADE:
+    very low for pain and disability'
+  grade: speculative
+  caveats: The authors rate pain and disability very low (risk of bias and inconsistency), so the grade follows them. The 7-week split is by when the follow-up was taken, not the time since training ended.
+    5 points on 0-100 is a third of the protocol's pain MID, and the prediction interval includes no effect. Five of 13 trials high overall risk of bias. Includes the deadlift trial (Aasa 2015) and Gibbs
+    2022 (powerlifting-style vs bodyweight).
+  certainty: very-low
+- claim: Externally loaded resistance training probably improves back muscle endurance more than unloaded exercise.
+  effect: 'Back extensor endurance (Biering-Sorensen and similar) favoured loaded training at both programme lengths; authors rate moderate certainty, very low after washout. Maximal strength: low certainty,
+    possible long-term effect only'
+  grade: established
+  certainty: moderate
+  caveats: 'The authors'' own moderate rating, read in full text. Indirect for this project''s questions: endurance is a physical capacity, not pain or function. Pooled numbers are in the forest plots (Fig.
+    3), not quoted here.'
 topics:
 - low-back-pain/exercise
 cited_in:
 - research/theses/spinal-rehab/notes/treatment.md
-limitations: []
+limitations:
+- 778 participants in the abstract; the discussion counts 395 in the loaded arms. Per-trial RoB 2 judgements are in Appendix E (not read).
 checked:
   date: '2026-12-10'
-  by: research run R4S
-  notes: Abstract read from PubMed 41356326 (open full text PMC12680015, not read). Found by the Europe PMC search.
+  by: research runs R4S and R4V
+  notes: 'R4S: abstract (PubMed 41356326). R4V: full text read from PMC12680015 (CC BY-NC 4.0): methods (follow-up windows), pain and disability results, GRADE summary. Pain grade lowered from promising
+    to speculative because the authors rate it very low; endurance finding added.'

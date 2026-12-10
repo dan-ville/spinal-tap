@@ -28,7 +28,7 @@ findings:
   caveats: 'One small trial (35 per arm), unblinded participants and self-reported outcomes (Proposal A); the movement-control test battery favours the arm that practised it. Not lifters: recurrent mechanical
     LBP in general patients.'
 limitations:
-- Abstract only; the deadlift progression and loads are in the full text (not read).
+- 'Abstract only. The deadlift protocol is described in michaelson-2016-hll-24-month (full text, same trial): start at 10 kg, pain-guided progression, about 70-85% 1RM.'
 topics:
 - low-back-pain/exercise
 cited_in:
@@ -36,4 +36,5 @@ cited_in:
 checked:
   date: '2026-12-10'
   by: research run R4S
-  notes: Abstract read from PubMed 25641309. The one LBP trial in smith-2017-painful-exercise (passed on from R3S).
+  notes: 'Abstract read from PubMed 25641309. The one LBP trial in smith-2017-painful-exercise (passed on from R3S). R4V: protocol details taken from the 24-month report (full text); this paper itself still
+    unread (JOSPT, paywalled).'

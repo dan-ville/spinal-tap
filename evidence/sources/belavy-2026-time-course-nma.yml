@@ -46,4 +46,6 @@ cited_in:
 checked:
   date: '2026-12-10'
   by: research run R4S
-  notes: 'Full text read from PMC (PMC13331119, CC BY-NC): methods (MID), results for back pain, subgroup and sensitivity analyses.'
+  notes: 'Full text read from PMC (PMC13331119, CC BY-NC): methods (MID), results for back pain, subgroup and sensitivity analyses. R4V (2026-12-10): full text re-read: long-term no treatment exceeds the
+    8.5-point MID for pain (2 of 14 statistically significant); exercise, massage and multidisciplinary care lose short-term relevance when trials under 20 participants are excluded; GRADE low 1.4%, very
+    low 98.6%. Confirmed.'

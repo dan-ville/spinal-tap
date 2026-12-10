@@ -1,0 +1,38 @@
+id: gibbs-2022-powerlifting-vs-bodyweight
+title: Does a powerlifting inspired exercise programme better compliment pain education compared to bodyweight exercise for people with chronic low back pain? A multicentre, single-blind, randomised controlled
+  trial
+authors:
+- Gibbs MT
+- Morrison NM
+- Raftry S
+- Jones MD
+- Marshall PW
+year: 2022
+venue: Clin Rehabil 36(9):1199-1213
+doi: 10.1177/02692155221095484
+pmid: '35466696'
+url: https://pubmed.ncbi.nlm.nih.gov/35466696/
+design: rct
+population: 64 adults with chronic LBP; 8 weeks of one-to-one 60-minute sessions of powerlifting-style training or bodyweight callisthenics, each ending with the same pain education; outcomes at 8 weeks,
+  3 and 6 months
+sample:
+  studies: null
+  participants: 64
+read_level: abstract
+licence:
+  spdx: 'publisher: paywalled'
+  reuse: link
+findings:
+- claim: Powerlifting-style training and bodyweight exercise, both with pain education, reduced pain and disability equally to 6 months.
+  effect: No between-group difference in pain (p >= 0.40) or disability (p >= 0.45) at any time point; both improved; changes in fear and self-efficacy explained 39-60% of the variance in outcome
+  grade: speculative
+  caveats: One small trial (32 per arm), abstract only, no between-group estimates in the abstract, so a moderate difference cannot be excluded (imprecision); self-reported outcomes. Already pooled in ranzani-2025-loaded-vs-unloaded.
+topics:
+- low-back-pain/exercise
+cited_in:
+- research/theses/spinal-rehab/verification/treatment.md
+limitations: []
+checked:
+  date: '2026-12-10'
+  by: research run R4V
+  notes: Abstract read from PubMed 35466696. Found by R4V's search for trials in lifters (none recruited lifters); the second trial of barbell lifting against low-load exercise after Aasa 2015.

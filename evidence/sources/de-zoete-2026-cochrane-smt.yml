@@ -38,6 +38,11 @@ findings:
   effect: 47% of trials reported adverse events, 12 systematically
   grade: speculative
   caveats: Authors call the adverse-event evidence very uncertain; rare serious events cannot be excluded by trials this size.
+- claim: Against no treatment, manipulation may reduce chronic LBP pain and improve function at one month, but the evidence is very uncertain for pain.
+  effect: Pain MD -13.99 (95% CI -27.33 to -0.66; I2 89%; 4 trials, 325), very low; function SMD -0.84 (-1.32 to -0.35; 4 trials, 312), low
+  grade: speculative
+  certainty: very-low
+  caveats: Four small trials, unblinded against nothing; the CI runs from trivial to large. Not a test of the specific effect of manipulation (no sham).
 limitations:
 - Three of eight authors practise as chiropractors (declared). Supersedes rubinstein-2011-cochrane-smt.
 topics:
@@ -47,4 +52,5 @@ cited_in:
 checked:
   date: '2026-12-10'
   by: research run R4S
-  notes: Abstract read from PubMed 41494147; the PMC copy (PMC12774432) holds the abstract only.
+  notes: 'Abstract read from PubMed 41494147; the PMC copy (PMC12774432) holds the abstract only. R4V (2026-12-10): abstract re-read; sham and other-care estimates and their certainty confirmed; review
+    is chronic LBP only, 76 trials (11,866), allocation concealed in 4 of 17 sham trials; no-treatment comparison added.'
