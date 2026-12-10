@@ -78,7 +78,7 @@ a step is done only when `main`'s copy of this table says `done`.
 | R4W | Chapter 4 writing. | #11 | R4V | ci | done |
 | R5S | Chapter 5 (trunk endurance testing; Q12-Q14): search and notes. | #11 | R1 | ci | done |
 | R5V | Chapter 5 verification. | #11 | R5S | ci | done |
-| R5W | Chapter 5 writing. | #11 | R5V | ci | todo |
+| R5W | Chapter 5 writing. | #11 | R5V | ci | done |
 | R6S | Chapter 6 (spinal loading and tissue adaptation; Q15-Q19): search and notes. | #11 | R1 | ci | todo |
 | R6V | Chapter 6 verification. | #11 | R6S | ci | todo |
 | R6W | Chapter 6 writing. | #11 | R6V | ci | todo |
@@ -121,8 +121,18 @@ Runs add one line here in their PR: date, step, PR, result.
 - 2026-12-10, R4W, PR on `claude/research-R4W`: `research/theses/spinal-rehab/chapters/04-treatment.md` written from the R4S notes and R4V report (27 key claims: 7 established, 8 promising, 8 speculative, 3 convention, 1 mixed; 38 records, 7 read in full). Exercise probably beats no exercise by about the pain MID, less for function; no mode wins; effects shrink by a year; exercise with education probably prevents the next episode. Pain-guided heavy deadlifting matched motor control to 24 months in one small trial; loaded vs unloaded very uncertain. The plan's RDL rule, axial frequency, RPE cap and big 3 daily are `convention`. Spinal Tap text that changes is in section 4.6 for RC.
 - 2026-12-10, R5S, PR on `claude/research-R5S`: chapter 5 search logged (12 searches, 524 titles screened, 42 abstracts, 5 full texts) in `research/theses/spinal-rehab/notes/trunk-endurance.md`; 28 new records (reliability, norms, prediction, responsiveness) and Koo 2016 as the source of the protocol's ICC bands. The holds have good ICCs but large absolute error (MDC about 15 s side bridge, 20-26 s flexor and extensor; Sørensen critical difference 54-57%), so the 5% side-bridge symmetry gate and "ratios held" are inside the noise; healthy and trained samples, including 70 recreational lifters, have flexor/extensor ratios of about 1.3-1.5, not below 1.0; prediction of LBP by endurance is inconsistent (a review of 24 cohorts found no relationship) and no study tests the ratios; endurance gains do not track recovery. McGill 1999 is still abstract only; where the plan's ratio targets come from is left to R5V.
 - 2026-12-10, R5V, PR on `claude/research-R5V`: 8 load-bearing claims checked (`research/theses/spinal-rehab/verification/trunk-endurance.md`); Oliveira 2018, Abdelraouf 2026 and Pairot de Fontenay 2023 re-read in full, Brumitt 2013 and Zadeh 2026 read in full. None refuted. Corrected: the plan's ratio targets are McGill's textbook guidance on his 1999 data (Brumitt 2013), and the side bridge rule is an upper limit (< 0.75), not a target; a prospective swimmer cohort (Zadeh 2026) tests a ratio and finds a larger flexor share protective, the opposite of the plan's direction; Pairot's flexor gain exceeds the MDC. MDC arithmetic confirmed (symmetry needs about 15 s, ratio MDC 0.32). Abdelraouf's lifter SDs and BMI split are implausible. 5 new records; McGill 1999 still closed.
+- 2026-12-10, R5W, PR on `claude/research-R5W`: `research/theses/spinal-rehab/chapters/05-trunk-endurance.md` written from the R5S notes and R5V report (20 key claims: 1 established, 7 promising, 1 contested, 7 speculative, 4 convention; 36 records, 7 read in full). The holds rank people reliably but a change needs about 15 s (side bridge) or 21-26 s (flexor, extensor) to exceed noise; the ratio targets are McGill's textbook guidance, the side bridge rule an upper limit; most samples since 1999, lifters included, have flexor/extensor 1.2-1.5; extensor-hold prediction of LBP is contested, the ratios are untested, and endurance gains do not track recovery. All four endurance gates graded `convention`, two below measurement error. Spinal Tap text that changes is in section 5.6 for RC.
 
 ## Notes for later steps
+
+- **For RC (from R5W):** chapter 5 section 5.6 lists the Spinal Tap text it changes (`gates.yml` endurance
+  gates, `rehab/return-to-sport-gates`, `rehab/mcgill-approach-and-critics`, and the articles that call the
+  ratios a picture of "balance"). The return-to-sport worked example reads a 0.3 ratio change, about the
+  ratio's MDC, as a failed gate.
+- **For RS (from R5W):** section 5.4 grades each endurance rule; section 5.8 suggests the battery stay as a
+  baseline and the ratios stop blocking progression. The chapter does not decide.
+- **For R7S (from R5W):** if RS drops the ratio gates, chapter 7's tolerance and load gates carry the
+  Phase 1 and 2 exits alone; search return-to-lifting criteria with that in mind.
 
 - **For R5W (from R5V):** the verification report ends with grades per question. Cite the ratio targets
   to `brumitt-2013-core-stabilization` (McGill's textbook) as well as McGill 1999, say the side bridge rule
