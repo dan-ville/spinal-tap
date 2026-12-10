@@ -1,0 +1,54 @@
+id: wallwork-2024-lbp-clinical-course
+title: 'The clinical course of acute, subacute and persistent low back pain: a systematic review and meta-analysis'
+authors:
+- Wallwork SB
+- Braithwaite FA
+- O'Keeffe M
+- Travers MJ
+- Summers SJ
+- Lange B
+- Hince DA
+- Costa LOP
+- Menezes Costa LDC
+- Chiera B
+- Moseley GL
+year: 2024
+venue: CMAJ 196(2):E29-E46
+doi: 10.1503/cmaj.230542
+pmid: '38253366'
+url: https://pubmed.ncbi.nlm.nih.gov/38253366/
+design: meta-analysis
+population: 'Adults in prospective inception cohorts with non-specific LBP: acute (under 6 weeks), subacute (6 to under 12) or persistent (12 to under 52) at entry; mostly primary care'
+sample:
+  studies: 95
+  participants: 17974
+read_level: full-text
+licence:
+  spdx: CC-BY-NC-ND-4.0
+  reuse: summarise
+findings:
+- claim: Acute non-specific low back pain improves substantially in the first 6 weeks and then changes little, with mild pain and disability on average still present at one year.
+  effect: 'Acute cohorts, 0-100 scale, time since entry: pain 56 (95% CI 49 to 62) at baseline, 26 (21 to 31) at 6 weeks, 22 (18 to 26) at 26 weeks, 21 (17 to 25) at 52 weeks; disability 43 (37 to 49), 22 (19 to 26), 18 (14 to 21), 17 (14 to 21)'
+  grade: established
+  certainty: moderate
+  caveats: 'Authors'' GRADE (prognostic adaptation): rated down for risk of bias (attrition, non-consecutive sampling) and inconsistency, up for a well-defined pattern. Means hide trajectories: many people recover fully, some do not (see pfeiffer-2024-acute-trajectories). Indirect to lifters (general primary care populations).'
+- claim: Subacute low back pain (6 to 12 weeks) improves in the first 6 weeks after study entry but less completely than acute pain.
+  effect: 'Subacute cohorts: pain 63 (55 to 71) baseline, 29 (22 to 37) 6 weeks, 31 (23 to 39) 52 weeks; disability 44 (34 to 54), 29 (21 to 38), 25 (16 to 33)'
+  grade: established
+  certainty: moderate
+  caveats: As finding 0; 10 cohorts for pain, 9 for disability.
+- claim: Persistent low back pain (12 to 52 weeks at entry) changes little over the following year on average.
+  effect: 'Persistent cohorts: pain 56 (37 to 74) baseline, 40 (27 to 54) 52 weeks; disability 57 (34 to 81) baseline, 59 (35 to 83) 52 weeks'
+  grade: speculative
+  certainty: very-low
+  caveats: 'Authors rate very low: risk of bias, inconsistency and very serious imprecision (3 or 4 cohorts).'
+limitations:
+- Search 2011 to January 2023 (updating the 2012 review); 47 cohorts (9,224 people) in the meta-analysis.
+- Most cohorts excluded people over 60; cohorts with radicular pain were included (Table 4 sensitivity analysis excludes them).
+topics:
+- low-back-pain/natural-history
+cited_in: [research/theses/spinal-rehab/notes/triage-and-natural-history.md]
+checked:
+  date: '2026-12-10'
+  by: research run R2S
+  notes: 'Full text read from Europe PMC (PMC10805138): methods, Table 2 (GRADE) and Table 3 (pooled means). Disability figures and GRADE domains taken from the tables. Updates da C Menezes Costa 2012 (CMAJ), which has no record.'

@@ -1,0 +1,37 @@
+id: shraim-2021-early-mri-disability
+title: 'The association between early MRI and length of disability in acute lower back pain: a systematic review and narrative synthesis'
+authors:
+- Shraim BA
+- Shraim MA
+- Ibrahim AR
+- Elgamal ME
+- Al-Omari B
+- Shraim M
+year: 2021
+venue: BMC Musculoskelet Disord 22(1):983
+doi: 10.1186/s12891-021-04863-9
+pmid: '34819061'
+url: https://pubmed.ncbi.nlm.nih.gov/34819061/
+design: systematic-review
+population: Workers with acute LBP without red flags (mostly US workers' compensation cohorts)
+sample:
+  studies: 7
+  participants: null
+read_level: abstract
+licence:
+  spdx: CC-BY-4.0
+  reuse: copy
+findings:
+- claim: Early MRI for acute low back pain without red flags is associated with longer work disability.
+  effect: Mean length of disability 9.4 (95% CI 8.5 to 10.2) to 13.7 (13.0 to 14.5) days longer at 1 year; HR of work disability 1.75 (1.23 to 2.50) to 3.57 (2.33 to 5.56)
+  grade: speculative
+  caveats: Observational, confounded by indication (risk of bias); three of seven studies share one population; workers' compensation setting (indirectness). Association, not effect.
+limitations:
+- Narrative synthesis.
+topics:
+- low-back-pain/imaging
+cited_in: [research/theses/spinal-rehab/notes/triage-and-natural-history.md]
+checked:
+  date: '2026-12-10'
+  by: research run R2S
+  notes: Abstract read from Europe PMC (PubMed 34819061).

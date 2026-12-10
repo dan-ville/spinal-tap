@@ -1,0 +1,38 @@
+id: el-barzouhi-2013-mri-sciatica
+title: Magnetic resonance imaging in follow-up assessment of sciatica
+authors:
+- el Barzouhi A
+- Vleggeert-Lankamp CL
+- Lycklama à Nijeholt GJ
+- Van der Kallen BF
+- van den Hout WB
+- Jacobs WC
+- Koes BW
+- Peul WC
+- Leiden-The Hague Spine Intervention Prognostic Study Group
+year: 2013
+venue: N Engl J Med 368(11):999-1007
+doi: 10.1056/NEJMoa1209250
+pmid: '23484826'
+url: https://pubmed.ncbi.nlm.nih.gov/23484826/
+design: cohort
+population: 283 patients with sciatica from lumbar disc herniation in a randomised trial of early surgery vs prolonged conservative care, MRI at baseline and 1 year
+sample:
+  studies: null
+  participants: 283
+read_level: abstract
+findings:
+- claim: At one year after sciatica from a disc herniation, whether the herniation was still visible on MRI did not distinguish people who had recovered from those who had not.
+  effect: Favourable outcome 84%; herniation visible in 35% with favourable vs 33% with unfavourable outcome (P = 0.70); AUC 0.48
+  grade: promising
+  caveats: One cohort nested in a trial (half had surgery); read in abstract only. Directly answers whether regression tracks symptoms at one year, so it carries weight despite being pre-2015.
+limitations:
+- Mixed surgical and conservative care; 1-year time point only.
+topics:
+- low-back-pain/disc-herniation
+- low-back-pain/imaging
+cited_in: [research/theses/spinal-rehab/notes/triage-and-natural-history.md]
+checked:
+  date: '2026-12-10'
+  by: research run R2S
+  notes: Abstract read from Europe PMC (PubMed 23484826). Outside the 2015 window for reviews; included as the primary study panagopoulos-2017-mri-change relies on for the symptom question.

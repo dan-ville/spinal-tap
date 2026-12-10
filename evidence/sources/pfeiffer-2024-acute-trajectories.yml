@@ -1,0 +1,35 @@
+id: pfeiffer-2024-acute-trajectories
+title: 'The course of acute low back pain: a community-based inception cohort study'
+authors:
+- Pfeiffer F
+- Luomajoki H
+- Meichtry A
+- Hotz Boendermaker S
+year: 2024
+venue: Pain Rep 9(3):e1152
+doi: 10.1097/PR9.0000000000001152
+pmid: '38606314'
+url: https://pubmed.ncbi.nlm.nih.gov/38606314/
+design: cohort
+population: 176 adults with acute LBP recruited in the Swiss community; 5 follow-ups over 52 weeks
+sample:
+  studies: null
+  participants: 176
+read_level: abstract
+licence:
+  spdx: CC-BY-4.0
+  reuse: copy
+findings:
+- claim: 'The course of acute low back pain varies between people: in one community cohort about half followed a mild fluctuating course and about a third had persistent moderate pain over a year.'
+  effect: 'Trajectories: mild/moderate fluctuating 54.0%; persistent moderate 33.0%; moderate/severe fluctuating 6.8%; delayed recovery by week 52 6.2%. Higher baseline pain and previous episodes predicted worse trajectories.'
+  grade: speculative
+  caveats: Single small cohort; latent-class trajectories are sample-dependent (imprecision); read in abstract only.
+limitations:
+- Small classes; community volunteers.
+topics:
+- low-back-pain/natural-history
+cited_in: [research/theses/spinal-rehab/notes/triage-and-natural-history.md]
+checked:
+  date: '2026-12-10'
+  by: research run R2S
+  notes: Abstract read from Europe PMC (PubMed 38606314).

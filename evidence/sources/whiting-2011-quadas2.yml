@@ -1,0 +1,37 @@
+id: whiting-2011-quadas2
+title: 'QUADAS-2: a revised tool for the quality assessment of diagnostic accuracy studies'
+authors:
+- Whiting PF
+- Rutjes AW
+- Westwood ME
+- Mallett S
+- Deeks JJ
+- Reitsma JB
+- Leeflang MM
+- Sterne JA
+- Bossuyt PM
+- QUADAS-2 Group
+year: 2011
+venue: Ann Intern Med 155(8):529-536
+doi: 10.7326/0003-4819-155-8-201110180-00009
+pmid: '22007046'
+url: https://pubmed.ncbi.nlm.nih.gov/22007046/
+design: consensus
+population: Method guidance for systematic reviews of diagnostic accuracy studies
+sample:
+  studies: null
+  participants: null
+read_level: abstract
+findings:
+- claim: QUADAS-2 judges a diagnostic accuracy study's risk of bias in four domains (patient selection, index test, reference standard, flow and timing), and applicability in the first three, using signalling questions rather than a score.
+  effect: Method tool; no estimate
+  grade: convention
+  caveats: Method guidance.
+limitations: []
+topics:
+- methods/risk-of-bias
+cited_in: [research/theses/spinal-rehab/notes/triage-and-natural-history.md]
+checked:
+  date: '2026-12-10'
+  by: research run R2S
+  notes: Abstract read from Europe PMC (PubMed 22007046). Added for the spinal-rehab protocol section 7 (diagnostic accuracy studies are judged on QUADAS-2's four domains).

@@ -1,0 +1,32 @@
+id: chou-2009-imaging-strategies
+title: 'Imaging strategies for low-back pain: systematic review and meta-analysis'
+authors:
+- Chou R
+- Fu R
+- Carrino JA
+- Deyo RA
+year: 2009
+venue: Lancet 373(9662):463-472
+doi: 10.1016/S0140-6736(09)60172-0
+pmid: '19200918'
+url: https://pubmed.ncbi.nlm.nih.gov/19200918/
+design: meta-analysis
+population: Patients with acute or subacute LBP without features of serious conditions, mostly primary care; RCTs of immediate imaging vs usual care
+sample:
+  studies: 6
+  participants: 1804
+read_level: abstract
+findings:
+- claim: Routine immediate lumbar imaging (X-ray, MRI or CT) does not improve pain or function compared with usual care without imaging in low back pain without red flags.
+  effect: Short term SMD 0.19 (95% CI -0.01 to 0.39) pain, 0.11 (-0.29 to 0.50) function; 6-12 months -0.04 (-0.15 to 0.07) pain, 0.01 (-0.17 to 0.19) function (negative favours imaging)
+  grade: promising
+  caveats: Six trials, mostly radiography (indirectness to MRI); read in abstract only. Long-term CIs exclude a meaningful benefit of imaging. Pre-2015, kept as the trial meta-analysis behind current guidelines; karel-2015-routine-imaging agrees.
+limitations:
+- Most applicable to acute or subacute LBP in primary care.
+topics:
+- low-back-pain/imaging
+cited_in: [research/theses/spinal-rehab/notes/triage-and-natural-history.md]
+checked:
+  date: '2026-12-10'
+  by: research run R2S
+  notes: Abstract read from Europe PMC (PubMed 19200918).

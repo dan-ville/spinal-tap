@@ -1,0 +1,42 @@
+id: da-silva-2019-lbp-recurrence
+title: 'Recurrence of low back pain is common: a prospective inception cohort study'
+authors:
+- da Silva T
+- Mills K
+- Brown BT
+- Pocovi N
+- de Campos T
+- Maher C
+- Hancock MJ
+year: 2019
+venue: J Physiother 65(3):159-165
+doi: 10.1016/j.jphys.2019.04.010
+pmid: '31208917'
+url: https://pubmed.ncbi.nlm.nih.gov/31208917/
+design: cohort
+population: 250 adults in Sydney who had recovered from an episode of LBP within the previous month; monthly follow-up for 12 months
+sample:
+  studies: null
+  participants: 250
+read_level: abstract
+licence:
+  spdx: CC-BY-NC-ND-4.0
+  reuse: summarise
+findings:
+- claim: About two in three people who recover from an episode of low back pain have another episode within a year, and about two in five have one that limits activity.
+  effect: 12-month recurrence 69% (95% CI 62 to 74); activity-limiting 40% (33 to 46); care-seeking 41% (34 to 46); median time to recurrence 139 days (105 to 173)
+  grade: promising
+  caveats: Single cohort (imprecision about how far it generalises); recurrence of any episode is a low bar. Read in abstract only. Not lifters.
+- claim: More than two previous episodes, frequent awkward postures and sitting over 5 hours a day predicted recurrence.
+  effect: Prognostic factors; estimates not in the abstract
+  grade: speculative
+  caveats: Exploratory prognostic analysis in one cohort; read in abstract only.
+limitations:
+- Recovery defined by the participant; self-reported monthly recurrence.
+topics:
+- low-back-pain/natural-history
+cited_in: [research/theses/spinal-rehab/notes/triage-and-natural-history.md]
+checked:
+  date: '2026-12-10'
+  by: research run R2S
+  notes: Abstract read from Europe PMC (PubMed 31208917).

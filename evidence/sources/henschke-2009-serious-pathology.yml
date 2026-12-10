@@ -1,0 +1,37 @@
+id: henschke-2009-serious-pathology
+title: Prevalence of and screening for serious spinal pathology in patients presenting to primary care settings with acute low back pain
+authors:
+- Henschke N
+- Maher CG
+- Refshauge KM
+- Herbert RD
+- Cumming RG
+- Bleasel J
+- York J
+- Das A
+- McAuley JH
+year: 2009
+venue: Arthritis Rheum 60(10):3072-3080
+doi: 10.1002/art.24853
+pmid: '19790051'
+url: https://pubmed.ncbi.nlm.nih.gov/19790051/
+design: cohort
+population: 1,172 consecutive patients with acute low back pain in Sydney primary care (GPs, physiotherapists, chiropractors)
+sample:
+  studies: null
+  participants: 1172
+read_level: abstract
+findings:
+- claim: Serious spinal pathology was rare in primary care acute low back pain (under 1%), yet 80% of patients had at least one red flag, so most red flags used alone give many false positives.
+  effect: '11 of 1,172 (0.9%) serious pathology, 8 of them fractures; 80.4% had at least 1 red flag (median 2, IQR 1 to 3); informative flags for fracture: prolonged corticosteroid use, age over 70, significant trauma; 4-item rule AUC 0.834 (95% CI 0.654 to 1.014)'
+  grade: promising
+  caveats: 'Imprecision: 11 cases. Reference standard was 12-month follow-up with specialist review of a random subsample, so some cases may have been missed. Read in abstract only.'
+limitations:
+- Pre-2015 (kept as the primary inception cohort behind the Cochrane reviews and the plan's prevalence claims).
+topics:
+- low-back-pain/red-flags
+cited_in: [research/theses/spinal-rehab/notes/triage-and-natural-history.md]
+checked:
+  date: '2026-12-10'
+  by: research run R2S
+  notes: Abstract read from Europe PMC (PubMed 19790051). Outside the protocol's 2015 window for reviews; included as a primary cohort cited by the included reviews (protocol section 5, reference lists).

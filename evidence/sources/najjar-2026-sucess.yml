@@ -1,0 +1,32 @@
+id: najjar-2026-sucess
+title: 'The Suspected Cauda Equina Syndrome Score (SuCESS): development and validation of a clinical triage tool'
+authors:
+- Najjar E
+- Khan S
+- Masarwa R
+- Grevitt MP
+year: 2026
+venue: Bone Joint J 108-B(3):416-424
+doi: 10.1302/0301-620X.108B3.BJJ-2025-0986.R2
+pmid: '41763246'
+url: https://pubmed.ncbi.nlm.nih.gov/41763246/
+design: cohort
+population: Patients referred with suspected cauda equina syndrome to a UK tertiary spinal unit (development 259, 2016-2018; validation 444, 2020 and 2023)
+sample:
+  studies: null
+  participants: 703
+read_level: abstract
+findings:
+- claim: A six-item bedside score (saddle anaesthesia, reduced perianal sensation, motor weakness, bilateral sciatica, post-void residual, catheterisation) missed no confirmed CES cases at its threshold in one unit's development and validation cohorts.
+  effect: 'At score of 3 or more: sensitivity 100% and NPV 100% (all 64 confirmed cases); specificity 37% (development) to 54% (validation); AUC 0.70 to 0.85'
+  grade: speculative
+  caveats: 'Risk of bias: retrospective development in one centre with temporal (not external-centre) validation. Imprecision: 64 cases, so 100% sensitivity has a lower confidence bound well below 100%. Indirectness: needs clinical examination and a bladder scan; not a self-screen.'
+limitations:
+- Single centre; surgically confirmed CES as reference.
+topics:
+- low-back-pain/red-flags
+cited_in: [research/theses/spinal-rehab/notes/triage-and-natural-history.md]
+checked:
+  date: '2026-12-10'
+  by: research run R2S
+  notes: Abstract read from Europe PMC (PubMed 41763246).

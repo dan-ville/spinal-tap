@@ -1,0 +1,38 @@
+id: akuthota-2019-radicular-weakness
+title: Clinical Course of Motor Deficits from Lumbosacral Radiculopathy Due to Disk Herniation
+authors:
+- Akuthota V
+- Marshall B
+- Boimbo S
+- Osborne MC
+- Garvan CS
+- Garvan GJ
+- Buzanowska M
+- Sauerwein K
+- Sridhar BV
+- Plastaras CT
+year: 2019
+venue: PM R 11(8):807-814
+doi: 10.1002/pmrj.12082
+pmid: '30689304'
+url: https://pubmed.ncbi.nlm.nih.gov/30689304/
+design: cohort
+population: 40 adults with acute radicular weakness from disc herniation at a US academic spine practice
+sample:
+  studies: null
+  participants: 40
+read_level: abstract
+findings:
+- claim: Most people with leg weakness from a disc herniation who did not have surgery regained full strength within a year, mostly in the first 3 months.
+  effect: 33 of 40 had no surgery; 24 followed for 12 months, almost all regained full strength; significant improvement in strength, pain and function at 12 months
+  grade: speculative
+  caveats: 40 people, 9 without full follow-up (imprecision, risk of bias); no comparison group; read in abstract only.
+limitations:
+- Single centre; treatment chosen clinically.
+topics:
+- low-back-pain/disc-herniation
+cited_in: [research/theses/spinal-rehab/notes/triage-and-natural-history.md]
+checked:
+  date: '2026-12-10'
+  by: research run R2S
+  notes: Abstract read from Europe PMC (PubMed 30689304).

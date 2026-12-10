@@ -1,0 +1,33 @@
+id: panagopoulos-2017-mri-change
+title: 'Do MRI Findings Change Over a Period of Up to 1 Year in Patients With Low Back Pain and/or Sciatica?: A Systematic Review'
+authors:
+- Panagopoulos J
+- Hush J
+- Steffens D
+- Hancock MJ
+year: 2017
+venue: Spine (Phila Pa 1976) 42(7):504-512
+doi: 10.1097/BRS.0000000000001790
+pmid: '27428391'
+url: https://pubmed.ncbi.nlm.nih.gov/27428391/
+design: systematic-review
+population: Patients with LBP and/or sciatica with repeat MRI within 12 months
+sample:
+  studies: 12
+  participants: null
+read_level: abstract
+findings:
+- claim: Disc herniations and nerve root compression often shrink or disappear within a year, but only one study has tested whether those changes track symptoms, and it found no association.
+  effect: Herniations reduced or disappeared in 15% to 93% (7 studies); nerve root compression 17% to 91% (2 studies); 1 study on clinical association, none found
+  grade: promising
+  caveats: 'Inconsistency: very wide ranges; no pooling. The association question rests on one study (imprecision). Read in abstract only.'
+limitations:
+- Other MRI findings (Modic, degeneration) had too little data.
+topics:
+- low-back-pain/disc-herniation
+- low-back-pain/imaging
+cited_in: [research/theses/spinal-rehab/notes/triage-and-natural-history.md]
+checked:
+  date: '2026-12-10'
+  by: research run R2S
+  notes: Abstract read from Europe PMC (PubMed 27428391).
