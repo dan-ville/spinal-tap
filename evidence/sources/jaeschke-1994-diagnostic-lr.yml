@@ -24,7 +24,7 @@ limitations:
 - Rules of thumb, not empirically derived cut-offs.
 topics:
 - methods/statistics
-cited_in: []
+cited_in: [research/theses/spinal-rehab/notes/triage-and-natural-history.md, research/theses/spinal-rehab/protocol.md]
 checked:
   date: '2026-12-10'
   by: research run R2S
