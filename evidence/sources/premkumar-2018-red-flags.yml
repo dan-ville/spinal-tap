@@ -1,0 +1,32 @@
+id: premkumar-2018-red-flags
+title: 'Red Flags for Low Back Pain Are Not Always Really Red: A Prospective Evaluation of the Clinical Utility of Commonly Used Screening Questions for Low Back Pain'
+authors:
+- Premkumar A
+- Godfrey W
+- Gottschalk MB
+- Boden SD
+year: 2018
+venue: J Bone Joint Surg Am 100(5):368-374
+doi: 10.2106/JBJS.17.00134
+pmid: '29509613'
+url: https://pubmed.ncbi.nlm.nih.gov/29509613/
+design: cohort
+population: 9,940 patients with a chief complaint of low back pain at a US academic multidisciplinary spine centre
+sample:
+  studies: null
+  participants: 9940
+read_level: abstract
+findings:
+- claim: In a spine-centre population, a negative answer to one or two red-flag questions did not meaningfully lower the probability of serious pathology, and night pain without fever or recent infection was almost always a false positive for infection.
+  effect: 64% of patients with spinal malignancy had no associated red flag; night pain without infection history or fever was a false positive for infection more than 96% of the time; recent trauma and age over 50 were associated with fracture
+  grade: promising
+  caveats: 'Risk of bias: retrospective review of a questionnaire against medical records (the title says prospective; the abstract describes a retrospective review). Indirectness: a specialist spine centre, not primary care or lifters. Read in abstract only.'
+limitations:
+- Single centre; reference standard from records and imaging reports for the same episode.
+topics:
+- low-back-pain/red-flags
+cited_in: []
+checked:
+  date: '2026-12-10'
+  by: research run R2S
+  notes: Abstract read from Europe PMC (PubMed 29509613).

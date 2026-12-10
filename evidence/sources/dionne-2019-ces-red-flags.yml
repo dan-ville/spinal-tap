@@ -1,0 +1,36 @@
+id: dionne-2019-ces-red-flags
+title: What is the diagnostic accuracy of red flags related to cauda equina syndrome (CES), when compared to Magnetic Resonance Imaging (MRI)? A systematic review
+authors:
+- Dionne N
+- Adefolarin A
+- Kunzelman D
+- Trehan N
+- Finucane L
+- Levesque L
+- Walton DM
+- Sadi J
+year: 2019
+venue: Musculoskelet Sci Pract 42:125-133
+doi: 10.1016/j.msksp.2019.05.004
+pmid: '31132655'
+url: https://pubmed.ncbi.nlm.nih.gov/31132655/
+design: meta-analysis
+population: Adults with suspected cauda equina syndrome referred for MRI
+sample:
+  studies: 7
+  participants: 569
+read_level: abstract
+findings:
+- claim: 'Single cauda equina red flags (reduced anal tone, saddle anaesthesia, urinary retention or incontinence, bowel incontinence, leg or back pain) miss most MRI-confirmed cases: they are more specific than sensitive, so their absence does not rule cauda equina compression out.'
+  effect: Pooled sensitivity 0.19 (95% CI 0.09 to 0.33) to 0.43 (0.30 to 0.56); pooled specificity 0.62 (0.59 to 0.73) to 0.88 (0.85 to 0.92), across the signs pooled
+  grade: promising
+  caveats: 'Population: people already suspected of CES and referred for MRI, so accuracy in self-screening lifters is indirect. Imprecision: 569 participants across 7 studies. The abstract does not give each sign''s values or the GRADE ratings the authors made. Read in abstract only.'
+limitations:
+- English only; MRI as reference standard; spectrum limited to suspected-CES referrals.
+topics:
+- low-back-pain/red-flags
+cited_in: []
+checked:
+  date: '2026-12-10'
+  by: research run R2S
+  notes: Abstract read from Europe PMC (PubMed 31132655). The authors used GRADE per test but the abstract does not report the ratings; R2V should read them.

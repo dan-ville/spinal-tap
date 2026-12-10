@@ -1,0 +1,32 @@
+id: verhagen-2017-malignancy-red-flags
+title: 'Most red flags for malignancy in low back pain guidelines lack empirical support: a systematic review'
+authors:
+- Verhagen AP
+- Downie A
+- Maher CG
+- Koes BW
+year: 2017
+venue: Pain 158(10):1860-1868
+doi: 10.1097/j.pain.0000000000000998
+pmid: '28708761'
+url: https://pubmed.ncbi.nlm.nih.gov/28708761/
+design: systematic-review
+population: People with low back pain in primary care; 13 red flags endorsed by 16 guidelines
+sample:
+  studies: 33
+  participants: null
+read_level: abstract
+findings:
+- claim: Of the red flags guidelines list for spinal malignancy, only a history of malignancy and the clinician's strong clinical suspicion have evidence of useful diagnostic accuracy; the origin of many others is unclear or a case report.
+  effect: 5 red flags had accuracy data from 2 or more studies; 2 informative (history of malignancy, strong clinical suspicion). Incidence of malignancy in primary care LBP 0% to 0.7%.
+  grade: promising
+  caveats: 'Risk of bias and imprecision: 7 accuracy studies, rare target condition, so few cases. Read in abstract only; the likelihood ratios are not in the abstract.'
+limitations:
+- Overview of guidelines plus snowball search rather than a full database search; includes case reports for origins.
+topics:
+- low-back-pain/red-flags
+cited_in: []
+checked:
+  date: '2026-12-10'
+  by: research run R2S
+  notes: Abstract read from Europe PMC (PubMed 28708761).

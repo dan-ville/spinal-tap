@@ -1,0 +1,37 @@
+id: finucane-2020-red-flag-framework
+title: International Framework for Red Flags for Potential Serious Spinal Pathologies
+authors:
+- Finucane LM
+- Downie A
+- Mercer C
+- Greenhalgh SM
+- Boissonnault WG
+- Pool-Goudzwaard AL
+- Beneciuk JM
+- Leech RL
+- Selfe J
+year: 2020
+venue: J Orthop Sports Phys Ther 50(7):350-372
+doi: 10.2519/jospt.2020.9971
+pmid: '32438853'
+url: https://pubmed.ncbi.nlm.nih.gov/32438853/
+design: consensus
+population: Clinicians assessing people with spinal pain (IFOMPT-led international framework)
+sample:
+  studies: null
+  participants: null
+read_level: abstract
+findings:
+- claim: An international physiotherapy framework says most red flags lack high-quality accuracy evidence and should feed a clinical-reasoning pathway (suspicion, then action matched to the condition) rather than act as a checklist.
+  effect: Consensus framework; no estimate
+  grade: convention
+  caveats: Consensus, not comparative evidence. Read in abstract (synopsis) only.
+limitations:
+- Framework for clinicians, not for self-screening.
+topics:
+- low-back-pain/red-flags
+cited_in: []
+checked:
+  date: '2026-12-10'
+  by: research run R2S
+  notes: Abstract read from Europe PMC (PubMed 32438853).

@@ -1,0 +1,38 @@
+id: galliker-2020-ed-red-flags
+title: 'Low Back Pain in the Emergency Department: Prevalence of Serious Spinal Pathologies and Diagnostic Accuracy of Red Flags'
+authors:
+- Galliker G
+- Scherer DE
+- Trippolini MA
+- Rasmussen-Barr E
+- LoMartire R
+- Wertli MM
+year: 2020
+venue: Am J Med 133(1):60-72.e14
+doi: 10.1016/j.amjmed.2019.06.005
+pmid: '31278933'
+url: https://pubmed.ncbi.nlm.nih.gov/31278933/
+design: systematic-review
+population: Adults presenting to emergency departments with low back pain
+sample:
+  studies: 22
+  participants: 41320
+read_level: abstract
+findings:
+- claim: Serious spinal pathology is more common in people presenting to an emergency department with back pain than in primary care, but still uncommon.
+  effect: Any serious pathology needing urgent treatment 2.5% to 5.1% (prospective studies), 0.7% to 7.4% (retrospective); vertebral fracture 0.0% to 7.2%; cancer 0.0% to 2.1%; infection 0.0% to 1.9%; cord or cauda equina compression 0.1% to 1.9%
+  grade: promising
+  caveats: 'Inconsistency: wide ranges between studies. Read in abstract only. Setting differs from a lifter screening themselves at home.'
+- claim: In the emergency department, suspicion or history of cancer raises the probability of spinal cancer, and intravenous drug use, an indwelling catheter or another infection site raise the probability of epidural abscess; most red flags were tested in only one study.
+  effect: Direction only in the abstract
+  grade: speculative
+  caveats: 'Imprecision and risk of bias: single studies; no numbers in the abstract.'
+limitations:
+- Search to January 2019; no pooling.
+topics:
+- low-back-pain/red-flags
+cited_in: []
+checked:
+  date: '2026-12-10'
+  by: research run R2S
+  notes: Abstract read from Europe PMC (PubMed 31278933).

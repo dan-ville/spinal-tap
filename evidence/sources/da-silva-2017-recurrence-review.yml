@@ -1,0 +1,34 @@
+id: da-silva-2017-recurrence-review
+title: 'Risk of Recurrence of Low Back Pain: A Systematic Review'
+authors:
+- da Silva T
+- Mills K
+- Brown BT
+- Herbert RD
+- Maher CG
+- Hancock MJ
+year: 2017
+venue: J Orthop Sports Phys Ther 47(5):305-313
+doi: 10.2519/jospt.2017.7415
+pmid: '28355981'
+url: https://pubmed.ncbi.nlm.nih.gov/28355981/
+design: systematic-review
+population: Adults recovered from an LBP episode within the previous 12 months
+sample:
+  studies: 8
+  participants: null
+read_level: abstract
+findings:
+- claim: Before the 2019 inception cohort, the literature gave no robust estimate of recurrence risk; previous episodes were the only consistent predictor.
+  effect: No meta-analysis; the one inception cohort reported 33% recurrence at 1 year
+  grade: speculative
+  caveats: Low-quality, heterogeneous studies (risk of bias, inconsistency). Superseded for the estimate by da-silva-2019-lbp-recurrence.
+limitations:
+- Eight studies; no pooling.
+topics:
+- low-back-pain/natural-history
+cited_in: []
+checked:
+  date: '2026-12-10'
+  by: research run R2S
+  notes: Abstract read from Europe PMC (PubMed 28355981).

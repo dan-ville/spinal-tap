@@ -1,0 +1,32 @@
+id: rashed-2023-regression-predictors
+title: Systematic review and meta-analysis of predictive factors for spontaneous regression in lumbar disc herniation
+authors:
+- Rashed S
+- Vassiliou A
+- Starup-Hansen J
+- Tsang K
+year: 2023
+venue: J Neurosurg Spine 39(4):471-478
+doi: 10.3171/2023.6.SPINE23367
+pmid: '37486886'
+url: https://pubmed.ncbi.nlm.nih.gov/37486886/
+design: meta-analysis
+population: 360 non-surgically managed symptomatic lumbar disc herniations with two or more MRIs, NASS morphology definitions
+sample:
+  studies: 16
+  participants: 360
+read_level: abstract
+findings:
+- claim: 'Disc herniation morphology predicts regression: bulges rarely regress, most extrusions and nearly all sequestrations do.'
+  effect: 'Probability of regression: bulging 13.3%, protruded 52.5%, extruded 70.4%, sequestered 93.0%; mean time to follow-up imaging 11.5 months'
+  grade: promising
+  caveats: 360 cases (imprecision); younger, mostly male patients; read in abstract only.
+limitations:
+- Combined with the earlier Chiu 2015 data.
+topics:
+- low-back-pain/disc-herniation
+cited_in: []
+checked:
+  date: '2026-12-10'
+  by: research run R2S
+  notes: Abstract read from Europe PMC (PubMed 37486886).

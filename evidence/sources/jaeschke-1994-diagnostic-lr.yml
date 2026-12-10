@@ -1,0 +1,31 @@
+id: jaeschke-1994-diagnostic-lr
+title: Users' guides to the medical literature. III. How to use an article about a diagnostic test. B. What are the results and will they help me in caring for my patients?
+authors:
+- Jaeschke R
+- Guyatt GH
+- Sackett DL
+year: 1994
+venue: JAMA 271(9):703-707
+doi: 10.1001/jama.271.9.703
+pmid: '8309035'
+url: https://pubmed.ncbi.nlm.nih.gov/8309035/
+design: narrative-review
+population: Method guidance for clinicians reading diagnostic test studies
+sample:
+  studies: null
+  participants: null
+read_level: secondary
+findings:
+- claim: Likelihood ratios above 10 or below 0.1 generate large changes from pre-test to post-test probability, 5 to 10 and 0.1 to 0.2 moderate, 2 to 5 and 0.2 to 0.5 small, and 1 to 2 and 0.5 to 1 rarely important.
+  effect: Thresholds as widely quoted from this paper
+  grade: convention
+  caveats: 'Not read here: the paper has no abstract in PubMed and no open copy was found. The thresholds are quoted as other method texts give them; R2V should confirm them against the paper.'
+limitations:
+- Rules of thumb, not empirically derived cut-offs.
+topics:
+- methods/statistics
+cited_in: []
+checked:
+  date: '2026-12-10'
+  by: research run R2S
+  notes: 'Source for the protocol''s diagnostic accuracy thresholds (protocol section 3: LR+ 10 or more, LR- 0.1 or less to rule in or out; 2 to 5 and 0.2 to 0.5 small). Metadata from Europe PMC (PubMed 8309035); no abstract.'

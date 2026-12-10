@@ -1,0 +1,38 @@
+id: han-2023-mri-predict-lbp
+title: 'Some magnetic resonance imaging findings may predict future low back pain and disability: a systematic review'
+authors:
+- Han CS
+- Maher CG
+- Steffens D
+- Diwan A
+- Magnussen J
+- Hancock EC
+- Hancock MJ
+year: 2023
+venue: J Physiother 69(2):79-92
+doi: 10.1016/j.jphys.2023.02.007
+pmid: '36914521'
+url: https://pubmed.ncbi.nlm.nih.gov/36914521/
+design: systematic-review
+population: People with and without current LBP who had lumbar MRI, followed for pain and disability
+sample:
+  studies: 40
+  participants: null
+read_level: abstract
+licence:
+  spdx: CC-BY-NC-ND-4.0
+  reuse: summarise
+findings:
+- claim: Most MRI findings do not clearly predict future low back pain; Modic type 1 changes and disc degeneration show weak associations with slightly worse outcomes, and herniation, stenosis and nerve root compression did not predict outcomes in people with current pain.
+  effect: Pooled associations reported as weak; values not in the abstract
+  grade: promising
+  caveats: Mostly single studies (imprecision); observational prognostic evidence (risk of bias). Read in abstract only; numbers to be read in the full text.
+limitations:
+- 28 studies in current LBP, 8 without LBP, 4 mixed.
+topics:
+- low-back-pain/imaging
+cited_in: []
+checked:
+  date: '2026-12-10'
+  by: research run R2S
+  notes: Abstract read from Europe PMC (PubMed 36914521).

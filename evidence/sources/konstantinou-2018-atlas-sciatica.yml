@@ -1,0 +1,43 @@
+id: konstantinou-2018-atlas-sciatica
+title: 'Prognosis of sciatica and back-related leg pain in primary care: the ATLAS cohort'
+authors:
+- Konstantinou K
+- Dunn KM
+- Ogollah R
+- Lewis M
+- van der Windt D
+- Hay EM
+- ATLAS Study Team
+year: 2018
+venue: Spine J 18(6):1030-1040
+doi: 10.1016/j.spinee.2017.10.071
+pmid: '29174459'
+url: https://pubmed.ncbi.nlm.nih.gov/29174459/
+design: cohort
+population: 609 adults consulting UK GPs with back-related leg pain (452, 74%, clinically diagnosed sciatica); MRI at baseline; stepped primary care
+sample:
+  studies: null
+  participants: 609
+read_level: full-text
+licence:
+  spdx: CC-BY-4.0
+  reuse: copy
+findings:
+- claim: Just over half of primary care patients with sciatica or back-related leg pain improved meaningfully in disability within 12 months, with similar outcomes with and without a sciatica diagnosis.
+  effect: 55% improved (30% or greater reduction in RMDQ) at 12 months in both the whole cohort and the sciatica group; 450 (73.9%) followed up at 12 months
+  grade: promising
+  caveats: Single cohort; 26% lost by 12 months (risk of bias); improvement defined as a 30% fall, not recovery. Treated in primary care, so not untreated natural history. Not lifters.
+- claim: Believing the problem will last a long time and attributing many other symptoms to the pain (identity) predicted a worse outcome; longer leg pain duration did too.
+  effect: 'Whole cohort: belief it will last a long time OR 0.27 (95% CI 0.13 to 0.57); identity OR 0.70 (0.53 to 0.93); longer leg pain duration OR 0.41 (0.19 to 0.90)'
+  grade: promising
+  caveats: Prognostic association in one cohort, not a causal effect.
+limitations:
+- UK primary care; MRI and clinical variables did not add much in the combined model.
+topics:
+- low-back-pain/natural-history
+- low-back-pain/disc-herniation
+cited_in: []
+checked:
+  date: '2026-12-10'
+  by: research run R2S
+  notes: 'Full text read from Europe PMC (PMC5984249): abstract, results (follow-up rates, sciatica subgroup) and discussion.'

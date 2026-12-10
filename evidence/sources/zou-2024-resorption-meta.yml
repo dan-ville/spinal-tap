@@ -1,0 +1,35 @@
+id: zou-2024-resorption-meta
+title: 'Incidence of Spontaneous Resorption of Lumbar Disc Herniation: A Meta-analysis'
+authors:
+- Zou T
+- Liu XY
+- Wang PC
+- Chen H
+- Wu PG
+- Feng XM
+- Sun HH
+year: 2024
+venue: Clin Spine Surg 37(6):256-269
+doi: 10.1097/BSD.0000000000001490
+pmid: '37559207'
+url: https://pubmed.ncbi.nlm.nih.gov/37559207/
+design: meta-analysis
+population: 2,233 patients with lumbar disc herniation managed conservatively
+sample:
+  studies: 31
+  participants: 2233
+read_level: abstract
+findings:
+- claim: About 70% of conservatively managed lumbar disc herniations show resorption, more for ruptured (sequestered, extruded) than contained ones, mostly within 6 months.
+  effect: Pooled 70.39%; sequestration 87.77%, extrusion 66.91%, protrusion 37.53%, bulge 13.33%; resorption of 50% or more 43.62%, complete 36.89%
+  grade: promising
+  caveats: No CIs in the abstract; large between-country differences (inconsistency); selection for repeat imaging (risk of bias). Read in abstract only.
+limitations:
+- Search strategy and dates not in the abstract.
+topics:
+- low-back-pain/disc-herniation
+cited_in: []
+checked:
+  date: '2026-12-10'
+  by: research run R2S
+  notes: Abstract read from Europe PMC (PubMed 37559207).

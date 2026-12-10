@@ -1,0 +1,35 @@
+id: wang-2020-regression-meta
+title: 'The incidence of regression after the non-surgical treatment of symptomatic lumbar disc herniation: a systematic review and meta-analysis'
+authors:
+- Wang Y
+- Dai G
+- Jiang L
+- Liao S
+year: 2020
+venue: BMC Musculoskelet Disord 21(1):530
+doi: 10.1186/s12891-020-03548-z
+pmid: '32778091'
+url: https://pubmed.ncbi.nlm.nih.gov/32778091/
+design: meta-analysis
+population: 2,219 patients with symptomatic lumbar disc herniation treated non-surgically
+sample:
+  studies: 38
+  participants: 2219
+read_level: abstract
+licence:
+  spdx: CC-BY-4.0
+  reuse: copy
+findings:
+- claim: About 6 in 10 symptomatic lumbar disc herniations treated without surgery regress on repeat imaging.
+  effect: Pooled incidence of regression 63% (95% CI 49% to 77%); 1,425 of 2,219; higher with quantitative than qualitative measurement
+  grade: promising
+  caveats: 'Inconsistency: heterogeneity explained partly by study type, level and measurement method. Read in abstract only (open full text available: PMC7419225).'
+limitations:
+- The suggested 4 and 10.5 month decision points are the authors' inference, not tested.
+topics:
+- low-back-pain/disc-herniation
+cited_in: []
+checked:
+  date: '2026-12-10'
+  by: research run R2S
+  notes: Abstract read from Europe PMC (PubMed 32778091).
