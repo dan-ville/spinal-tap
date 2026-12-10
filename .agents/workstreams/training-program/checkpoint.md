@@ -157,6 +157,10 @@ Saturday change to "Upper Body 45" (`mrmx9ol6dpi7wu`) needs `update_routine`. Ex
 
 ## Next steps (once the research queue is finished)
 
+0. **Interview first (owner's decision, 2026-12-10).** The program is designed only after the live grilling
+   session (research queue step IV), using the approved `research/theses/spinal-rehab/synthesis-plan.md` and the
+   chapter 8 synthesis. The answers live in the private program page, not in this repository. Anything below
+   that the interview or the synthesis changes is out of date.
 1. Re-run the Lower B dry run with the back squat, show the previews, and save the routines only after
    the owner agrees, ideally before the first load-finding session on Wed Dec 9.
 2. Update the page if the answers change the plan, for example a radicular history or a different
