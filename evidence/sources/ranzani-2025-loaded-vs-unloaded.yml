@@ -1,0 +1,36 @@
+id: ranzani-2025-loaded-vs-unloaded
+title: Is resistance training with external loads superior to unloaded exercise in the management of chronic low back pain? A systematic review and meta-analysis
+authors:
+- Ranzani M
+- Pozzi A
+- Fornasari D
+- Ristori D
+- Testa M
+year: 2025
+venue: Arch Physiother 15:297-313
+doi: 10.33393/aop.2025.3533
+pmid: '41356326'
+url: https://pubmed.ncbi.nlm.nih.gov/41356326/
+design: meta-analysis
+population: Adults with chronic non-specific LBP in RCTs of externally loaded resistance training vs unloaded exercise
+sample:
+  studies: 13
+  participants: 778
+read_level: abstract
+licence:
+  spdx: CC-BY-NC-4.0 (journal default; not checked)
+  reuse: summarise
+findings:
+- claim: Externally loaded resistance training gives similar pain, disability and psychological outcomes to unloaded exercise; a small pain advantage after seven weeks is below any clinical threshold.
+  effect: Pain beyond 7 weeks MD -0.52 on 0-10 (95% CI -0.92 to -0.08); no difference short term or after washout; disability inconsistent
+  grade: promising
+  caveats: Abstract only and no certainty stated (rule 3); 13 small trials; 5 points on 0-100 is a third of the protocol's pain MID. The closest direct test of 'load matters' for Q9.
+topics:
+- low-back-pain/exercise
+cited_in:
+- research/theses/spinal-rehab/notes/treatment.md
+limitations: []
+checked:
+  date: '2026-12-10'
+  by: research run R4S
+  notes: Abstract read from PubMed 41356326 (open full text PMC12680015, not read). Found by the Europe PMC search.

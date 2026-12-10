@@ -1,0 +1,35 @@
+id: michaelson-2016-hll-24-month
+title: 'High load lifting exercise and low load motor control exercises as interventions for patients with mechanical low back pain: A randomized controlled trial with 24-month follow-up'
+authors:
+- Michaelson P
+- Holmberg D
+- Aasa B
+- Aasa U
+year: 2016
+venue: J Rehabil Med 48(5):456-63
+doi: 10.2340/16501977-2091
+pmid: '27097785'
+url: https://pubmed.ncbi.nlm.nih.gov/27097785/
+design: rct
+population: Same 70 adults as aasa-2015-hll-vs-lmc (mechanical LBP), followed to 2, 12 and 24 months
+sample:
+  studies: null
+  participants: 70
+read_level: abstract
+licence:
+  spdx: CC-BY-NC-4.0 (journal default; not checked)
+  reuse: summarise
+findings:
+- claim: At 2, 12 and 24 months, high-load deadlift training and low-load motor control did not differ in pain, disability or quality of life; most participants in both arms improved.
+  effect: No significant between-group differences; 50-80% of participants reported less pain and disability in both arms
+  grade: promising
+  caveats: Same trial as aasa-2015-hll-vs-lmc (not independent); small; 'no difference' in a trial this size cannot rule out a moderate difference (imprecision).
+topics:
+- low-back-pain/exercise
+cited_in:
+- research/theses/spinal-rehab/notes/treatment.md
+limitations: []
+checked:
+  date: '2026-12-10'
+  by: research run R4S
+  notes: Abstract read from PubMed 27097785. Licence not confirmed (open journal).

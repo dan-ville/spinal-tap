@@ -1,0 +1,42 @@
+id: arora-2026-exercise-dose-nma
+title: 'Optimal exercise dose in adults with chronic low back pain disorders: systematic review with dose-response network meta-analysis'
+authors:
+- Arora NK
+- Saueressig T
+- Schleimer T
+- Pedder H
+- Chen X
+- Ibrahim AA
+- Donath L
+- Ehrenbrusthoff K
+year: 2026
+venue: Br J Sports Med, online 24 September 2026 (bjsports-2026-111988)
+doi: 10.1136/bjsports-2026-111988
+pmid: '42785965'
+url: https://pubmed.ncbi.nlm.nih.gov/42785965/
+design: meta-analysis
+population: Adults with chronic LBP disorders (99% non-specific; 2 trials radicular) in RCTs of exercise; search to June 2025
+sample:
+  studies: 239
+  participants: null
+read_level: abstract
+licence:
+  spdx: CC-BY-NC-4.0
+  reuse: summarise
+findings:
+- claim: Low to moderate exercise doses were associated with short-term improvements in disability and pain, with little extra benefit from more exercise; no single optimal dose is supported.
+  effect: 'Model-predicted optimum: disability 4 sessions/week x 25 min for 13 weeks; pain 3 x 30 min for 8 weeks; credible intervals of most doses overlap; 84% of trials high risk of bias; certainty very
+    low to low'
+  grade: speculative
+  certainty: very-low
+  caveats: Authors' GRADE very low to low; meaningful threshold set at 5 points on 0-100, lower than this protocol's MIDs. Few doses met even that beyond the short term.
+limitations:
+- Exercise training for radicular pain is an evidence gap (2 of 239 trials).
+topics:
+- low-back-pain/exercise
+cited_in:
+- research/theses/spinal-rehab/notes/treatment.md
+checked:
+  date: '2026-12-10'
+  by: research run R4S
+  notes: Abstract read from PubMed 42785965 (online ahead of print).

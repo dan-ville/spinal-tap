@@ -1,0 +1,45 @@
+id: saragiotto-2016-motor-control
+title: Motor control exercise for chronic non-specific low-back pain
+authors:
+- Saragiotto BT
+- Maher CG
+- Yamato TP
+- Costa LO
+- Menezes Costa LC
+- Ostelo RW
+- Macedo LG
+year: 2016
+venue: Cochrane Database Syst Rev 2016(1):CD012004
+doi: 10.1002/14651858.CD012004
+pmid: '26742533'
+url: https://pubmed.ncbi.nlm.nih.gov/26742533/
+design: systematic-review
+population: Adults with chronic non-specific LBP in RCTs of motor control exercise; search to April 2015
+sample:
+  studies: 29
+  participants: 2431
+read_level: abstract
+licence:
+  spdx: 'Cochrane: abstract free, full text all rights reserved'
+  reuse: summarise
+findings:
+- claim: Motor control exercise is not clinically more effective than other exercise for pain or disability at any follow-up.
+  effect: No clinically important difference vs other exercise, all time points and outcomes; low to high certainty
+  grade: established
+  certainty: moderate
+  caveats: Review's own GRADE ranges from low to high across contrasts; 'moderate' is a summary for this claim. Abstract only; numbers for the vs-exercise contrasts are in the full text.
+- claim: Against minimal intervention, motor control exercise reduces pain by a medium amount, including at 12 months or more.
+  effect: Long-term pain MD -12.97 (95% CI -18.51 to -7.42), 0-100; low to moderate certainty
+  grade: promising
+  certainty: low
+  caveats: Review's own rating low to moderate; claim takes the lower.
+limitations:
+- Search ends April 2015; newer trials are in hayden-2021-cochrane and the network meta-analyses.
+topics:
+- low-back-pain/exercise
+cited_in:
+- research/theses/spinal-rehab/notes/treatment.md
+checked:
+  date: '2026-12-10'
+  by: research run R4S
+  notes: Abstract read from PubMed 26742533. Answers the 'specific vs general' part of Q8 and the motor-control side of Q9.

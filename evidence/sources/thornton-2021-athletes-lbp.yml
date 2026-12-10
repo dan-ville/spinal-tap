@@ -1,0 +1,41 @@
+id: thornton-2021-athletes-lbp
+title: 'Treating low back pain in athletes: a systematic review with meta-analysis'
+authors:
+- Thornton JS
+- Caneiro JP
+- Hartvigsen J
+- Ardern CL
+- Vinther A
+- Wilkie K
+- Trease L
+- Ackerman KE
+- Wilson F
+year: 2021
+venue: Br J Sports Med 55(12):656-662
+doi: 10.1136/bjsports-2020-102723
+pmid: '33355180'
+url: https://pubmed.ncbi.nlm.nih.gov/33355180/
+design: meta-analysis
+population: Athletes with LBP in RCTs of non-pharmacological treatment; search to September 2020
+sample:
+  studies: 14
+  participants: 541
+read_level: abstract
+licence:
+  spdx: 'publisher: free to read, no commercial re-use'
+  reuse: summarise
+findings:
+- claim: In athletes, exercise generally reduced pain and improved function, but no treatment was shown to be better than another and no exercise trial reported return to sport.
+  effect: Narrative and pooled; pain and disability improved after all treatments; no return-to-sport data for exercise
+  grade: speculative
+  caveats: 14 small trials with bias in several domains; 'improved after treatment' includes within-group change. The only treatment review in athletes found here; none were lifters as a group.
+topics:
+- low-back-pain/exercise
+- low-back-pain/athletes
+cited_in:
+- research/theses/spinal-rehab/notes/treatment.md
+limitations: []
+checked:
+  date: '2026-12-10'
+  by: research run R4S
+  notes: Abstract read from PubMed 33355180.

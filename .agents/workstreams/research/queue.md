@@ -73,7 +73,7 @@ a step is done only when `main`'s copy of this table says `done`.
 | R3S | Chapter 3 (pain, beliefs, education; Q5-Q7): search and notes. | #11 | R1 | ci | done |
 | R3V | Chapter 3 verification. | #11 | R3S | ci | done |
 | R3W | Chapter 3 writing. | #11 | R3V | ci | done |
-| R4S | Chapter 4 (exercise and other treatments; Q8-Q11): search and notes, reading the NG59 evidence reviews, the WHO and JOSPT texts and the 2026 Cochrane manipulation update. | #11 | R1 | ci | todo |
+| R4S | Chapter 4 (exercise and other treatments; Q8-Q11): search and notes, reading the NG59 evidence reviews, the WHO and JOSPT texts and the 2026 Cochrane manipulation update. | #11 | R1 | ci | done |
 | R4V | Chapter 4 verification. | #11 | R4S | ci | todo |
 | R4W | Chapter 4 writing. | #11 | R4V | ci | todo |
 | R5S | Chapter 5 (trunk endurance testing; Q12-Q14): search and notes. | #11 | R1 | ci | todo |
@@ -116,8 +116,18 @@ Runs add one line here in their PR: date, step, PR, result.
 - 2026-12-10, R3S, PR on `claude/research-R3S`: chapter 3 search logged (11 searches, 266 titles screened, 29 abstracts, 3 full texts: Ho 2022, Thiveos 2024, Smith 2017) in `research/theses/spinal-rehab/notes/pain-and-education.md`; 24 new records (PNE, CFT, graded activity and exposure, painful vs pain-free exercise). PNE added to exercise improves function and pain at the end of treatment (Ho 2022, moderate) but fades by 6-12 months; CFT probably beats usual care and other physiotherapy on disability at 6-12 months (Thiveos 2024, moderate; written by CFT's developers), size around the MID; no LBP trial compares pain-contingent with time-contingent progression, and painful vs pain-free exercise shows no clear difference (Tran 2025, very low to low). Spinal Tap's CFT article overstates RESTORE's certainty.
 - 2026-12-10, R3V, PR on `claude/research-R3V`: 11 load-bearing claims checked (`research/theses/spinal-rehab/verification/pain-and-education.md`); Tran 2025, Devonshire 2023, RESTORE and Hrkać 2022 now read in full, Ho 2022, Thiveos 2024 and Smith 2017 re-checked. None refuted. Corrected: one LBP trial does compare time-contingent with pain-contingent progression (Hrkać 2022; graded activity slightly better at 3-6 months, confounded, speculative). CFT certainty is moderate only in the developers' review; an independent review (Marelli 2025) rates it low to very low, so CFT vs active treatment is `promising`, vs usual care `established`. Tran 2025 pain regraded to promising. 4 new records; Wood 2019 unchecked.
 - 2026-12-10, R3W, PR on `claude/research-R3W`: `research/theses/spinal-rehab/chapters/03-pain-and-education.md` written from the R3S notes and R3V report (21 key claims: 6 established, 8 promising, 4 speculative, 3 convention; 31 records, 7 read in full). Pain education with exercise probably helps function and fear short term, may fade by a year; CFT probably beats usual care, may beat active care a little (certainty moderate only in its developers' review); allowing pain may make no difference; the plan's verdict rule and pain-free gate are `convention`. Spinal Tap text that changes is in section 3.5 for RC.
+- 2026-12-10, R4S, PR on `claude/research-R4S`: chapter 4 search logged (9 searches, 307 titles screened, 32 abstracts, 4 full texts: WHO 2023 and JOSPT 2021 guidelines, Gianola 2022, Belavý 2026) in `research/theses/spinal-rehab/notes/treatment.md`; 22 new records, WHO and JOSPT records now full text. Exercise beats no exercise in chronic LBP by about the pain MID (Hayden 2021, moderate) and fades by 12 months; no mode clearly beats another; the one deadlift trial (Aasa 2015, Michaelson 2016) matched low-load motor control to 24 months, and loaded training is no better than unloaded (Ranzani 2025). WHO rates most recommendations low or very low; JOSPT's grade A lists trunk strengthening and endurance as one of six exercise types. The 2026 Cochrane manipulation update (76 trials) finds less than the MID vs sham, very low. NICE NG59 evidence reviews still unreachable (403).
 
 ## Notes for later steps
+
+- **For R4V (from R4S):** the R4S notes end with a checklist. Hayden 2021's 15/10 MIDs are unchecked (the Cochrane
+  full text is not in PMC); Belavý 2026 and Arora 2026 use much smaller MIDs (8.5 and 5 points), so their
+  'clinically meaningful' is not the protocol's. Recurrence after exercise is not yet searched.
+- **For RC (from R4S):** `rehab/passive-therapies` still cites `rubinstein-2011-cochrane-smt`; the 2026 update
+  (`de-zoete-2026-cochrane-smt`) lowers manipulation's certainty to low or very low.
+- **For the owner (from R4S):** the NICE NG59 evidence reviews (nice.org.uk returns 403 here) and the Aasa
+  2015 deadlift trial full text would raise read levels; the WHO guideline downloads through WHO IRIS's
+  DSpace API (`iris.who.int/server/api/core/items/<uuid>/bundles?embed=bitstreams`).
 
 - **For RC (from R3W):** chapter 3 section 3.5 lists the Spinal Tap text it changes (CFT, pain-vs-damage,
   sensitization, graded-exposure articles).

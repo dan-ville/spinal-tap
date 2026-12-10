@@ -1,0 +1,38 @@
+id: rodriguez-dominguez-2026-rt-meta
+title: Does resistance training improve pain intensity, quality of life, and disability in people with chronic nonspecific low back pain? A systematic review and meta-analysis
+authors:
+- Rodríguez-Domínguez ÁJ
+- Moral-Munoz JA
+- Guzmán-Gómez JD
+- Valero-Ortiz J
+- González-Gómez L
+- Cardellat-González M
+year: 2026
+venue: Disabil Rehabil 48(6):1532-1545
+doi: 10.1080/09638288.2025.2566275
+pmid: '41065407'
+url: https://pubmed.ncbi.nlm.nih.gov/41065407/
+design: meta-analysis
+population: Adults with chronic non-specific LBP in RCTs of resistance training vs any comparator; search to April 2025
+sample:
+  studies: 10
+  participants: 434
+read_level: abstract
+licence:
+  spdx: 'publisher: paywalled'
+  reuse: link
+findings:
+- claim: Resistance training reduced pain and disability compared with mixed comparators; only the pain effect reached clinical importance.
+  effect: Pain SMD -1.15 (95% CI -1.67 to -0.62); disability SMD -2.76 (-3.90 to -1.62); authors rate moderate
+  grade: promising
+  caveats: 'Authors'' ''moderate'' is not credible at face value: a disability SMD of 2.76 from 10 small trials signals inconsistency or error, and comparators range from no treatment to other exercise.
+    Graded promising for direction only (abstract, METHODS rule 3 and risk of bias).'
+topics:
+- low-back-pain/exercise
+cited_in:
+- research/theses/spinal-rehab/notes/treatment.md
+limitations: []
+checked:
+  date: '2026-12-10'
+  by: research run R4S
+  notes: Abstract read from PubMed 41065407.

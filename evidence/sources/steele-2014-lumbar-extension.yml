@@ -19,5 +19,5 @@ findings:
 limitations:
   - "Not a systematic review; literature to December 2012."
 topics: [low-back-pain/exercise]
-cited_in: [apps/spinal-tap/src/content/articles/rehab/exercise-modes-compared.mdx, apps/spinal-tap/src/content/articles/rehab/mcgill-approach-and-critics.mdx, research/theses/spinal-rehab/protocol.md]
+cited_in: [apps/spinal-tap/src/content/articles/rehab/exercise-modes-compared.mdx, apps/spinal-tap/src/content/articles/rehab/mcgill-approach-and-critics.mdx, research/theses/spinal-rehab/notes/treatment.md, research/theses/spinal-rehab/protocol.md]
 checked: {date: 2026-12-07, by: "research runs E1 and E2", notes: "Migrated from Spinal Tap sources.yml. Abstract read from PubMed 24328452. E2: evidence card steele-2014-lumbar-extension maps to finding 0; card certainty 'low' was Spinal Tap's own judgement; grade 'contested' kept. The card's claim that isolated lumbar extension training reverses deconditioning goes beyond the abstract."}

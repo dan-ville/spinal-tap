@@ -1,0 +1,41 @@
+id: fernandez-rodriguez-2022-exercise-nma
+title: 'Best Exercise Options for Reducing Pain and Disability in Adults With Chronic Low Back Pain: Pilates, Strength, Core-Based, and Mind-Body. A Network Meta-analysis'
+authors:
+- Fernández-Rodríguez R
+- Álvarez-Bueno C
+- Cavero-Redondo I
+- Torres-Costoso A
+- Pozuelo-Carrascosa DP
+- Reina-Gutiérrez S
+- Pascual-Morena C
+- Martínez-Vizcaíno V
+year: 2022
+venue: J Orthop Sports Phys Ther 52(8):505-521
+doi: 10.2519/jospt.2022.10671
+pmid: '35722759'
+url: https://pubmed.ncbi.nlm.nih.gov/35722759/
+design: meta-analysis
+population: Adults aged 18-65 with chronic LBP in RCTs of exercise; search to July 2021
+sample:
+  studies: 118
+  participants: 9710
+read_level: abstract
+licence:
+  spdx: 'publisher: paywalled'
+  reuse: link
+findings:
+- claim: Against control, every exercise type improved pain and disability except stretching (pain) and McKenzie (disability); Pilates ranked first for both, with strength and core-based exercise next for
+    disability.
+  effect: 'SUCRA: Pilates 93% (pain), 98% (disability); effect sizes not in the abstract'
+  grade: promising
+  caveats: Abstract only, no certainty reported in the abstract (rule 3). SUCRA ranks are probabilities of being best, not effect sizes; 28 head-to-head comparisons, the rest indirect.
+limitations:
+- Dose findings (1-2 sessions a week, 3-9 weeks) come from subgroup comparisons, not randomised dose contrasts.
+topics:
+- low-back-pain/exercise
+cited_in:
+- research/theses/spinal-rehab/notes/treatment.md
+checked:
+  date: '2026-12-10'
+  by: research run R4S
+  notes: Abstract read from PubMed 35722759.

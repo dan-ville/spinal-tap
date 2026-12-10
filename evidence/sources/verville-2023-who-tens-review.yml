@@ -1,0 +1,42 @@
+id: verville-2023-who-tens-review
+title: 'Systematic Review to Inform a World Health Organization (WHO) Clinical Practice Guideline: Benefits and Harms of Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Primary Low Back Pain
+  in Adults'
+authors:
+- Verville L
+- Hincapié CA
+- Southerst D
+- Yu H
+- Bussières A
+- Gross DP
+- Pereira P
+- Mior S
+year: 2023
+venue: J Occup Rehabil 33(4):651-660
+doi: 10.1007/s10926-023-10121-7
+pmid: '37991646'
+url: https://pubmed.ncbi.nlm.nih.gov/37991646/
+design: systematic-review
+population: Adults and older adults with chronic primary LBP in RCTs of TENS vs sham, usual care or no intervention
+sample:
+  studies: 17
+  participants: 1055
+read_level: abstract
+licence:
+  spdx: CC-BY-4.0
+  reuse: copy
+findings:
+- claim: TENS gives a brief, marginal reduction in pain against sham that is not clinically important, and little or no difference on other outcomes.
+  effect: Pain at 2 weeks vs sham MD -0.90 (95% CI -1.54 to -0.26) on 0-10 (9 RCTs); very low certainty
+  grade: speculative
+  certainty: very-low
+  caveats: Review's own GRADE.
+limitations:
+- Several authors report chiropractic research funding (declared).
+topics:
+- low-back-pain/passive-therapy
+cited_in:
+- research/theses/spinal-rehab/notes/treatment.md
+checked:
+  date: '2026-12-10'
+  by: research run R4S
+  notes: 'Abstract read from PubMed 37991646 (open full text PMC10684422 retrieved, not read). Sample: 1027 adults plus 28 older adults.'

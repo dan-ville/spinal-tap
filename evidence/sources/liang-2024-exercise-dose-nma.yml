@@ -1,0 +1,39 @@
+id: liang-2024-exercise-dose-nma
+title: 'The Best Exercise Modality and Dose for Reducing Pain in Adults With Low Back Pain: A Systematic Review With Model-Based Bayesian Network Meta-analysis'
+authors:
+- Liang Z
+- Tian S
+- Wang C
+- Zhang M
+- Guo H
+- Yu Y
+- Wang X
+year: 2024
+venue: J Orthop Sports Phys Ther 54(5):315-327
+doi: 10.2519/jospt.2024.12153
+pmid: '38457134'
+url: https://pubmed.ncbi.nlm.nih.gov/38457134/
+design: meta-analysis
+population: Adults with non-specific chronic LBP in RCTs of exercise reporting pain; search to June 2023
+sample:
+  studies: 82
+  participants: 5033
+read_level: abstract
+licence:
+  spdx: 'publisher: paywalled'
+  reuse: link
+findings:
+- claim: Exercise dose and pain relief follow a U-shaped curve, with the largest effect near 920 MET-minutes a week and Pilates most effective.
+  effect: 'Max response at 920 MET-min: SMD -1.74 (95% CrI -2.43 to -1.04); 520 MET-min/week to reach the MID; very low to moderate certainty'
+  grade: speculative
+  certainty: very-low
+  caveats: Authors rate very low to moderate across outcomes; dose is estimated across trials, not randomised. Contradicts arora-2026-exercise-dose-nma (no clear optimum) on shape.
+topics:
+- low-back-pain/exercise
+cited_in:
+- research/theses/spinal-rehab/notes/treatment.md
+limitations: []
+checked:
+  date: '2026-12-10'
+  by: research run R4S
+  notes: Abstract read from PubMed 38457134.
