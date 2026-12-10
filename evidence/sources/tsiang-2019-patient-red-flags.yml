@@ -1,0 +1,35 @@
+id: tsiang-2019-patient-red-flags
+title: Sensitivity and specificity of patient-entered red flags for lower back pain
+authors:
+- Tsiang JT
+- Kinzy TG
+- Thompson N
+- Tanenbaum JE
+- Thakore NL
+- Khalaf T
+- Katzan IL
+year: 2019
+venue: Spine J 19(2):293-300
+doi: 10.1016/j.spinee.2018.06.342
+pmid: '29959102'
+url: https://pubmed.ncbi.nlm.nih.gov/29959102/
+design: cross-sectional
+population: 500 patients (120 with coded serious spinal pathology, 380 random others) from 4,313 seen at a US tertiary spine clinic, 2013-2014
+sample:
+  studies: null
+  participants: 500
+read_level: abstract
+findings:
+- claim: Red flags entered by patients themselves on a questionnaire had low sensitivity and specificity for serious spinal pathology and agreed poorly with the red flags clinicians recorded.
+  effect: 'History of cancer for malignancy: sensitivity 0.75 (95% CI 0.53 to 0.90), specificity 0.79 (0.75 to 0.82). Osteoporosis, steroid use or trauma for fracture: sensitivity 0.59 (0.44 to 0.72), specificity 0.65 (0.60 to 0.69). Too few infection and cauda equina cases to estimate.'
+  grade: promising
+  caveats: 'Risk of bias: retrospective nested case-control sampling (inflates accuracy compared with a consecutive series) and diagnosis from ICD-9 codes. Indirectness: a tertiary spine clinic. It is the closest study found to a self-screen, which is how a lifter would use the plan''s list. Read in abstract only.'
+limitations:
+- Case-control spectrum; single centre.
+topics:
+- low-back-pain/red-flags
+cited_in: [research/theses/spinal-rehab/verification/triage-and-natural-history.md]
+checked:
+  date: '2026-12-10'
+  by: research run R2V
+  notes: Found in R2V's re-screen of excluded titles (PubMed row 2); R2S would have kept it. Abstract read from PubMed 29959102. Notarangelo 2025 quotes its night-pain values (sensitivity 0.542, specificity 0.496 for malignancy).

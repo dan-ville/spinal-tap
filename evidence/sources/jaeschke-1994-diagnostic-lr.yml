@@ -19,7 +19,7 @@ findings:
 - claim: Likelihood ratios above 10 or below 0.1 generate large changes from pre-test to post-test probability, 5 to 10 and 0.1 to 0.2 moderate, 2 to 5 and 0.2 to 0.5 small, and 1 to 2 and 0.5 to 1 rarely important.
   effect: Thresholds as widely quoted from this paper
   grade: convention
-  caveats: 'Not read here: the paper has no abstract in PubMed and no open copy was found. The thresholds are quoted as other method texts give them; R2V should confirm them against the paper.'
+  caveats: 'Not read: the paper has no abstract, no open copy, and the JAMA page returned 403 to R2V. The thresholds are confirmed only as two open papers quote them (PMC6459574; PMC9045609, which cites this paper as its reference 53).'
 limitations:
 - Rules of thumb, not empirically derived cut-offs.
 topics:
@@ -27,5 +27,5 @@ topics:
 cited_in: [research/theses/spinal-rehab/notes/triage-and-natural-history.md, research/theses/spinal-rehab/protocol.md]
 checked:
   date: '2026-12-10'
-  by: research run R2S
-  notes: 'Source for the protocol''s diagnostic accuracy thresholds (protocol section 3: LR+ 10 or more, LR- 0.1 or less to rule in or out; 2 to 5 and 0.2 to 0.5 small). Metadata from Europe PMC (PubMed 8309035); no abstract.'
+  by: research runs R2S and R2V
+  notes: 'R2V: the bands match two open papers that quote this paper (PMC6459574: "LR > 10 or < 0.1 generate large and often conclusive changes ... 5 - 10 and 0.1 - 0.2 moderate ... 2 - 5 and 0.5 - 0.2 small (but sometimes important) ... 1 - 2 and 0.5 - 1 small and rarely important"). The paper itself is still unread, so read_level stays secondary. R2S: Source for the protocol''s diagnostic accuracy thresholds (protocol section 3: LR+ 10 or more, LR- 0.1 or less to rule in or out; 2 to 5 and 0.2 to 0.5 small). Metadata from Europe PMC (PubMed 8309035); no abstract.'

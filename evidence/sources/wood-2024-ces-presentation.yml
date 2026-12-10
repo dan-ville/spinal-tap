@@ -1,0 +1,36 @@
+id: wood-2024-ces-presentation
+title: 'Can clinical presentation predict radiologically confirmed cauda equina syndrome: retrospective case review of 530 cases at a tertiary emergency department'
+authors:
+- Wood L
+- Dunstan E
+- Karouni F
+- Zlatanos C
+- Elkazaz M
+- Salem KMI
+- D'Aquino DA
+- Lewis M
+year: 2024
+venue: Eur Spine J 33(11):4243-4252
+doi: 10.1007/s00586-024-08474-5
+pmid: '39292253'
+url: https://pubmed.ncbi.nlm.nih.gov/39292253/
+design: cohort
+population: 530 people presenting with suspected cauda equina syndrome to a UK tertiary emergency unit over two years
+sample:
+  studies: null
+  participants: 530
+read_level: abstract
+findings:
+- claim: Among people already suspected of cauda equina syndrome, about 1 in 9 had compression on MRI; bilateral leg pain with absent ankle reflexes distinguished them only moderately.
+  effect: '60 of 530 (11.3%) had radiologically confirmed compression. Bilateral leg pain OR 2.6 (95% CI 1.2 to 5.8); absent bilateral ankle reflexes OR 4.3 (2.0 to 9.6); both together AUC 0.72 (0.61 to 0.83) for a large disc extrusion'
+  grade: speculative
+  caveats: 'Risk of bias: retrospective, single centre, two reference standards. Imprecision: 60 cases. Indirectness: already-suspected referrals, and the predictors need a clinical examination. An AUC of 0.72 is near the protocol''s 0.7 floor. Read in abstract only.'
+limitations:
+- Retrospective routine data.
+topics:
+- low-back-pain/red-flags
+cited_in: [research/theses/spinal-rehab/verification/triage-and-natural-history.md]
+checked:
+  date: '2026-12-10'
+  by: research run R2V
+  notes: Found in R2V's OpenAlex forward-citation search of Dionne 2019. Abstract read from Europe PMC (PubMed 39292253).

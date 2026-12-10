@@ -21,12 +21,12 @@ population: People presenting with low back pain in primary (6 studies), seconda
 sample:
   studies: 14
   participants: null
-read_level: abstract
+read_level: full-text
 findings:
 - claim: Most red flags recommended for vertebral fracture do not usefully change its probability; only a few (trauma, older age, corticosteroid use, and combinations) raise it, and the evidence for each comes from single studies.
   effect: 'Primary care: trauma +LR 1.93 to 12.85 (unspecified fracture), 6.42 (95% CI 2.94 to 14.02) (osteoporotic); age over 70 +LR 11.19 (5.33 to 23.51); corticosteroid use +LR 3.97 (0.20 to 79.15) to 48.50 (11.48 to 204.98); older age and female sex +LR 16.17 (4.47 to 58.43). No meta-analysis (heterogeneity).'
   grade: promising
-  caveats: 'Risk of bias: only one study was at low risk for the reference standard and for flow and timing (QUADAS-2). Imprecision: every estimate comes from a single study, several with very wide CIs. Read in abstract only. Indirectness for lifters: the informative flags (age over 70, corticosteroids) describe osteoporotic fracture in older people; trauma is the flag that applies to a lifter.'
+  caveats: 'Risk of bias: only one study was at low risk for the reference standard and for flow and timing (QUADAS-2). Imprecision: every estimate comes from a single study, several with very wide CIs; the lower corticosteroid estimate (3.97) has a CI from 0.20, so only the higher one is informative. Indirectness for lifters: the informative flags (age over 70, corticosteroids) describe osteoporotic fracture in older people; trauma is the flag that applies to a lifter.'
 limitations:
 - Descriptive synthesis only; no pooled sensitivity or specificity.
 - Search to 26 July 2022.
@@ -35,5 +35,5 @@ topics:
 cited_in: [research/theses/spinal-rehab/notes/triage-and-natural-history.md]
 checked:
   date: '2026-12-10'
-  by: research run R2S
-  notes: Abstract read from Europe PMC (PubMed 37615643). Supersedes CD008643 (Williams 2013, republished 2023 as pub3, PubMed 38014846), whose abstract gives fracture prevalence of 0.7% to 4.5% in primary care and 6.5% to 11% in emergency care; that review has no separate record. Full text is in PMC (PMC10448864) but Europe PMC does not serve it; R2V should try the Cochrane Library copy. The review reports no GRADE certainty in its abstract.
+  by: research runs R2S and R2V
+  notes: 'R2V: full text read from PMC (PMC10448864, the NCBI HTML page): abstract, summary of findings and discussion; every number in finding 0 confirmed. The discussion prints the upper corticosteroid CI as 11.46 to 204.98, the abstract as 11.48; the abstract value is kept. Grade stays promising (risk of bias and imprecision). R2S: Abstract read from Europe PMC (PubMed 37615643). Supersedes CD008643 (Williams 2013, republished 2023 as pub3, PubMed 38014846), whose abstract gives fracture prevalence of 0.7% to 4.5% in primary care and 6.5% to 11% in emergency care; that review has no separate record. Full text is in PMC (PMC10448864) but Europe PMC does not serve it; The review reports no GRADE certainty.'
