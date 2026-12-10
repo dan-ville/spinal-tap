@@ -1,0 +1,44 @@
+id: martinez-romero-2020-extension-reliability-meta
+title: A meta-analysis of the reliability of four field-based trunk extension endurance tests
+authors:
+- Martínez-Romero MT
+- Ayala F
+- De Ste Croix M
+- Vera-Garcia FJ
+- Sainz de Baranda P
+- Santonja-Medina F
+- Sánchez-Meca J
+year: 2020
+venue: Int J Environ Res Public Health 17(9):3088
+doi: 10.3390/ijerph17093088
+pmid: '32365490'
+url: https://pubmed.ncbi.nlm.nih.gov/32365490/
+design: meta-analysis
+population: 28 reliability studies of trunk extension endurance tests in children, adolescents, adults, athletes and clinical samples
+sample:
+  studies: 28
+  participants: null
+read_level: full-text
+licence:
+  spdx: CC-BY-4.0
+  reuse: copy
+findings:
+- claim: Between sessions, the Biering-Sørensen hold has good relative reliability on average, but reliability varies widely between studies.
+  effect: Inter-session ICC 0.88 (95% CI 0.80-0.92, I² 88.9%, 27 cohorts); intra-session 0.88 (0.83-0.92); inter-tester 0.94 (0.84-0.98)
+  grade: promising
+  caveats: 'Inconsistency: I² 89%, unexplained in part; ICC is relative reliability and says nothing directly about the seconds of error a person needs to beat. Indirectness: cohorts include children and
+    adolescents.'
+- claim: Positioning aids, equipment and a familiarisation session were associated with better between-session reliability of the Biering-Sørensen test.
+  effect: 'Moderator analysis: position-control instruments, tools and familiarisation associated with inter-session ICC'
+  grade: speculative
+  caveats: Observational moderator analysis across studies; not a test of a protocol change.
+limitations:
+- Only ICCs pooled; too few studies reported SEM or MDC to pool them.
+- Quality judged with COSMIN.
+topics:
+- low-back-pain/assessment
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Full text read (PMC7246735, CC BY 4.0). Search step only; R5V to re-check the pooled numbers in Table 3 and Figure 2.

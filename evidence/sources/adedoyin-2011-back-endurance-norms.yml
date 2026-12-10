@@ -1,0 +1,36 @@
+id: adedoyin-2011-back-endurance-norms
+title: 'Endurance of low back musculature: normative data for adults'
+authors:
+- Adedoyin RA
+- Mbada CE
+- Farotimi AO
+- Johnson OE
+- Emechete AA
+year: 2011
+venue: J Back Musculoskelet Rehabil 24(2):101-109
+doi: 10.3233/BMR-2011-0282
+pmid: '21558615'
+url: https://pubmed.ncbi.nlm.nih.gov/21558615/
+design: cross-sectional
+population: 561 healthy Nigerian adults aged 19-67; modified Biering-Sørensen test
+sample:
+  studies: null
+  participants: 561
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: Back extensor hold times fall with age and are longer in men than in women.
+  effect: Mean 113 ± 46 s; percentiles by sex and decade in the full text
+  grade: promising
+  caveats: Abstract only; one population; modified protocol.
+limitations:
+- Abstract only.
+topics:
+- low-back-pain/assessment
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Abstract read from PubMed 21558615.

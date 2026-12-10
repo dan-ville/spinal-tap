@@ -1,0 +1,45 @@
+id: oliveira-2018-lumbopelvic-reference-values
+title: Reference values and reliability for lumbopelvic strength and endurance in asymptomatic subjects
+authors:
+- Oliveira IO
+- Pilz B
+- Santos RLG
+- Vasconcelos RA
+- Mello W
+- Grossi DB
+year: 2018
+venue: Braz J Phys Ther 22(1):33-41
+doi: 10.1016/j.bjpt.2017.09.008
+pmid: '29031958'
+url: https://pubmed.ncbi.nlm.nih.gov/29031958/
+design: cross-sectional
+population: 152 asymptomatic adults aged 18-65 by sex, age group (18-40, 41-65) and activity level; reliability subsample
+sample:
+  studies: null
+  participants: 152
+read_level: full-text
+licence:
+  spdx: 'publisher: free full text in PMC; licence not stated in the PMC record'
+  reuse: summarise
+findings:
+- claim: Between-session minimal detectable changes are about 14-15 s for the side bridge, 26 s for the trunk flexor hold and 21 s for the extensor hold.
+  effect: 'MDC: side bridge right 15.1 s, left 14.0 s; flexor 26.0 s; extensor 21.4 s; ICCs 0.84-0.96'
+  grade: promising
+  caveats: 'Imprecision: reliability subsample size in the full text but small; asymptomatic adults only. MDC computed as 1.96 × SEM × √2.'
+- claim: In healthy adults the trunk flexor hold is longer than the extensor hold, so the flexor/extensor ratio is above 1.0.
+  effect: 'Active men 18-40: flexor 284 s, extensor 195 s, side bridge about 89 s (flexor/extensor about 1.46); active men 41-65: 133, 100, 63 s (about 1.33); women similar pattern'
+  grade: promising
+  caveats: 'Indirectness: Brazilian convenience sample, not lifters; protocol differs from McGill 1999 (positions in the full text). Ratios computed here from group means, not reported by the authors.'
+- claim: Hold times fall with age and are longer in active than inactive adults.
+  effect: Older groups held about half as long as younger groups on the flexor and extensor tests
+  grade: promising
+  caveats: Cross-sectional; group sizes 17-24.
+limitations:
+- Ratios not reported by the authors; computed from Table 3 group means in R5S.
+topics:
+- low-back-pain/assessment
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Full text read (PMC5816085). Tables 2 and 3 used. Ratios in finding 1 computed in R5S from group means; a mean of ratios would differ.

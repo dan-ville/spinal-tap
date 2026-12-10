@@ -1,0 +1,37 @@
+id: del-pozo-cruz-2014-office-worker-endurance
+title: Reliability and validity of lumbar and abdominal trunk muscle endurance tests in office workers with nonspecific subacute low back pain
+authors:
+- del Pozo-Cruz B
+- Mocholi MH
+- del Pozo-Cruz J
+- Parraca JA
+- Adsuar JC
+- Gusi N
+year: 2014
+venue: J Back Musculoskelet Rehabil 27(4):399-408
+doi: 10.3233/BMR-140460
+pmid: '24561788'
+url: https://pubmed.ncbi.nlm.nih.gov/24561788/
+design: cross-sectional
+population: '190 office workers: 118 with subacute non-specific LBP, 72 without; 7-day retest in 31 with LBP'
+sample:
+  studies: null
+  participants: 190
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: Prone and supine trunk endurance holds were reliable over a week and separated office workers with and without LBP only modestly.
+  effect: ICC > 0.90; AUC close to or above 0.70 for both tests in both sexes
+  grade: speculative
+  caveats: Abstract only; case-control; AUC near the 0.7 line; the tests are prone and supine holds, not the exact McGill battery.
+limitations:
+- Abstract only.
+topics:
+- low-back-pain/assessment
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Abstract read from PubMed 24561788.

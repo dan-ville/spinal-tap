@@ -1,0 +1,36 @@
+id: biering-sorensen-1984-risk-indicators
+title: Physical measurements as risk indicators for low-back trouble over a one-year period
+authors:
+- Biering-Sørensen F
+year: 1984
+venue: Spine 9(2):106-119
+doi: 10.1097/00007632-198403000-00002
+pmid: '6233709'
+url: https://pubmed.ncbi.nlm.nih.gov/6233709/
+design: cohort
+population: 928 Danish adults aged 30, 40, 50 or 60 from a general population survey (Glostrup); 99% followed up at 12 months
+sample:
+  studies: null
+  participants: 928
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: Good isometric back endurance was associated with fewer first-time episodes of low back trouble in men over one year.
+  effect: Reported as a main finding for men; effect sizes in the full text
+  grade: speculative
+  caveats: Abstract only; one cohort; men only for this finding; many measures tested; later cohorts and a systematic review did not confirm it (hamberg-van-reenen-2007-capacity-review).
+- claim: Recurrence or persistence was linked mainly to how recently the last episode was; weak trunk muscles appeared as residual signs in those with recurrent trouble.
+  effect: Narrative in abstract
+  grade: speculative
+  caveats: Abstract only; association, direction unclear.
+limitations:
+- Abstract only. The original source of the Biering-Sørensen test.
+topics:
+- low-back-pain/assessment
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Abstract read from PubMed 6233709.

@@ -1,0 +1,33 @@
+id: chan-2005-rowers-trunk-endurance
+title: Endurance times of trunk muscles in male intercollegiate rowers in Hong Kong
+authors:
+- Chan RH
+year: 2005
+venue: Arch Phys Med Rehabil 86(10):2009-2012
+doi: 10.1016/j.apmr.2005.04.007
+pmid: '16213246'
+url: https://pubmed.ncbi.nlm.nih.gov/16213246/
+design: cross-sectional
+population: 32 male intercollegiate rowers with over 6 months' rowing and no LBP history; reliability in 5
+sample:
+  studies: null
+  participants: 32
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: Trained rowers held the trunk flexor test longer than the extensor test, the reverse of McGill's 1999 student profile.
+  effect: Flexor 177 ± 89 s, extensor 114 ± 35 s, side bridges 95-98 s; flexor/extensor 1.54, side bridge/extensor 0.85; ICC 0.76-0.93 (n = 5)
+  grade: promising
+  caveats: 'Indirectness: one sport, men only. Imprecision: 32 athletes, reliability in 5.'
+limitations:
+- Abstract only.
+topics:
+- low-back-pain/assessment
+- low-back-pain/athletes
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Abstract read from PubMed 16213246.

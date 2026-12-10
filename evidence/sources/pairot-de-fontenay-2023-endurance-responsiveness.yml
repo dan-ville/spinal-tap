@@ -1,0 +1,40 @@
+id: pairot-de-fontenay-2023-endurance-responsiveness
+title: Is assessing trunk muscle endurance in military with sub-acute and chronic low back pain clinically meaningful?
+authors:
+- Pairot de Fontenay B
+- Perron M
+- Gendron C
+- Langevin P
+- Roy JS
+year: 2023
+venue: Front Sports Act Living 5:1173403
+doi: 10.3389/fspor.2023.1173403
+pmid: '37252428'
+url: https://pubmed.ncbi.nlm.nih.gov/37252428/
+design: cohort
+population: 84 military personnel (support and operational duties) with subacute or chronic non-specific LBP and ODI at least 17/100, before and after a 6-week supervised exercise programme
+sample:
+  studies: null
+  participants: 84
+read_level: full-text
+licence:
+  spdx: CC-BY-4.0
+  reuse: copy
+findings:
+- claim: Gains in trunk endurance hold times after a 6-week programme did not track improvement in disability.
+  effect: 'Correlation of change with ODI change: r = 0.09-0.15 (all P > 0.05) for side bridges, flexor and Biering-Sørensen; no endurance MCID found (AUC < 0.70)'
+  grade: promising
+  caveats: 'Single cohort with no control; Indirectness: active military population. Direct for the plan''s question (whether endurance tracks recovery).'
+- claim: The average gains in hold time after six weeks were smaller than the tests' published minimal detectable change.
+  effect: Biering-Sørensen 79 to 97 s, flexor 81 to 123 s, side bridges 60 to 70 and 76 s; SRM 0.43-0.82; literature MDC95 29-138 s (Evans 2007, Latimer 1999)
+  grade: promising
+  caveats: Single cohort; the MDC range is quoted from other studies.
+limitations: []
+topics:
+- low-back-pain/assessment
+- low-back-pain/athletes
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Full text read (PMC10211465, CC BY 4.0). Table 3 and the discussion used.

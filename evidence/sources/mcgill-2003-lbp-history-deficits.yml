@@ -1,0 +1,37 @@
+id: mcgill-2003-lbp-history-deficits
+title: Previous history of LBP with work loss is related to lingering deficits in biomechanical, physiological, personal, psychosocial and motor control characteristics
+authors:
+- McGill S
+- Grenier S
+- Bluhm M
+- Preuss R
+- Brown S
+- Russell C
+year: 2003
+venue: Ergonomics 46(7):731-746
+doi: 10.1080/0014013031000090134
+pmid: '12745684'
+url: https://pubmed.ncbi.nlm.nih.gov/12745684/
+design: cross-sectional
+population: 72 currently pain-free heavy-industry workers, 26 with a past disabling low back disorder (last episode on average 261 weeks earlier)
+sample:
+  studies: null
+  participants: 72
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: Workers with a past disabling back disorder had different flexion-to-extension strength and endurance ratios from workers without one.
+  effect: '"Perturbed" flexion/extension strength and endurance ratios (direction and size in the full text)'
+  grade: speculative
+  caveats: Abstract only; retrospective cross-sectional design (cannot show cause or prediction); many variables tested in 26 cases.
+limitations:
+- Abstract only. The likely origin of ratio-based gates; R5V should read the ratio values.
+topics:
+- low-back-pain/assessment
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Abstract read from PubMed 12745684.

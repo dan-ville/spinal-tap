@@ -1,0 +1,39 @@
+id: evans-2007-trunk-endurance-athletes
+title: 'Trunk muscle endurance tests: reliability, and gender differences in athletes'
+authors:
+- Evans K
+- Refshauge KM
+- Adams R
+year: 2007
+venue: J Sci Med Sport 10(6):447-455
+doi: 10.1016/j.jsams.2006.09.003
+pmid: '17141568'
+url: https://pubmed.ncbi.nlm.nih.gov/17141568/
+design: cross-sectional
+population: Reliability in non-athletes, then hold times in elite athletes (numbers in the full text)
+sample:
+  studies: null
+  participants: null
+read_level: abstract
+licence:
+  spdx: 'publisher: abstract free, full text paywalled'
+  reuse: link
+findings:
+- claim: The side bridge and trunk flexor holds have high intra- and inter-rater reliability but relatively large measurement error.
+  effect: High ICCs with relatively large SEM values (numbers in the full text)
+  grade: promising
+  caveats: Abstract only; sample sizes and SEMs not in the abstract.
+- claim: Male and female elite athletes held the Biering-Sørensen test equally long, but women held the side bridge for less time than men.
+  effect: No sex difference in extensor time; women significantly shorter side bridge (numbers in the full text)
+  grade: speculative
+  caveats: Abstract only; sample size and sports not given there.
+limitations:
+- Abstract only. Cited by Pairot de Fontenay 2023 as one of two sources of the 29-138 s minimal detectable change range.
+topics:
+- low-back-pain/assessment
+- low-back-pain/athletes
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+checked:
+  date: '2026-12-10'
+  by: research run R5S
+  notes: Abstract read from PubMed 17141568.
