@@ -33,6 +33,7 @@ findings:
 topics:
 - low-back-pain/exercise
 cited_in:
+- research/theses/spinal-rehab/chapters/04-treatment.md
 - research/theses/spinal-rehab/notes/treatment.md
 limitations:
 - The between-group B values in Table III are on an unstated scale (they do not match the mm changes in the text); only p-values and raw means are quoted.
