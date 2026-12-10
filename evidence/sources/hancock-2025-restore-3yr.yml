@@ -36,7 +36,7 @@ limitations:
 - Adverse events not collected at 3 years.
 topics:
 - low-back-pain/psychologically-informed-care
-cited_in: [research/theses/spinal-rehab/notes/pain-and-education.md]
+cited_in: [research/theses/spinal-rehab/chapters/03-pain-and-education.md, research/theses/spinal-rehab/notes/pain-and-education.md]
 checked:
   date: '2026-12-10'
   by: research run R3S
