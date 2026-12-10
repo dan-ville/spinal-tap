@@ -30,8 +30,8 @@ limitations:
 - Abstract only. The likely origin of ratio-based gates; R5V should read the ratio values.
 topics:
 - low-back-pain/assessment
-cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md, research/theses/spinal-rehab/verification/trunk-endurance.md]
 checked:
   date: '2026-12-10'
   by: research run R5S
-  notes: Abstract read from PubMed 12745684.
+  notes: 'R5V (2026-12-10): abstract re-read; it gives no direction or size for the "perturbed" ratios; full text (Taylor & Francis) unreachable. Abstract read from PubMed 12745684.'

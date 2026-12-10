@@ -29,8 +29,8 @@ limitations:
 topics:
 - low-back-pain/assessment
 - low-back-pain/exercise
-cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md]
+cited_in: [research/theses/spinal-rehab/notes/trunk-endurance.md, research/theses/spinal-rehab/verification/trunk-endurance.md]
 checked:
   date: '2026-12-10'
   by: research run R5S
-  notes: Abstract read from PubMed 22072093.
+  notes: 'R5V (2026-12-10): abstract re-read; the PMC copy (PMC3326132) and Springer page returned bot challenges, so the 7 endurance studies were not checked one by one. Abstract read from PubMed 22072093.'
