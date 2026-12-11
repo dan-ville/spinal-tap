@@ -18,5 +18,5 @@ findings:
 limitations:
   - "Eight young adults."
 topics: [biomechanics/diurnal]
-cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+cited_in: [research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
 checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). The source of the 'first hour after rising' figure; supports the timing of fluid loss, not an injury risk. R6V (2026-12-11): abstract re-read: 8 young adults; 19.3 mm and 54% in the first hour after rising confirmed."}

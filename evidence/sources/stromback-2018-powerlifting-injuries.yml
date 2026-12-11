@@ -23,5 +23,5 @@ findings:
 limitations:
   - "Self-selected online sample."
 topics: [injury/strength-sports, low-back-pain/athletes, conditioning/powerlifting]
-cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+cited_in: [research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md]
 checked: {date: '2026-12-11', by: "research run R6S", notes: "Full text read (PMC5954586, CC BY-NC-ND 4.0): definitions, prevalence, injury onset by lift, univariate associations."}

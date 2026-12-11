@@ -19,5 +19,5 @@ findings:
 limitations:
   - "Most included studies are CrossFit; few in the strength sports."
 topics: [injury/strength-sports]
-cited_in: [research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+cited_in: [research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
 checked: {date: '2026-12-11', by: "research run R6V", notes: "Abstract read from PubMed (kept in the R6V re-screen of R6S search row 13). Agrees with tung-2024-weightlifting-powerlifting-injuries and keogh-2017-weight-training-sports-injuries on strongman."}

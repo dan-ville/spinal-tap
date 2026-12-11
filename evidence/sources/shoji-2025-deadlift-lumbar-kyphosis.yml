@@ -18,5 +18,5 @@ findings:
 limitations:
   - "Young trained men, not powerlifters; second repetition of three analysed."
 topics: [biomechanics/spinal-load]
-cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+cited_in: [research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
 checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Full text open in PMC (PMC12583097), not read in this step. R6V (2026-12-11): full text read (PMC12583097): the load effect is in the upper lumbar and lower thoracic regions; the lower lumbar spine showed no significant pairwise difference."}

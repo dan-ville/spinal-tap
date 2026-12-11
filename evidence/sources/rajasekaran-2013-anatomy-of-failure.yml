@@ -18,5 +18,5 @@ findings:
 limitations:
   - "Single centre; surgical cases."
 topics: [biomechanics/disc-injury, low-back-pain/disc-herniation]
-cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+cited_in: [research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
 checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Found through OpenAlex forward citations of callaghan-2001-disc-herniation. The link to the ovine 'surprise loading' results (wade-2015-surprise-loading) is the R6S notes' inference. R6V (2026-12-11): abstract re-read: 117 of 181 (65%) endplate-junction failures confirmed; consecutive surgical patients, no loading history."}

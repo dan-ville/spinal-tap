@@ -19,5 +19,5 @@ findings:
 limitations:
   - "Light load; static optimisation model; healthy participants."
 topics: [biomechanics/spinal-load]
-cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+cited_in: [research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
 checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Full text open in PMC (PMC8599159, CC BY 4.0) but not read in this step. R6V (2026-12-11): full text read (PMC8599159): abstract numbers confirmed; peak L5/S1 shear about 2.5 BW in all styles, about 10% higher in squat than stoop at L5/S1; Potvin 1991's 180% stoop-squat shear increase was not reproduced."}

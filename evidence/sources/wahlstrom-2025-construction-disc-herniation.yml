@@ -19,5 +19,5 @@ findings:
 limitations:
   - "Job-level exposure; surgery is a narrow outcome; men only."
 topics: [low-back-pain/epidemiology, low-back-pain/disc-herniation]
-cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+cited_in: [research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
 checked: {date: '2026-12-11', by: "research run R6S", notes: "Full text read (PMC12593708, CC BY 4.0): methods, job exposure matrix (Table 1) and abstract results. R6V (2026-12-11): abstract re-read: 262 850 men, 2451 cases, RR 1.77 (1.06-2.94) and 1.60 (1.37-1.88) confirmed; exposures from a job exposure matrix, not individual measurement."}

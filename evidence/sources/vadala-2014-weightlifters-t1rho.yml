@@ -18,5 +18,5 @@ findings:
 limitations:
   - "Case-control comparison; T1\u03c1's link to pain or function not shown."
 topics: [connective-tissue/disc, conditioning/powerlifting]
-cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+cited_in: [research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
 checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Samanna 2026's sensitivity analysis omitting this study raised the pooled effect (samanna-2026-disc-meta). R6V (2026-12-11): full text read (PMC5585866, author manuscript): corrected the sample (R6S recorded 26 lifters; the study had 13 lifters and 13 controls, 26 in all) and the lifters' training history."}
