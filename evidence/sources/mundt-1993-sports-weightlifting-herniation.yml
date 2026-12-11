@@ -19,5 +19,5 @@ findings:
 limitations:
   - "Recreational exercisers, not strength athletes; the lumbar effect size is not in the abstract."
 topics: [low-back-pain/disc-herniation, injury/strength-sports]
-cited_in: [research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+cited_in: [research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
 checked: {date: '2026-12-11', by: "research run R6V", notes: "Abstract read from PubMed (step R6V verification search; found among the studies in Hincapié 2025, which rates it moderate risk of bias and does not list weight lifting among its risk factors). The only controlled study found of lifting exercise and disc herniation."}

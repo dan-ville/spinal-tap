@@ -18,5 +18,5 @@ findings:
 limitations:
   - "Case definitions vary widely; no causal analysis."
 topics: [low-back-pain/epidemiology, low-back-pain/disc-herniation]
-cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+cited_in: [research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
 checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Full text open (PMC11754359); download timed out here. R6V (2026-12-11): full text read (PMC11754359, CC BY 4.0): results and discussion. Occupational-load effect sizes 1.6-3.7 come from Seidler 2009 and Bergmann 2017 (EPILIFT). Phase II evidence also lists sport 4-5 times a week vs never (HR 2.7, 1.1-6.3; Mattila). Mundt 1993 (weight lifting, case-control, moderate risk of bias) is included but no lifting association is reported; recorded as mundt-1993-sports-weightlifting-herniation."}

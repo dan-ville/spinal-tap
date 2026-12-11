@@ -18,5 +18,5 @@ findings:
 limitations:
   - "No measure of injury or pain."
 topics: [biomechanics/diurnal, connective-tissue/disc]
-cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+cited_in: [research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
 checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). A 2023 pilot from the same group (Meadows 2023, PMC10041375) measured young adults only; not recorded separately. R6V (2026-12-11): full text read (PMC13454735): diurnal results section. The age effect is weak for normalised strain (r 0.18 pooled); the abstract's 'age-dependent' refers mainly to absolute height."}

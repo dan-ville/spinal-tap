@@ -19,5 +19,5 @@ findings:
 limitations:
   - "Invasive method limits the sample; deformation is not injury."
 topics: [biomechanics/spinal-load]
-cited_in: [research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+cited_in: [research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
 checked: {date: '2026-12-11', by: "research run R6V", notes: "Abstract read from PubMed (step R6V verification search, chapter 6 of the spinal rehab round). Last author group overlaps with von-arx-2021-stoop-squat-loads (Schmid S)."}

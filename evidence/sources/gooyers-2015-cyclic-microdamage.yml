@@ -18,5 +18,5 @@ findings:
 limitations:
   - "Animal tissue; total specimen count not in the abstract."
 topics: [biomechanics/disc-injury]
-cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+cited_in: [research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
 checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). R6V (2026-12-11): abstract re-read: 80% of all specimens survived 5000 cycles and survival was under 67% at 40% of tolerance, so 'usually caused fatigue failure' overstated it; claim reworded. The 30% threshold is the authors' interpretation, consistent with Parkinson 2009."}

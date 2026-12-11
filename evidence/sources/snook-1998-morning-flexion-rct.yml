@@ -18,5 +18,5 @@ findings:
 limitations:
   - "Not replicated; 60 of 85 completed (per the 2002 follow-up)."
 topics: [low-back-pain/exercise, biomechanics/diurnal]
-cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+cited_in: [research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
 checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Searched for replication: OpenAlex forward citations (137; 9 mentioning morning) found none. Full text closed (Spine). R6V (2026-12-11): abstract re-read: 85 randomised, 18-month trial with partial crossover, 33% (11-55%) confirmed. The completion count (60 of 85) and the pain scale are not in the abstract and remain unchecked. Still no replication found (Europe PMC search)."}
