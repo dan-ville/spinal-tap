@@ -18,5 +18,5 @@ findings:
 limitations:
   - "Static tasks; the posture recommendation weighs model outputs the authors chose."
 topics: [biomechanics/spinal-load]
-cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
-checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round)."}
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). R6V (2026-12-11): abstract re-read and confirmed; the authors recommend the freestyle posture or moderate flexion, not lordosis."}

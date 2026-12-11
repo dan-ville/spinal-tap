@@ -1,0 +1,23 @@
+id: mundt-1993-sports-weightlifting-herniation
+title: "An epidemiologic study of sports and weight lifting as possible risk factors for herniated lumbar and cervical discs"
+authors: [Mundt DJ, Kelsey JL, Golden AL, Panjabi MM, Pastides H, Berg AT, Sklar J, Hosea T]
+year: 1993
+venue: "Am J Sports Med 21(6):854-860"
+doi: "10.1177/036354659302100617"
+pmid: "8291639"
+url: https://pubmed.ncbi.nlm.nih.gov/8291639/
+design: cross-sectional
+population: "Case-control study: 287 patients with lumbar and 63 with cervical disc herniation, each matched by sex, source of care and decade of age to one control without back or neck conditions (USA, 1986-1988)"
+sample: {studies: null, participants: 700}
+read_level: abstract
+licence: {spdx: "publisher: abstract free, full text paywalled", reuse: link}
+findings:
+  - claim: "Use of weight-lifting equipment was not associated with lumbar disc herniation, and most sports were not associated with higher risk."
+    effect: "Relative risks for individual sports and lumbar or cervical herniation generally at or below 1.0; weight-lifting equipment not associated with lumbar or cervical herniation; free weights possibly associated with cervical herniation (RR 1.87, 95% CI 0.74 to 4.74)"
+    grade: speculative
+    caveats: "Case-control (recorded as cross-sectional; the schema has no case-control design), start low. Risk of bias: recalled exposure; recreational lifting of the 1980s, dose not in the abstract; moderate risk of bias in hincapie-2025-disc-herniation-risk-factors. Imprecision: lumbar estimate for weight lifting not given in the abstract. Abstract only."
+limitations:
+  - "Recreational exercisers, not strength athletes; the lumbar effect size is not in the abstract."
+topics: [low-back-pain/disc-herniation, injury/strength-sports]
+cited_in: [research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6V", notes: "Abstract read from PubMed (step R6V verification search; found among the studies in Hincapié 2025, which rates it moderate risk of bias and does not list weight lifting among its risk factors). The only controlled study found of lifting exercise and disc herniation."}

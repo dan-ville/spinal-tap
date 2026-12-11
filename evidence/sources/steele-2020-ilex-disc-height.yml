@@ -18,5 +18,5 @@ findings:
 limitations:
   - "Indirect disc measure; tiny sample."
 topics: [connective-tissue/disc, low-back-pain/exercise]
-cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
-checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Design recorded as crossover (within-person wait-list control); the source calls it quasi-experimental."}
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Design recorded as crossover (within-person wait-list control); the source calls it quasi-experimental. R6V (2026-12-11): tried to read the full text: the PMC copy (PMC7097984) is not open access and its XML holds only the abstract; the PDF was not reachable. Abstract numbers re-read and confirmed; stays abstract."}

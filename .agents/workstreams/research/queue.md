@@ -80,7 +80,7 @@ a step is done only when `main`'s copy of this table says `done`.
 | R5V | Chapter 5 verification. | #11 | R5S | ci | done |
 | R5W | Chapter 5 writing. | #11 | R5V | ci | done |
 | R6S | Chapter 6 (spinal loading and tissue adaptation; Q15-Q19): search and notes. | #11 | R1 | ci | done |
-| R6V | Chapter 6 verification. | #11 | R6S | ci | todo |
+| R6V | Chapter 6 verification. | #11 | R6S | ci | done |
 | R6W | Chapter 6 writing. | #11 | R6V | ci | todo |
 | R7S | Chapter 7 (monitoring, load management, return to lifting; Q20-Q25): search and notes. | #11 | R1 | ci | todo |
 | R7V | Chapter 7 verification. | #11 | R7S | ci | todo |
@@ -123,8 +123,16 @@ Runs add one line here in their PR: date, step, PR, result.
 - 2026-12-10, R5V, PR on `claude/research-R5V`: 8 load-bearing claims checked (`research/theses/spinal-rehab/verification/trunk-endurance.md`); Oliveira 2018, Abdelraouf 2026 and Pairot de Fontenay 2023 re-read in full, Brumitt 2013 and Zadeh 2026 read in full. None refuted. Corrected: the plan's ratio targets are McGill's textbook guidance on his 1999 data (Brumitt 2013), and the side bridge rule is an upper limit (< 0.75), not a target; a prospective swimmer cohort (Zadeh 2026) tests a ratio and finds a larger flexor share protective, the opposite of the plan's direction; Pairot's flexor gain exceeds the MDC. MDC arithmetic confirmed (symmetry needs about 15 s, ratio MDC 0.32). Abdelraouf's lifter SDs and BMI split are implausible. 5 new records; McGill 1999 still closed.
 - 2026-12-10, R5W, PR on `claude/research-R5W`: `research/theses/spinal-rehab/chapters/05-trunk-endurance.md` written from the R5S notes and R5V report (20 key claims: 1 established, 7 promising, 1 contested, 7 speculative, 4 convention; 36 records, 7 read in full). The holds rank people reliably but a change needs about 15 s (side bridge) or 21-26 s (flexor, extensor) to exceed noise; the ratio targets are McGill's textbook guidance, the side bridge rule an upper limit; most samples since 1999, lifters included, have flexor/extensor 1.2-1.5; extensor-hold prediction of LBP is contested, the ratios are untested, and endurance gains do not track recovery. All four endurance gates graded `convention`, two below measurement error. Spinal Tap text that changes is in section 5.6 for RC.
 - 2026-12-11, R6S, PR on `claude/research-R6S`: chapter 6 search logged (18 searches, 995 titles screened, 66 abstracts, 4 full texts: Tung 2024, Jentzsch 2020, Wahlström 2025, Strömbäck 2018) in `research/theses/spinal-rehab/notes/loading-and-adaptation.md`; 45 new records (lifting loads, flexion-compression mechanism, disc adaptation, diurnal change, strength-sport injury). Deadlift loads are model outputs (about 17 kN compression) that move by a third with model assumptions; whether lumbar flexion raises load depends on the model; the flexion-herniation mechanism is consistent in animal and cadaveric tissue but untested in lifters; no evidence that resistance training adapts the disc; one unreplicated 1998 RCT supports avoiding early-morning flexion; strength sports injure the back often but at 1-6 injuries/1000 h, with no training risk factor established.
+- 2026-12-11, R6V, PR on `claude/research-R6V`: 11 load-bearing claims checked (`research/theses/spinal-rehab/verification/loading-and-adaptation.md`); von Arx, Hincapié, Vadalà, Shoji and Newman read in full, Tung re-read. None refuted. Corrected: Vadalà had 13 recreational lifters (under 2 years), not 26; the deadlift review's shear range is exceeded by Ramirez 2023 (4.2 kN), whose model gives competition-level compression for 68 kg; Hincapié's occupational-load finding rests on one case-control study; Gooyers overstated; Shoji's load effect is upper lumbar only. Two newer in vivo studies (Bender 2024 implants, Schmid 2024 bone pins) leave flexion-and-load contested; recreational weight lifting was not associated with disc herniation (Mundt 1993). 6 new records.
 
 ## Notes for later steps
+
+- **For R6W (from R6V):** the verification report ends with grades per question and three wording points (stoop vs squat
+  is not flexed vs neutral; cite Mundt 1993 when moving from work to training; Vadalà is 13 recreational lifters). Q17's
+  "lifting harms the disc" needs a reasoned choice between `contested` and `speculative` (Videman 1995 vs Jentzsch, Vadalà).
+- **For R7S (from R6V):** Suri 2025 (`suri-2025-activity-flares`): lifting, bending and squatting raise next-day flare odds
+  slightly but activity hours do not predict 1-year function; belongs to Q21 with Costa 2021.
+- **For RA (from R6V):** SportRxiv was not searched in R6S or R6V; Snook 1998's completion count is unchecked.
 
 - **For R6V (from R6S):** the notes end with a checklist. Six load-bearing sources are open in PMC but unread
   (von Arx, Shoji, Vadalà, Steele 2020, Hincapié, Newman); Europe PMC preprints and SportRxiv were not searched.

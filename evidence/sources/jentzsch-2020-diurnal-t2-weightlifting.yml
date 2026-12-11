@@ -19,5 +19,5 @@ findings:
 limitations:
   - "Small sample; one day."
 topics: [connective-tissue/disc, biomechanics/diurnal]
-cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
 checked: {date: '2026-12-11', by: "research run R6S", notes: "Full text read (PMC7462995, CC BY 4.0): methods (groups, between-scan workout), results and limitations."}

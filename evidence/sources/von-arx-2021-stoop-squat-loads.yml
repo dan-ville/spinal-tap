@@ -9,15 +9,15 @@ url: https://pubmed.ncbi.nlm.nih.gov/34805121/
 design: mechanistic
 population: "30 healthy pain-free adults lifting a 15-kg box repetitively in freestyle, squat and stoop styles; motion-capture-driven full-body musculoskeletal model with a detailed thoracolumbar spine"
 sample: {studies: null, participants: 30}
-read_level: abstract
+read_level: full-text
 licence: {spdx: "CC-BY-4.0", reuse: copy}
 findings:
   - claim: "Lifting a 15-kg box with a stooped, flexed back produced lower modelled lumbar compression than squat or freestyle lifting, with higher shear at most levels but lower shear at L5/S1."
     effect: "Stoop vs freestyle and squat: compression and total load -0.3 to -1.0 BW at all lumbar levels; shear +0.1 to +0.8 BW at T12/L1-L4/L5, -0.2 to -0.4 BW at L5/S1"
     grade: promising
-    caveats: "Measurement of model output (worked example 7). Indirectness: a 15-kg box, not a barbell; healthy adults. Abstract read; full text open (PMC8599159, CC BY)."
+    caveats: "Measurement of model output (worked example 7). Indirectness: a 15-kg box, not a barbell; healthy adults. Full text read. The authors list earlier models that found stoop compression lower, higher or no different, and attribute the spread to task set-up and model choices; the spine was visibly flexed in squat lifting too."
 limitations:
   - "Light load; static optimisation model; healthy participants."
 topics: [biomechanics/spinal-load]
-cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
-checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Full text open in PMC (PMC8599159, CC BY 4.0) but not read in this step."}
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Full text open in PMC (PMC8599159, CC BY 4.0) but not read in this step. R6V (2026-12-11): full text read (PMC8599159): abstract numbers confirmed; peak L5/S1 shear about 2.5 BW in all styles, about 10% higher in squat than stoop at L5/S1; Potvin 1991's 180% stoop-squat shear increase was not reproduced."}
