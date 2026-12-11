@@ -1,0 +1,35 @@
+id: backer-2024-discectomy-rts-survey
+title: 'Return to sports following discectomy: does a consensus exist?'
+authors:
+- Bäcker HC
+- Johnson MA
+- Hanlon J
+- Chan P
+- Turner P
+- Cunningham J
+year: 2024
+venue: Eur Spine J 33:111-117
+doi: 10.1007/s00586-023-07776-4
+pmid: '37280437'
+url: https://pubmed.ncbi.nlm.nih.gov/37280437/
+design: cross-sectional
+population: Survey of members of the Spine Society of Australia (168 invited) on return to activity after lumbar discectomy
+sample:
+  studies: null
+  participants: null
+read_level: abstract
+findings:
+- claim: Spine surgeons do not agree on when or whether patients may return to sport after discectomy; about a third advise avoiding weightlifting, often permanently, and about half recommend waiting 3
+    months before high-level activity.
+  effect: Avoid weightlifting 35.7%; rugby 21.4%; return to high activity after 3 months recommended by 48.4%; return to high activity seen as a recurrence risk by 25.8%
+  grade: convention
+  caveats: Opinion survey; response numbers not clear from the abstract; post-surgical population (outside protocol except Q20 return-to-sport).
+limitations:
+- Surgeon opinion, not outcomes; Australian sample only.
+topics:
+- low-back-pain/return-to-sport
+cited_in: [research/theses/spinal-rehab/notes/return-to-lifting.md]
+checked:
+  date: '2026-12-11'
+  by: research run R7S
+  notes: Abstract read from PubMed (step R7S, chapter 7 of the spinal rehab round).

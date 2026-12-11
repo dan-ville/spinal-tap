@@ -1,0 +1,31 @@
+id: conway-2022-rpe-clbp
+title: The influence of pain, kinesiophobia and psychological comorbidities on the accuracy of rating of perceived exertion in UK military spinal rehabilitation
+authors:
+- Conway D
+- Bliss A
+- Patterson SD
+year: 2022
+venue: BMJ Mil Health 168:292-298
+doi: 10.1136/bmjmilitary-2021-001797
+pmid: '34131066'
+url: https://pubmed.ncbi.nlm.nih.gov/34131066/
+design: cohort
+population: 40 UK military inpatients with chronic LBP in a 3-week rehabilitation programme; RPE vs heart rate during aerobic exercise
+sample:
+  studies: null
+  participants: 40
+read_level: abstract
+findings:
+- claim: In military patients with chronic LBP, RPE accuracy during aerobic exercise was linked to pre-exercise pain and disability at the start of rehabilitation but not after 3 weeks.
+  effect: RPE accuracy -7.2 ± 20.9 at T1 and -4.4 ± 22.6 at T2; correlation with pain and ODI at T1 only
+  grade: speculative
+  caveats: 'Start low (cohort); imprecision (40 people); indirectness: aerobic RPE against heart rate, not repetitions in reserve in lifting. Abstract only.'
+limitations: []
+topics:
+- low-back-pain/exercise
+- effort/rir-accuracy
+cited_in: [research/theses/spinal-rehab/notes/return-to-lifting.md]
+checked:
+  date: '2026-12-11'
+  by: research run R7S
+  notes: Abstract read from PubMed (step R7S, chapter 7 of the spinal rehab round).

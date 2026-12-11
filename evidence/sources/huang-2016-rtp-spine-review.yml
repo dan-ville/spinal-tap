@@ -1,0 +1,33 @@
+id: huang-2016-rtp-spine-review
+title: 'Return-to-Play Recommendations After Cervical, Thoracic, and Lumbar Spine Injuries: A Comprehensive Review'
+authors:
+- Huang P
+- Anissipour A
+- McGee W
+- Lemak L
+year: 2016
+venue: Sports Health 8:19-25
+doi: 10.1177/1941738115610753
+pmid: '26502187'
+url: https://pubmed.ncbi.nlm.nih.gov/26502187/
+design: narrative-review
+population: Clinical review of published return-to-play guidance after spine injury and surgery in athletes (1980-2015)
+sample:
+  studies: null
+  participants: null
+read_level: abstract
+findings:
+- claim: Return-to-play guidance after spine injury rests almost entirely on expert opinion; no standardised criteria exist, but authors agree an athlete should be pain-free, neurologically intact and have
+    full strength and range of motion before returning.
+  effect: Narrative; no pooled data; Level 4
+  grade: convention
+  caveats: Expert opinion and clinical experience, as the review itself says; no study compares criteria.
+limitations:
+- Not a systematic review; criteria are not operationalised (no strength numbers).
+topics:
+- low-back-pain/return-to-sport
+cited_in: [research/theses/spinal-rehab/notes/return-to-lifting.md]
+checked:
+  date: '2026-12-11'
+  by: research run R7S
+  notes: Abstract read from PubMed (step R7S, chapter 7 of the spinal rehab round).

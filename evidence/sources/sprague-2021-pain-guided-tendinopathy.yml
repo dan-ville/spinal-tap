@@ -1,0 +1,35 @@
+id: sprague-2021-pain-guided-tendinopathy
+title: 'Pain-guided activity modification during treatment for patellar tendinopathy: a feasibility and pilot randomized clinical trial'
+authors:
+- Sprague AL
+- Couppé C
+- Pohlig RT
+- Snyder-Mackler L
+- Silbernagel KG
+year: 2021
+venue: Pilot Feasibility Stud 7:58
+doi: 10.1186/s40814-021-00792-5
+pmid: '33632313'
+url: https://pubmed.ncbi.nlm.nih.gov/33632313/
+design: rct
+population: 15 people aged 16-40 with patellar tendinopathy (9 pain-guided, 6 pain-free activity), heavy-slow resistance 3 times a week for 12 weeks
+sample:
+  studies: null
+  participants: 15
+read_level: full-text
+findings:
+- claim: The pain-monitoring model allows pain up to 5/10 during or right after activity, provided pain returns to its pre-activity level by the next morning; in a pilot trial in tendinopathy, people followed
+    it more closely than a pain-free restriction.
+  effect: 'Rule: NPRS ≤ 5/10 during or after activity; back to pre-activity level by the following morning. Compliance 86.1 ± 13.0% (pain-guided) vs 67.1 ± 30.7% (pain-free)'
+  grade: speculative
+  caveats: Pilot feasibility trial (15 people), not powered for outcomes; indirect population (tendon, not back). The rule itself is the model's definition (convention); the adherence comparison is speculative.
+limitations:
+- Feasibility outcomes only.
+topics:
+- connective-tissue/tendon
+- low-back-pain/flares
+cited_in: [research/theses/spinal-rehab/notes/return-to-lifting.md]
+checked:
+  date: '2026-12-11'
+  by: research run R7S
+  notes: Full text read from PMC (PMC7905015) in step R7S. Gives the pain-monitoring model's rules (from Thomeé 1997), which silbernagel-2007-pain-monitoring used for Achilles tendinopathy.

@@ -1,0 +1,44 @@
+id: wilson-2020-back-pain-sports
+title: 'Prevalence and risk factors for back pain in sports: a systematic review with meta-analysis'
+authors:
+- Wilson F
+- Ardern CL
+- Hartvigsen J
+- Dane K
+- Trompeter K
+- Trease L
+- Vinther A
+- Gissane C
+- McDonnell SJ
+- Caneiro JP
+- Newlands C
+- Wilkie K
+- Mockler D
+- Thornton JS
+year: 2020
+venue: Br J Sports Med 55:601-607
+doi: 10.1136/bjsports-2020-102537
+pmid: '33077481'
+url: https://pubmed.ncbi.nlm.nih.gov/33077481/
+design: meta-analysis
+population: Adult athletes across all sports; 86 studies, 30,732 participants (45 high quality)
+sample:
+  studies: 86
+  participants: 30732
+read_level: abstract
+findings:
+- claim: In adult athletes, a previous episode of LBP is the clearest risk factor for LBP; high training volume, periods of load increase and years in the sport are also associated with it.
+  effect: Previous LBP pooled OR 3.5 (95% CI 1.9 to 6.4); 12-month prevalence 51% (41% to 61%), I2 98%; load increase and volume reported as significant associations, not pooled
+  grade: promising
+  caveats: 'Start low (mostly cross-sectional and cohort studies). Inconsistency: I2 97-99% for prevalence. Indirectness: athletes of all sports; load-increase finding is from individual studies, not pooled.
+    Abstract only.'
+limitations:
+- LBP definitions varied; 17 studies gave none.
+topics:
+- low-back-pain/athletes
+- injury/training-load
+cited_in: [research/theses/spinal-rehab/notes/return-to-lifting.md]
+checked:
+  date: '2026-12-11'
+  by: research run R7S
+  notes: Abstract read from PubMed (step R7S, chapter 7 of the spinal rehab round).

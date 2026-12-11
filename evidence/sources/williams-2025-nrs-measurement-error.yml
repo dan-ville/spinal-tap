@@ -1,0 +1,41 @@
+id: williams-2025-nrs-measurement-error
+title: Test-retest reliability and measurement error of the numerical rating scale and visual analogue scale in people with low back pain
+authors:
+- Williams SA
+- Sharma S
+- Cashin AG
+- Jones MD
+- Chiarotto A
+- Hansford HJ
+- Venter M
+- Wewege MA
+- Ferraro MC
+- Devonshire JJ
+- Gustin SM
+- Ostelo RW
+- McAuley JH
+year: 2025
+venue: J Pain 35:105528
+doi: 10.1016/j.jpain.2025.105528
+pmid: '40812541'
+url: https://pubmed.ncbi.nlm.nih.gov/40812541/
+design: cross-sectional
+population: Online test-retest study of adults with acute or chronic non-specific LBP; 298 completed the 20-minute retest (100 acute, 198 chronic), 165 the 24-hour retest
+sample:
+  studies: null
+  participants: 298
+read_level: abstract
+findings:
+- claim: In people with LBP, a change on the 0-10 pain NRS must be about 2 to 3 points before it exceeds measurement error, more than the usual minimal important change.
+  effect: ICC 0.75 to 0.94 (NRS), 0.68 to 0.89 (VAS); smallest detectable change 1.6 to 2.8 of 10 (NRS), 20.9 to 36.5 of 100 (VAS)
+  grade: promising
+  caveats: 'Not rated down for design (test-retest is the right design). Indirectness: pain intensity, not stiffness; group-level SDC applied to one person''s day-to-day change. Abstract only.'
+limitations:
+- Online administration; 24-hour retest has fewer completers.
+topics:
+- methods/measurement
+cited_in: [research/theses/spinal-rehab/notes/return-to-lifting.md]
+checked:
+  date: '2026-12-11'
+  by: research run R7S
+  notes: Abstract read from PubMed (step R7S, chapter 7 of the spinal rehab round).

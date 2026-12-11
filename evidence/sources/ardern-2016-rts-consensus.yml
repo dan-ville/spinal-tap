@@ -1,0 +1,48 @@
+id: ardern-2016-rts-consensus
+title: 2016 Consensus statement on return to sport from the First World Congress in Sports Physical Therapy, Bern
+authors:
+- Ardern CL
+- Glasgow P
+- Schneiders A
+- Witvrouw E
+- Clarsen B
+- Cools A
+- Gojanovic B
+- Griffin S
+- Khan KM
+- Moksnes H
+- Mutch SA
+- Phillips N
+- Reurink G
+- Sadler R
+- Silbernagel KG
+- Thorborg K
+- Wangensteen A
+- Wilk KE
+- Bizzini M
+year: 2016
+venue: Br J Sports Med 50:853-864
+doi: 10.1136/bjsports-2016-096278
+pmid: '27226389'
+url: https://pubmed.ncbi.nlm.nih.gov/27226389/
+design: consensus
+population: 17 expert sports clinicians and researchers (any injury, not specific to the back)
+sample:
+  studies: null
+  participants: null
+read_level: abstract
+findings:
+- claim: Return to sport is best treated as a continuum run alongside rehabilitation, decided by weighing risk and risk tolerance (the StARRT framework), not as a single pass-fail test at the end; the evidence
+    behind specific return criteria is limited.
+  effect: Consensus; no pooled data
+  grade: convention
+  caveats: Expert consensus across injuries; not specific to LBP or lifting.
+limitations:
+- Consensus of 17 experts; mostly lower-limb examples.
+topics:
+- low-back-pain/return-to-sport
+cited_in: [research/theses/spinal-rehab/notes/return-to-lifting.md]
+checked:
+  date: '2026-12-11'
+  by: research run R7S
+  notes: Abstract read from PubMed (step R7S, chapter 7 of the spinal rehab round).

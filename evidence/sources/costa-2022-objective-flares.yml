@@ -1,0 +1,36 @@
+id: costa-2022-objective-flares
+title: Are objective measures of sleep and sedentary behaviours related to low back pain flares?
+authors:
+- Costa N
+- Smits EJ
+- Kasza J
+- Salomoni S
+- Rodriguez-Romero B
+- Ferreira ML
+- Hodges PW
+year: 2022
+venue: Pain 163:1829-1837
+doi: 10.1097/j.pain.0000000000002585
+pmid: '35984383'
+url: https://pubmed.ncbi.nlm.nih.gov/35984383/
+design: cohort
+population: 126 adults with LBP for more than 3 months, wearable sensors and daily smartphone ratings for 28 days; case-crossover
+sample:
+  studies: null
+  participants: 126
+read_level: abstract
+findings:
+- claim: Measured day-to-day physical activity was not associated with pain-defined LBP flares (pain 2 or more points above the person's average); more sedentary time raised and more activity lowered the
+    odds of self-reported flares.
+  effect: No ORs in the abstract; pain-defined flare = 2 or more points above the period's average on 0-10 NRS
+  grade: promising
+  caveats: 'Start low (case-crossover). Imprecision: estimates not in the abstract. Indirectness: everyday activity, not training load. Abstract only.'
+limitations:
+- Same cohort as Costa 2021.
+topics:
+- low-back-pain/flares
+cited_in: [research/theses/spinal-rehab/notes/return-to-lifting.md]
+checked:
+  date: '2026-12-11'
+  by: research run R7S
+  notes: Abstract read from PubMed (step R7S, chapter 7 of the spinal rehab round).

@@ -1,0 +1,37 @@
+id: costa-2021-flare-risk-factors
+title: 'ISSLS Prize in Clinical Science 2021: What are the risk factors for low back pain flares and does this depend on how flare is defined?'
+authors:
+- Costa N
+- Smits E
+- Kasza J
+- Salomoni S
+- Ferreira M
+- Sullivan M
+- Hodges PW
+year: 2021
+venue: Eur Spine J 30:1089-1097
+doi: 10.1007/s00586-021-06730-6
+pmid: '33537911'
+url: https://pubmed.ncbi.nlm.nih.gov/33537911/
+design: cohort
+population: 126 adults with LBP for more than 3 months, smartphone ratings daily for 28 days; case-crossover
+sample:
+  studies: null
+  participants: 126
+read_level: abstract
+findings:
+- claim: In chronic LBP, poor sleep and higher morning pain raised the odds of a flare in the following days, and good sleep lowered them; leisure physical activity and fear of activity raised the odds
+    only of pain-defined flares.
+  effect: Odds ratios not in the abstract; exposures 1 to 3 days before flares compared with control periods
+  grade: promising
+  caveats: 'Start low (case-crossover controls fixed personal factors); not rated down further for a direction claim. Imprecision: ORs and CIs not in the abstract. Indirectness: general chronic LBP. Abstract
+    only.'
+limitations:
+- 28 days only; flare definitions differ (pain rise vs self-reported).
+topics:
+- low-back-pain/flares
+cited_in: [research/theses/spinal-rehab/notes/return-to-lifting.md]
+checked:
+  date: '2026-12-11'
+  by: research run R7S
+  notes: Abstract read from PubMed (step R7S, chapter 7 of the spinal rehab round).

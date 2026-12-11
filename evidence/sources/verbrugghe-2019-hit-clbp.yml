@@ -1,0 +1,37 @@
+id: verbrugghe-2019-hit-clbp
+title: Exercise Intensity Matters in Chronic Nonspecific Low Back Pain Rehabilitation
+authors:
+- Verbrugghe J
+- Agten A
+- Stevens S
+- Hansen D
+- Demoulin C
+- O Eijnde B
+- Vandenabeele F
+- Timmermans A
+year: 2019
+venue: Med Sci Sports Exerc 51:2434-2442
+doi: 10.1249/MSS.0000000000002078
+pmid: '31269004'
+url: https://pubmed.ncbi.nlm.nih.gov/31269004/
+design: rct
+population: 38 adults with chronic non-specific LBP (mean age 44, 12 men); 12 weeks, 24 sessions of 1.5 h, high- vs moderate-intensity combined cardiorespiratory and resistance training
+sample:
+  studies: null
+  participants: 38
+read_level: abstract
+findings:
+- claim: In chronic LBP, a 12-week high-intensity programme reduced disability more than the same programme at moderate intensity and was well tolerated.
+  effect: Modified Oswestry change -64% (HIT) vs -33% (MIT), between-group P < 0.01; pain -56% vs -39% (no between-group difference reported); back strength +10% vs +14%
+  grade: speculative
+  caveats: 'Start high (RCT). Risk of bias: unblinded self-reported disability (Proposal A). Imprecision: 38 people; between-group difference given only as P. Publication bias: one lab (see verbrugghe 2021
+    follow-up). Abstract only.'
+limitations:
+- Group-level percentages only in the abstract; 'high intensity' includes resistance work at high relative loads, not RPE-capped lifting.
+topics:
+- low-back-pain/exercise
+cited_in: [research/theses/spinal-rehab/notes/return-to-lifting.md]
+checked:
+  date: '2026-12-11'
+  by: research run R7S
+  notes: Abstract read from PubMed (step R7S, chapter 7 of the spinal rehab round).
