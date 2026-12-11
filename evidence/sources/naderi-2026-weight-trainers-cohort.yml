@@ -1,0 +1,22 @@
+id: naderi-2026-weight-trainers-cohort
+title: "Psychological Factors as Predictors of Sports Injuries in Weight Trainers: A 9-Month Prospective Cohort Study"
+authors: [Naderi A, Rezvani MH, Sheikhmollahi S, Calmeiro L, Wadey R]
+year: 2026
+venue: "Orthop J Sports Med 14:23259671251407334"
+doi: "10.1177/23259671251407334"
+pmid: "41798101"
+url: https://pubmed.ncbi.nlm.nih.gov/41798101/
+design: cohort
+population: "381 recreational weight trainers (mean 31.9 y, 62% women) followed biweekly for 9 months; injury = any musculoskeletal complaint from weight training"
+sample: {studies: null, participants: 381}
+read_level: abstract
+findings:
+  - claim: "In a prospective cohort of weight trainers, the lower back was the most common injury site, and previous injury, not training variables, was the strongest predictor of a new one."
+    effect: "1.86 injuries/1000 training h; 22% injured; lower back 24.2% of injuries; previous injury OR 3.74; obsessive passion +73%, exercise addiction +12%; training with a partner -70%"
+    grade: promising
+    caveats: "The only prospective cohort of weight trainers found. Imprecision: CIs not in the abstract; backward selection. Indirectness: recreational trainers, not competitive lifters. Abstract read; full text open (PMC12966513)."
+limitations:
+  - "Self-reported injuries; online recruitment."
+topics: [injury/strength-sports, low-back-pain/athletes]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round)."}

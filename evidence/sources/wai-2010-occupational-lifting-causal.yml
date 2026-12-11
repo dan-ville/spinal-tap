@@ -1,0 +1,22 @@
+id: wai-2010-occupational-lifting-causal
+title: "Causal assessment of occupational lifting and low back pain: results of a systematic review"
+authors: [Wai EK, Roffey DM, Bishop P, Kwon BK, Dagenais S]
+year: 2010
+venue: "Spine J 10:554-566"
+doi: "10.1016/j.spinee.2010.03.033"
+pmid: "20494816"
+url: https://pubmed.ncbi.nlm.nih.gov/20494816/
+design: systematic-review
+population: "Workers in 35 studies (9 high quality: 4 case-control, 5 prospective cohorts) of occupational lifting and LBP"
+sample: {studies: 35, participants: null}
+read_level: abstract
+findings:
+  - claim: "A Bradford-Hill review found conflicting evidence that occupational lifting is associated with LBP and no consistent dose-response, so it judged lifting unlikely to be independently causal."
+    effect: "High-quality studies: 4 significant, 5 non-significant associations; 2 of 3 dose-response studies non-significant trends"
+    grade: promising
+    caveats: "Indirectness: occupational lifting, not training. Inconsistency among the included studies. Abstract only. McGill's letter (Spine J 2011) disputes the review's reading of the biomechanical evidence."
+limitations:
+  - "Occupational exposure measured mostly by self-report; the conclusion depends on the review's quality cut-off."
+topics: [low-back-pain/epidemiology]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). A companion review on bending and twisting (Spine J 2010;10:76-88) reaches the same 'conflicting evidence' verdict; not recorded separately."}

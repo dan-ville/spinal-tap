@@ -1,0 +1,22 @@
+id: wade-2014-healthy-discs-herniate
+title: "How healthy discs herniate: a biomechanical and microstructural study investigating the combined effects of compression rate and flexion"
+authors: [Wade KR, Robertson PA, Thambyah A, Broom ND]
+year: 2014
+venue: "Spine 39:1018-1028"
+doi: "10.1097/BRS.0000000000000262"
+pmid: "24503692"
+url: https://pubmed.ncbi.nlm.nih.gov/24503692/
+design: mechanistic
+population: "72 healthy mature ovine lumbar motion segments compressed to failure in neutral or 10\u00b0 flexion at low (2 mm/min) or high (40 mm/min) rates"
+sample: {studies: null, participants: 72}
+read_level: abstract
+findings:
+  - claim: "Healthy animal discs failed through the annulus only when flexion was combined with a fast rate of compression; otherwise the endplate fractured first."
+    effect: "Flexed, high rate: about 50% annulus or annulus-endplate failure, the rest endplate fracture; disc failure load 18% lower than endplate fracture load (P < 0.05)"
+    grade: promising
+    caveats: "Mechanism claim about ovine tissue; indirectness to human discs (the authors argue similar endplate geometry). Abstract only. Speculative as a claim about lifters."
+limitations:
+  - "Ovine segments; single loading to failure."
+topics: [biomechanics/disc-injury]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round)."}

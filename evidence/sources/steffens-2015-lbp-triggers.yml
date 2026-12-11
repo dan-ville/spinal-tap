@@ -1,0 +1,22 @@
+id: steffens-2015-lbp-triggers
+title: "What triggers an episode of acute low back pain? A case-crossover study"
+authors: [Steffens D, Ferreira ML, Latimer J, Ferreira PH, Koes BW, Blyth F, Li Q, Maher CG]
+year: 2015
+venue: "Arthritis Care Res 67:403-410"
+doi: "10.1002/acr.22533"
+pmid: "25665074"
+url: https://pubmed.ncbi.nlm.nih.gov/25665074/
+design: cohort
+population: "999 adults with a new episode of sudden-onset acute LBP from 300 Sydney primary care clinics; exposure to 12 triggers in the 96 h before onset compared with control windows"
+sample: {studies: null, participants: 999}
+read_level: abstract
+findings:
+  - claim: "Handling heavy loads, awkward postures, moderate or vigorous activity and distraction in the hours before raised the odds of a new episode of acute LBP, and onset was most likely between 7 a.m. and noon."
+    effect: "ORs 2.7 (moderate or vigorous physical activity) to 25.0 (distracted during a task); heavy loads OR 13.6 at age 20, 6.0 at 40, 2.7 at 60; risk greatest 7:00 to 12:00"
+    grade: promising
+    caveats: "Case-crossover design controls for fixed personal factors; start low, not rated down further. Risk of bias: recall of exposures over 96 h. Indirectness for training: 'heavy loads' are everyday and occupational, and the time-of-day finding is not adjusted for when people lift. Abstract only."
+limitations:
+  - "Recall bias; time-of-day result descriptive."
+topics: [low-back-pain/epidemiology, biomechanics/diurnal]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Design recorded as cohort (case-crossover, a case-only design). A replication protocol (Silva 2021, BMJ Open) exists; its results were not found. Also relevant to chapter 7 (flares)."}

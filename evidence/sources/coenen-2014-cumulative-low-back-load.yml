@@ -1,0 +1,22 @@
+id: coenen-2014-cumulative-low-back-load
+title: "Cumulative mechanical low-back load at work is a determinant of low-back pain"
+authors: [Coenen P, Kingma I, Boot CR, Bongers PM, van Dieën JH]
+year: 2014
+venue: "Occup Environ Med 71:332-337"
+doi: "10.1136/oemed-2013-101862"
+pmid: "24676271"
+url: https://pubmed.ncbi.nlm.nih.gov/24676271/
+design: cohort
+population: "1131 workers in 19 occupational groups followed 3 years for LBP; low-back moments estimated from video of 93 workers and assigned by group"
+sample: {studies: null, participants: 1131}
+read_level: abstract
+findings:
+  - claim: "In a 3-year cohort of workers, higher cumulative low-back moment at work was associated with LBP, while peak load was not."
+    effect: "Cumulative moment (linear weighted) OR 3.01, squared weighted OR 3.50 (both p < 0.01); peak and tenth-power weighted moments not significant"
+    grade: speculative
+    caveats: "Observational, start low. Risk of bias: exposure assigned by group from a few workers per group; confounding by job. Indirectness: occupational handling, not training. Imprecision: CIs not in the abstract."
+limitations:
+  - "Group-level exposure; LBP self-reported."
+topics: [low-back-pain/epidemiology, biomechanics/spinal-load]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round)."}

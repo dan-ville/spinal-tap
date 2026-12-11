@@ -1,0 +1,22 @@
+id: khoddam-khorasani-2020-lumbar-posture
+title: "Effect of changes in the lumbar posture in lifting on trunk muscle and spinal loads: A combined in vivo, musculoskeletal, and finite element model study"
+authors: [Khoddam-Khorasani P, Arjmand N, Shirazi-Adl A]
+year: 2020
+venue: "J Biomech 104:109728"
+doi: "10.1016/j.jbiomech.2020.109728"
+pmid: "32147242"
+url: https://pubmed.ncbi.nlm.nih.gov/32147242/
+design: mechanistic
+population: "In vivo kinematics of forward trunk flexion (lordotic, free, kyphotic) driving validated musculoskeletal and finite element models"
+sample: {studies: null, participants: null}
+read_level: abstract
+findings:
+  - claim: "A lordotic lumbar posture during forward flexion raised modelled segmental compression and shear and facet forces compared with a kyphotic posture, while changing disc fibre strain little."
+    effect: "Lordotic vs kyphotic: back muscle activity +14-19%; compression +7.5-46.1%; shear +5.4-47.5%; L5-S1 facet force up to +80 N; disc fibre strain -0.4-4.7%; intradiscal pressure +1.8-3.4%"
+    grade: promising
+    caveats: "Measurement of model output; the authors weigh the trade-offs themselves. Sample size not in the abstract. Abstract only."
+limitations:
+  - "Forward flexion tasks, not barbell lifts."
+topics: [biomechanics/spinal-load]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round)."}

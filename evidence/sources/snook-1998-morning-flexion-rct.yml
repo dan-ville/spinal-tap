@@ -1,0 +1,22 @@
+id: snook-1998-morning-flexion-rct
+title: "The reduction of chronic nonspecific low back pain through the control of early morning lumbar flexion. A randomized controlled trial"
+authors: [Snook SH, Webster BS, McGorry RW, Fogleman MT, McCann KB]
+year: 1998
+venue: "Spine 23:2601-2607"
+doi: "10.1097/00007632-199812010-00015"
+pmid: "9854759"
+url: https://pubmed.ncbi.nlm.nih.gov/9854759/
+design: rct
+population: "85 adults with persistent or recurring chronic non-specific LBP; 6-month baseline, then randomised to instruction in controlling early-morning lumbar flexion or sham exercises; control group crossed over after 6 months"
+sample: {studies: null, participants: 85}
+read_level: abstract
+findings:
+  - claim: "Teaching people with chronic LBP to avoid bending forward in the early morning reduced diary-recorded pain intensity compared with sham exercises, in one trial."
+    effect: "Pain intensity reduced in the treatment group (P < 0.01), not in controls; point estimate 33% (95% CI 11-55%); controls improved similarly after crossing over (P < 0.05); days in pain, disability and medication also reduced"
+    grade: promising
+    caveats: "Start high (RCT). Risk of bias: self-reported diaries; participants knew whether they were avoiding flexion; the sham was six exercises the authors call ineffective (Proposal A applies). Imprecision and publication bias: one trial of 85 from one group, never replicated (no replication found in 137 citing works). Abstract only. The outcome is a percentage reduction, not on the protocol's 0-100 scale, so the MID cannot be checked."
+limitations:
+  - "Not replicated; 60 of 85 completed (per the 2002 follow-up)."
+topics: [low-back-pain/exercise, biomechanics/diurnal]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Searched for replication: OpenAlex forward citations (137; 9 mentioning morning) found none. Full text closed (Spine)."}

@@ -1,0 +1,22 @@
+id: calhoon-1999-elite-weightlifter-injuries
+title: "Injury rates and profiles of elite competitive weightlifters"
+authors: [Calhoon G, Fry AC]
+year: 1999
+venue: "J Athl Train 34:232-238"
+doi: null
+pmid: "16558570"
+url: https://pubmed.ncbi.nlm.nih.gov/16558570/
+design: cohort
+population: "Elite US male weightlifters injured in training at US Olympic Training Centers; 6 years of medical injury records"
+sample: {studies: null, participants: null}
+read_level: abstract
+findings:
+  - claim: "In elite weightlifters' medical records, back injuries were mostly strains, most injuries cost a day of training or less, and the rate was about 3 per 1000 hours."
+    effect: "Back, knees and shoulders 64.8% of injuries; back injuries 74.6% strains; 90.5% recommended \u22641 day missed; 3.3 injuries/1000 h"
+    grade: promising
+    caveats: "Medical records, not recall; elite men only. Abstract read; full text open (PMC1322916)."
+limitations:
+  - "Only injuries reported to training-centre staff."
+topics: [injury/strength-sports, low-back-pain/athletes]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). No DOI found in PubMed for this 1999 J Athl Train article."}

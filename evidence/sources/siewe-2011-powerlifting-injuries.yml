@@ -1,0 +1,22 @@
+id: siewe-2011-powerlifting-injuries
+title: "Injuries and overuse syndromes in powerlifting"
+authors: [Siewe J, Rudat J, Röllinghoff M, Schlegel UJ, Eysel P, Michael JW]
+year: 2011
+venue: "Int J Sports Med 32:703-711"
+doi: "10.1055/s-0031-1277207"
+pmid: "21590644"
+url: https://pubmed.ncbi.nlm.nih.gov/21590644/
+design: cross-sectional
+population: "245 competitive and elite German powerlifters from 97 clubs; retrospective questionnaire on training routines and injuries"
+sample: {studies: null, participants: 245}
+read_level: abstract
+findings:
+  - claim: "Competitive powerlifters reported about one injury per 1000 training hours, mostly shoulder, lower back and knee, and those who used weight belts reported more lumbar injuries."
+    effect: "0.3 injuries per lifter per year (1 per 1000 h); 43.3% had problems during routine training; belt use associated with higher lumbar injury rate (size not in the abstract)"
+    grade: speculative
+    caveats: "Retrospective recall. Risk of bias: the belt association is unadjusted and likely confounded (lifters with back trouble may wear belts). Abstract only."
+limitations:
+  - "Retrospective questionnaire; no exposure-adjusted risk factors."
+topics: [injury/strength-sports, low-back-pain/athletes, conditioning/powerlifting]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round)."}

@@ -1,0 +1,22 @@
+id: ensink-1996-lumbar-rom-time-of-day
+title: "Lumbar range of motion: influence of time of day and individual factors on measurements"
+authors: [Ensink FB, Saur PM, Frese K, Seeger D, Hildebrandt J]
+year: 1996
+venue: "Spine 21:1339-1343"
+doi: "10.1097/00007632-199606010-00012"
+pmid: "8725926"
+url: https://pubmed.ncbi.nlm.nih.gov/8725926/
+design: cross-sectional
+population: "29 patients with chronic LBP; lumbar range of motion measured morning, noon and afternoon"
+sample: {studies: null, participants: 29}
+read_level: abstract
+findings:
+  - claim: "In people with chronic LBP, total lumbar range of motion increased from morning to afternoon while extension did not change."
+    effect: "Inclinometer and modified Schober total ROM increased significantly through the day; extension independent of time (values not in the abstract)"
+    grade: promising
+    caveats: "Direct measurement in the target population; imprecision: 29 patients. Abstract only."
+limitations:
+  - "Clinical ROM methods; no outcome beyond ROM."
+topics: [biomechanics/diurnal, low-back-pain/assessment]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round)."}

@@ -1,0 +1,22 @@
+id: steele-2015-disc-loading-review
+title: "Can specific loading through exercise impart healing or regeneration of the intervertebral disc?"
+authors: [Steele J, Bruce-Low S, Smith D, Osborne N, Thorkeldsen A]
+year: 2015
+venue: "Spine J 15:2117-2121"
+doi: "10.1016/j.spinee.2014.08.446"
+pmid: "26409630"
+url: https://pubmed.ncbi.nlm.nih.gov/26409630/
+design: narrative-review
+population: "Narrative review of animal and human studies of loading and disc regeneration"
+sample: {studies: null, participants: null}
+read_level: abstract
+findings:
+  - claim: "Animal studies suggest a dose-response between disc loading and regenerative processes, with very high loads, volumes or frequencies harmful, but whether exercise can heal human discs was unknown."
+    effect: "Narrative; no pooled estimate"
+    grade: speculative
+    caveats: "Narrative review; animal evidence applied to humans. Abstract only."
+limitations:
+  - "Narrative; no systematic search."
+topics: [connective-tissue/disc]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round)."}

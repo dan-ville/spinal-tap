@@ -1,0 +1,27 @@
+id: stromback-2018-powerlifting-injuries
+title: "Prevalence and Consequences of Injuries in Powerlifting: A Cross-sectional Study"
+authors: [Strömbäck E, Aasa U, Gilenstam K, Berglund L]
+year: 2018
+venue: "Orthop J Sports Med 6:2325967118771016"
+doi: "10.1177/2325967118771016"
+pmid: "29785405"
+url: https://pubmed.ncbi.nlm.nih.gov/29785405/
+design: cross-sectional
+population: "104 Swedish subelite classic powerlifters (53 women, 51 men); online questionnaire; injury = pain or impairment that affects training"
+sample: {studies: null, participants: 104}
+read_level: full-text
+licence: {spdx: "CC-BY-NC-ND-4.0", reuse: summarise}
+findings:
+  - claim: "Most subelite powerlifters were training with a current injury, the lumbopelvic region was the most common site, and few stopped training because of it."
+    effect: "Current injury 70% (73/104); injury in past 12 months 87% (83/95); lumbopelvic region most common in both sexes; 16% (11/70) of the currently injured stopped training completely"
+    grade: promising
+    caveats: "One cross-sectional sample; pain-based definition inflates prevalence relative to time-loss studies."
+  - claim: "Powerlifters with a current injury squatted less often per week than those without, the opposite of a 'more squatting, more injury' pattern."
+    effect: "Squat sessions per week, current injury in any region: OR 0.62 (95% CI 0.39-0.99); injured 2.10 vs uninjured 2.55 sessions/week; univariate only"
+    grade: speculative
+    caveats: "Cross-sectional: injured lifters may squat less because they are injured (reverse causation). Univariate, many comparisons. Imprecision: CI reaches 0.99."
+limitations:
+  - "Self-selected online sample."
+topics: [injury/strength-sports, low-back-pain/athletes, conditioning/powerlifting]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Full text read (PMC5954586, CC BY-NC-ND 4.0): definitions, prevalence, injury onset by lift, univariate associations."}

@@ -1,0 +1,22 @@
+id: keogh-2017-weight-training-sports-injuries
+title: "The Epidemiology of Injuries Across the Weight-Training Sports"
+authors: [Keogh JW, Winwood PW]
+year: 2017
+venue: "Sports Med 47:479-501"
+doi: "10.1007/s40279-016-0575-0"
+pmid: "27328853"
+url: https://pubmed.ncbi.nlm.nih.gov/27328853/
+design: systematic-review
+population: "20 injury-epidemiology studies of competitive weightlifting, powerlifting, bodybuilding, strongman, Highland Games and CrossFit athletes (4 prospective; 5 low risk of bias)"
+sample: {studies: 20, participants: null}
+read_level: abstract
+findings:
+  - claim: "Across weight-training sports, injury rates are low compared with team sports, highest in strongman and Highland Games, and the lower back is one of the most commonly injured sites."
+    effect: "Bodybuilding 0.24-1 injury/1000 h; strongman 4.5-6.1; Highland Games 7.5; shoulder, lower back, knee, elbow and wrist/hand most common; few differences by age, sex, standard or bodyweight class"
+    grade: promising
+    caveats: "Mostly retrospective designs; only 5 of 20 studies low risk of bias. Abstract only."
+limitations:
+  - "Retrospective recall; differing injury definitions."
+topics: [injury/strength-sports, low-back-pain/athletes]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round)."}

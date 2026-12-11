@@ -1,0 +1,22 @@
+id: swain-2020-posture-causality-umbrella
+title: "No consensus on causality of spine postures or physical exposure and low back pain: A systematic review of systematic reviews"
+authors: [Swain CTV, Pan F, Owen PJ, Schmidt H, Belavy DL]
+year: 2020
+venue: "J Biomech 102:109312"
+doi: "10.1016/j.jbiomech.2019.08.006"
+pmid: "31451200"
+url: https://pubmed.ncbi.nlm.nih.gov/31451200/
+design: umbrella-review
+population: "41 systematic reviews (1990-June 2018) of spinal posture or physical exposure and LBP"
+sample: {studies: 41, participants: null}
+read_level: abstract
+findings:
+  - claim: "Across 41 systematic reviews, posture, bending, lifting and heavy physical work are associated with LBP in many reviews, but none establishes causation; prospective-only reviews are the least consistent."
+    effect: "Positive and null associations across reviews; meta-analyses more often positive; evidence of temporality and dose-response mixed"
+    grade: promising
+    caveats: "Indirectness: occupational and daily-life exposures, not training. Abstract only."
+limitations:
+  - "Reviews of mostly occupational exposure; AMSTAR quality varied."
+topics: [low-back-pain/epidemiology]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round)."}

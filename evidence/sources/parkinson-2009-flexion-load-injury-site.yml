@@ -1,0 +1,22 @@
+id: parkinson-2009-flexion-load-injury-site
+title: "The role of dynamic flexion in spine injury is altered by increasing dynamic load magnitude"
+authors: [Parkinson RJ, Callaghan JP]
+year: 2009
+venue: "Clin Biomech 24:148-154"
+doi: "10.1016/j.clinbiomech.2008.11.007"
+pmid: "19121880"
+url: https://pubmed.ncbi.nlm.nih.gov/19121880/
+design: mechanistic
+population: "50 porcine cervical spinal units cyclically compressed and flexed to lift-like profiles at 10, 30, 50, 70 or 90% of predicted tolerance, until failure or 12 h"
+sample: {studies: null, participants: 50}
+read_level: abstract
+findings:
+  - claim: "In porcine spines cycled in flexion, high peak loads broke the vertebra after few cycles, and disc injury appeared only with low peak loads (30% of tolerance or less) over many thousands of cycles."
+    effect: "No disc injury above 30% of tolerance; disc-injured specimens tolerated 9000 vs 930 cycles to failure (P < 0.0001) and about 10 times the cumulative compression, shear and angular excursion"
+    grade: promising
+    caveats: "Mechanism claim about porcine cervical tissue (direct for the mechanism; abstract only). As a claim about lifting it is speculative: animal tissue, no rest or repair between cycles."
+limitations:
+  - "Porcine cervical units as a model of the human lumbar spine."
+topics: [biomechanics/disc-injury]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Same laboratory as callaghan-2001-disc-herniation."}
