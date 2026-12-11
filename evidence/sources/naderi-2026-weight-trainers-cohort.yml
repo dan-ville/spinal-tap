@@ -18,5 +18,5 @@ findings:
 limitations:
   - "Self-reported injuries; online recruitment."
 topics: [injury/strength-sports, low-back-pain/athletes]
-cited_in: [research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/notes/return-to-lifting.md, research/theses/spinal-rehab/verification/return-to-lifting.md]
+cited_in: [research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/chapters/07-return-to-lifting.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/notes/return-to-lifting.md, research/theses/spinal-rehab/verification/return-to-lifting.md]
 checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). R7V (2026-12-11): full text read (PMC12966513): R6S/R7S said training variables were not predictors; frequency and hours were univariable predictors that backward selection dropped. Claim corrected."}
