@@ -39,7 +39,7 @@ Every claim is graded `established`, `promising`, `contested`, `speculative` or 
 | 5 | [`chapters/05-trunk-endurance.md`](chapters/05-trunk-endurance.md) | Trunk endurance testing | Q12-Q14 | 20 | 36 | 4,600 |
 | 6 | [`chapters/06-loading-and-adaptation.md`](chapters/06-loading-and-adaptation.md) | Spinal loading and tissue adaptation | Q15-Q19 | 27 | 63 | 5,900 |
 | 7 | [`chapters/07-return-to-lifting.md`](chapters/07-return-to-lifting.md) | Monitoring, load management and return to lifting | Q20-Q25 | 26 | 47 | 6,300 |
-| 8 | — | Synthesis: the plan, rule by rule | all | — | — | not yet written |
+| 8 | [`chapters/08-synthesis.md`](chapters/08-synthesis.md) | Synthesis: the plan, rule by rule | all | 52 calls | 48 | 4,400 |
 
 In all: 244 records cited (204 added by this round), 53 read in full text; 140 key claims, of which 18
 `established`, 59 `promising`, 3 `contested`, 40 `speculative`, 19 `convention` and one graded in
@@ -59,6 +59,8 @@ parts; 66 load-bearing claims verified, none refuted, 19 corrected or narrowed.
   evidence that resistance training adapts the disc, and little that it harms it.
 - **7.** None of the plan's monitoring and return rules has been tested or contradicted; the verdict's
   two-point line sits at the edge of a pain scale's measurement error.
+- **8.** The plan's shape stays; three McGill ratio gates go, the red-flag list changes, and nearly
+  every number stays a labelled starting number (draft, waiting for the owner's review).
 
 ## Corrections since writing
 
