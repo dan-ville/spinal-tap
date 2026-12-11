@@ -213,8 +213,8 @@ activity slightly better at three to six months, confounded [@hrkac-2022-graded-
 ### Does watching pain make it worse?
 
 One worry about a daily check-in is that attending to pain amplifies it. In 2,892† Danish chiropractic
-patients, a year of weekly text-message pain ratings did not worsen outcomes; pain at 12 months was 0.40†
-points lower (0.19 to 0.62†), activity limitation no different; not randomised
+patients, a year of weekly text-message pain ratings did not worsen outcomes; pain at 12 months was 0.40
+points lower (0.19 to 0.62), activity limitation no different; not randomised
 [@kongsted-2021-weekly-pain-monitoring] (speculative). This is weekly, not daily, monitoring.
 
 ### What this means for the verdict

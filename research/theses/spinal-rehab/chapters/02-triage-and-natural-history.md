@@ -69,8 +69,8 @@ ended in January 2019, so it does not include Shaw.
 
 The population closest to young lifters is the US military health system: of 1,214,604 people seeking
 care for LBP, about 55% on active duty with a mean age of 35, cauda equina syndrome and vertebral
-fracture were each diagnosed in about 0.02% within 90 days†, and any "red-flag diagnosis", including
-non-spinal ones such as aortic or gynaecological conditions, in 2.9%† [@rhon-2026-military-red-flags].
+fracture were each diagnosed in about 0.02% within 90 days, and any "red-flag diagnosis", including
+non-spinal ones such as aortic or gynaecological conditions, in 2.9% [@rhon-2026-military-red-flags]. Its 1.2% for infection counts urinary tract infections; spinal infection alone was 0.008%.
 Diagnoses there come from administrative codes, which can miss cases. The direction agrees across all
 of these: serious pathology is rare, and the base rate matters, because a flag that doubles a 1-in-1,000
 risk still leaves it low.
@@ -120,7 +120,7 @@ examination had sensitivity 0.23 to 0.53† [@tabrah-2022-dre-ces]. In an emerge
 the comparison is with all back pain rather than with suspected CES, saddle anaesthesia (+LR 11.0†),
 acute urinary retention (6.4†) and loss of anal tone (6.3†) raised the probability of serious spinal
 pathology moderately to a lot [@shaw-2020-ed-red-flags]. Among 530 suspected-CES referrals (11%
-confirmed), only bilateral leg pain with absent ankle reflexes discriminated, at AUC 0.72†
+confirmed), only bilateral leg pain with absent ankle reflexes discriminated, at AUC 0.72 against a surgeon's definition (disc extrusion filling over 75% of the canal)
 [@wood-2024-ces-presentation] (speculative). A 2026 six-item bedside score missed none of 64 confirmed
 cases in one unit (specificity 37% to 54%†) but needs a clinician and a bladder scan
 [@najjar-2026-sucess] (speculative). Two published corrigenda to Dionne 2019 have not been read, so
@@ -140,9 +140,9 @@ retrospective.
 
 **Symptoms below the knee.** No study was found of pain below the knee as a flag for serious pathology,
 including a targeted search in R2V. It is a marker of nerve root involvement: as a self-reported item
-it was the best single question for identifying sciatica, but only modestly (AUC 0.67 to 0.68†), and a
+it was the best single question for identifying sciatica, but only modestly (AUC 0.67 to 0.68), and a
 cluster with leg pain worse than back pain and pins and needles did a little better (AUC 0.72 to
-0.74†) [@konstantinou-2012-self-report-sciatica] (promising, as a nerve-root marker). As a red flag for
+0.74) [@konstantinou-2012-self-report-sciatica] (promising, as a nerve-root marker). As a red flag for
 serious pathology it is `convention` with no supporting accuracy data.
 
 ### The plan's list against the evidence
@@ -191,7 +191,7 @@ similar course, from pain 71 to 42 at one week and 13.5 at 26 weeks† [@coombs-
 (promising).
 
 Averages hide different courses. In one Swiss community cohort of 176 people, 54% had a mild,
-fluctuating course over a year and 33% persistent moderate pain† [@pfeiffer-2024-acute-trajectories]
+fluctuating course over a year and 33% persistent moderate pain [@pfeiffer-2024-acute-trajectories]
 (speculative).
 
 ### Sciatica and radicular weakness

@@ -20,7 +20,7 @@ population: Adults and older adults with chronic primary LBP in RCTs of TENS vs 
 sample:
   studies: 17
   participants: 1055
-read_level: abstract
+read_level: full-text
 licence:
   spdx: CC-BY-4.0
   reuse: copy
@@ -38,6 +38,8 @@ cited_in:
 - research/theses/spinal-rehab/chapters/04-treatment.md
 - research/theses/spinal-rehab/notes/treatment.md
 checked:
-  date: '2026-12-10'
-  by: research run R4S
-  notes: 'Abstract read from PubMed 37991646 (open full text PMC10684422 retrieved, not read). Sample: 1027 adults plus 28 older adults.'
+  date: '2026-12-11'
+  by: research run R4S, RF
+  notes: 'Abstract read from PubMed 37991646 (open full text PMC10684422 retrieved, not read). Sample: 1027 adults plus 28 older adults. RF (2026-12-11): Full text read (Springer PDF, CC BY 4.0). Pain estimate
+    confirmed (immediate term, about 2 weeks; 9 RCTs; very low certainty); the review''s minimally important difference was 1 point of 10, so the estimate does not reach it. One trial found less pain catastrophising
+    at 3 months against no intervention (MD -11.20, -17.88 to -3.52).'

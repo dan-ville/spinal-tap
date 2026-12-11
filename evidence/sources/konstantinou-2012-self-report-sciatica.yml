@@ -13,8 +13,8 @@ design: cross-sectional
 population: Adults with low back pain, with or without leg pain, at baseline of a UK primary care trial; clinical examination on the same day as the questionnaire
 sample:
   studies: null
-  participants: null
-read_level: abstract
+  participants: 511
+read_level: full-text
 licence:
   spdx: CC-BY-4.0
   reuse: copy
@@ -22,13 +22,16 @@ findings:
 - claim: Pain below the knee was the best single self-reported item for identifying nerve root involvement (sciatica), but only modestly; with leg pain worse than back pain and pins and needles, discrimination became acceptable.
   effect: 'Pain below the knee AUC 0.67 to 0.68; three-item cluster AUC 0.72 to 0.74; likelihood ratios reflected small discrimination'
   grade: promising
-  caveats: 'Indirectness: tests "below the knee" as a marker of nerve root involvement, not of serious pathology. Reference standard is clinical diagnosis, not imaging. Sample size not in the abstract. Read in abstract only.'
+  caveats: 'Indirectness: tests "below the knee" as a marker of nerve root involvement, not of serious pathology. Reference standard is clinical diagnosis, not imaging. 511 of 851 trial participants with leg pain and complete data.'
 limitations:
 - Trial baseline sample; clinician diagnosis as reference.
 topics:
 - low-back-pain/red-flags
 cited_in: [research/theses/spinal-rehab/chapters/02-triage-and-natural-history.md, research/theses/spinal-rehab/verification/triage-and-natural-history.md]
 checked:
-  date: '2026-12-10'
-  by: research run R2V
-  notes: Found in R2V's search for "symptoms below the knee" as a red flag (PubMed, 7 hits, none testing it for serious pathology). Abstract read from PubMed 22752591; full text open (PMC3481089) but not read.
+  date: '2026-12-11'
+  by: research run R2V, RF
+  notes: 'Found in R2V''s search for "symptoms below the knee" as a red flag (PubMed, 7 hits, none testing it for serious pathology). Abstract read from PubMed 22752591; full text open (PMC3481089) but
+    not read. RF (2026-12-11): Full text read (Springer PDF, CC BY, Eur Spine J 2012). Abstract numbers confirmed. Sample added: 511 of 851 primary-care trial participants who had leg pain and complete
+    data; two reference standards (clinical diagnosis of nerve root involvement, excluding or including inconclusive cases). Authors conclude that no set of self-report items identified nerve root pain
+    accurately.'

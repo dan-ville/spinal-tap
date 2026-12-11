@@ -20,16 +20,16 @@ population: Adults and older adults with chronic primary LBP in RCTs at low or u
 sample:
   studies: 13
   participants: null
-read_level: abstract
+read_level: full-text
 licence:
   spdx: CC-BY-4.0
   reuse: copy
 findings:
-- claim: Structured exercise probably reduces pain and functional limitation compared with no intervention, by a small amount.
+- claim: Structured exercise probably reduces pain and functional limitation compared with no intervention, by a small amount, at the end of treatment.
   effect: Pain SMD -0.33 (95% CI -0.58 to -0.08), function SMD -0.31 (-0.57 to -0.05); 8 RCTs each; moderate certainty
   grade: established
   certainty: moderate
-  caveats: Review's own GRADE, restricted to low or unclear risk-of-bias trials. SMD about 0.3 is small; individual exercise types were mostly very low certainty.
+  caveats: Review's own GRADE, restricted to low or unclear risk-of-bias trials. SMD about 0.3 is small; individual exercise types were mostly very low certainty. The moderate rating is for the immediate term (closest to 2 weeks after treatment); at 3 and 12 months the estimates rest on 1-2 trials and are very low certainty.
 limitations:
 - The WHO guideline later widened this synthesis to all 68 eligible trials and rated the recommendation low certainty (who-2023-clbp).
 topics:
@@ -38,6 +38,8 @@ cited_in:
 - research/theses/spinal-rehab/chapters/04-treatment.md
 - research/theses/spinal-rehab/notes/treatment.md
 checked:
-  date: '2026-12-10'
-  by: research run R4S
-  notes: Abstract read from PubMed 37991647. Full text is open (PMC10684665, CC BY) and was retrieved but not read in R4S.
+  date: '2026-12-11'
+  by: research run R4S, RF
+  notes: 'Abstract read from PubMed 37991647. Full text is open (PMC10684665, CC BY) and was retrieved but not read in R4S. RF (2026-12-11): Full text read (Europe PMC XML, PMC10684665, CC BY 4.0). Numbers
+    confirmed. Narrowed: the moderate-certainty pain and function effects are at the immediate term (closest to 2 weeks after the intervention); at the short term pain MD -0.68 of 10 (-1.82 to 0.46; 2 trials)
+    and at the long term one trial, both very low certainty. Claim now says ''at the end of treatment''. Several authors report funding from the Canadian Chiropractic Guideline Initiative (declared to WHO).'

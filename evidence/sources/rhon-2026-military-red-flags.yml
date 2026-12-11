@@ -15,7 +15,7 @@ population: 1,214,604 people seeking care for low back pain in US military clini
 sample:
   studies: null
   participants: 1214604
-read_level: abstract
+read_level: full-text
 licence:
   spdx: CC-BY-4.0
   reuse: copy
@@ -23,13 +23,16 @@ findings:
 - claim: Among a young, physically active care-seeking population with low back pain, about 3% received a red-flag diagnosis (spinal or non-spinal) within 90 days; cauda equina syndrome and vertebral fracture were each about 0.02%.
   effect: 'Any red-flag diagnosis 2.9% within 90 days (3.2% if first seen in emergency or urgent care, 2.2% elsewhere); from 0.02% (cauda equina syndrome, vertebral fracture, abdominal aortic aneurysm, ankylosing spondylitis) to 1.2% (infection)'
   grade: promising
-  caveats: 'Risk of bias: diagnoses from administrative codes, which can miss or misclassify cases. Indirectness: "red flag diagnoses" include non-spinal conditions (gynaecological, aortic), so the 2.9% is not serious spinal pathology alone. The population is the nearest found to young lifters (55% active duty). Read in abstract only.'
+  caveats: 'Risk of bias: diagnoses from administrative codes, which can miss or misclassify cases. Indirectness: "red flag diagnoses" include non-spinal conditions (gynaecological, aortic), so the 2.9% is not serious spinal pathology alone. Infection (1.2%) includes urinary tract infections; spinal infection alone was 0.008%. The population is the nearest found to young lifters (55% active duty).'
 limitations:
 - Code-based case finding; 90-day window.
 topics:
 - low-back-pain/red-flags
 cited_in: [research/theses/spinal-rehab/chapters/02-triage-and-natural-history.md, research/theses/spinal-rehab/verification/triage-and-natural-history.md]
 checked:
-  date: '2026-12-10'
-  by: research run R2V
-  notes: Found in R2V's OpenAlex forward-citation search of Han 2023. Abstract read from Europe PMC (PubMed 42604939); full text open (PMC13478311, CC BY) but not read.
+  date: '2026-12-11'
+  by: research run R2V, RF
+  notes: 'Found in R2V''s OpenAlex forward-citation search of Han 2023. Abstract read from Europe PMC (PubMed 42604939); full text open (PMC13478311, CC BY) but not read. RF (2026-12-11): Full text read
+    (Nature PDF, CC BY 4.0, Sci Rep 2026;16:2558). Abstract numbers confirmed (34,875 people, 2.9%). Added: the 1.2% for infection counts urinary tract infections; limited to spinal infection it is 0.008%.
+    Immediate-care setting, female sex, non-active-duty status and age raised the odds of most red-flag diagnoses; active duty raised the odds of vertebral fracture and cancer. Funded by the Uniformed Services
+    University; no competing interests.'

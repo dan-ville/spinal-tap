@@ -9,14 +9,19 @@ url: https://pubmed.ncbi.nlm.nih.gov/32792989/
 design: systematic-review
 population: "48 studies on training load and back pain or injury in athletes of individual and team sports"
 sample: {studies: 48, participants: null}
-read_level: abstract
+read_level: full-text
 findings:
   - claim: "A scoping review found little direct evidence linking training load, including acute:chronic workload ratios, to back pain in athletes, and pointed to high volume, repetitive motion and trunk fatigue as the suspected drivers."
     effect: "48 studies; narrative synthesis; no pooled estimate"
     grade: speculative
-    caveats: "Scoping review; the drivers it names are the authors' synthesis, not tested associations. Abstract only."
+    caveats: "Scoping review; the drivers it names are the authors' synthesis, not tested associations. No study it found tested the ACWR against back pain directly."
 limitations:
   - "Scoping design; sports mostly other than lifting."
 topics: [low-back-pain/athletes, injury/strength-sports]
 cited_in: [research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md]
-checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Design recorded as systematic-review; the source calls itself a scoping review. Also relevant to chapter 7 (Q22)."}
+checked:
+  date: '2026-12-11'
+  by: research run R6S, RF
+  notes: 'Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Design recorded as systematic-review; the source calls itself a scoping review. Also relevant to chapter 7 (Q22). RF
+    (2026-12-11): Full text read (Frontiers PDF, CC BY 4.0, Front Physiol 2020;11:894). Confirmed: 48 articles, narrative mapping; the authors find limited evidence on the ACWR and back pain and say the
+    acute and chronic windows were never specified for back outcomes. The fatigue, volume and repetition drivers are the authors'' reading of mostly cross-sectional studies.'
