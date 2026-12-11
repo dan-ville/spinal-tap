@@ -1,0 +1,22 @@
+id: erickson-2020-masters-weightlifters-bmd
+title: "Bone Mineral Density and Muscle Mass in Masters Olympic Weightlifters and Runners"
+authors: [Erickson KR, Grosicki GJ, Mercado M, Riemann BL]
+year: 2020
+venue: "J Aging Phys Act 28(5):749-755"
+doi: "10.1123/japa.2019-0426"
+pmid: "32422599"
+url: https://pubmed.ncbi.nlm.nih.gov/32422599/
+design: cross-sectional
+population: "51 masters Olympic weightlifters and 43 masters distance runners, each with about 10 years of training begun in adulthood; DXA"
+sample: {studies: null, participants: 94}
+read_level: abstract
+findings:
+  - claim: "Masters weightlifters who took up the sport as adults had higher lumbar bone density than masters runners, after adjusting for age, sex and training years."
+    effect: "Exercise group (weightlifters vs runners) β = 0.25 for lumbar BMD, 0.23 total body, 0.36 radius (P < .05); age β = -0.27 for lumbar BMD"
+    grade: speculative
+    caveats: "Start low (cross-sectional). Risk of bias: selection, no untrained control. Indirectness: the comparator is runners, whose spine BMD may be low, so it does not show lifters above non-athletes. Abstract only."
+limitations:
+  - "The only study found of people who began lifting as adults."
+topics: [connective-tissue/bone, injury/strength-sports]
+cited_in: [research/theses/spinal-rehab/audit.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run RB", notes: "Abstract read from PubMed (step RB, bone and endplate search for chapter 6)."}

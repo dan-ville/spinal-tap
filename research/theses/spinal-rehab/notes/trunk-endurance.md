@@ -58,6 +58,24 @@ and split the three questions. No date limit, as the protocol sets for reliabili
 PMC preprints (`SRC:PPR`) were not searched separately; the only preprint met (a medRxiv version of
 Shaw 2024) was published.
 
+### Step RB additions (2026-12-11)
+
+| # | Database | Query as run | Limits | Hits | Screened |
+|---|---|---|---|---|---|
+| RB-1 | Europe PMC preprints | `SRC:PPR AND (TITLE_ABS:"trunk muscle endurance" OR TITLE_ABS:"back muscle endurance" OR TITLE_ABS:"Sorensen" OR TITLE_ABS:"Sørensen" OR TITLE_ABS:"side bridge" OR TITLE_ABS:"side plank" OR TITLE_ABS:"trunk endurance" OR TITLE_ABS:"core endurance" OR TITLE_ABS:"flexor endurance" OR TITLE_ABS:"extensor endurance")` | none | 128 | 60 (mostly ecology hits on the Sørensen similarity index; replaced by RB-2) |
+| RB-2 | Europe PMC preprints | RB-1 with `"Biering-Sorensen"`, `"Biering-Sørensen"`, `"Sorensen test"`, `"Sørensen test"`, `"endurance ratio"` in place of bare Sorensen, `AND (TITLE_ABS:"back pain" OR TITLE_ABS:"low back" OR TITLE_ABS:lumbar OR TITLE_ABS:reliability OR TITLE_ABS:normative OR TITLE_ABS:athletes)` | none | 21 | 21 |
+| 
+| RB-M | Europe PMC | Works citing McGill 2003 (`MED/12745684/citations`): 77; the 14 with open full text searched for sentences citing it | 2026-12-11 | 77 | 14 full texts |
+
+**Result for chapter 5:** none kept. RB-2's relevant hits are the medRxiv version of Shaw 2024 (already met,
+published), a narrative medRxiv review of the McGill approach (no new data) and an F1000 case-control study of
+kinesiophobia and endurance in chronic LBP (`10.12688/f1000research.152751.1`), which adds one more
+case-control comparison to Q14 and changes nothing. SportRxiv: no trunk-endurance reliability, norm or
+prediction study. **McGill 2003's direction is still unchecked:** none of the 14 open citing papers states
+which way the flexion-to-extension ratios differed; one says only that a past-LBP sample showed a
+non-significant trend towards side-bridge asymmetry (PMC12621391, citing McGill 2003; secondary). The
+record stays `speculative` with no direction.
+
 ### PRISMA-style count
 
 | Stage | n |

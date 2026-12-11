@@ -52,6 +52,17 @@ same comparison: Macedo 2010 (the pooled comparison of graded activity with othe
 2008 (the main trial of graded exposure against graded activity); Silbernagel 2007 is included as the
 origin of the pain-monitoring model the plan's verdict resembles.
 
+### Step RB additions (2026-12-11)
+
+| # | Database | Query as run | Limits | Hits | Screened |
+|---|---|---|---|---|---|
+| 
+| RB-W | Repositories (known item) | Wood 2019 (`wood-2019-pne-meta`): the Nottingham accepted manuscript and the Keele submitted manuscript listed by OpenAlex | 2026-12-11 | 2 | both returned 403 |
+
+**Result for chapter 3:** none kept. One SportRxiv preprint (`10.51224/srxiv.669`) is a qualitative interview
+study of 11 people after a short multidisciplinary programme with spinal-physiology education; protocol
+section 4 excludes qualitative designs for Q5-Q7. Wood 2019 stays unchecked (both copies blocked here).
+
 ### PRISMA-style count
 
 | Stage | n |
