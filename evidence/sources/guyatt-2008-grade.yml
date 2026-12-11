@@ -19,5 +19,5 @@ limitations:
   - "Introductory article; the operational rules are in the 2011 J Clin Epidemiol series."
   - "All authors disseminate GRADE (declared)."
 topics: [methods/grading]
-cited_in: [research/METHODS.md, research/method/notes.md]
+cited_in: [research/METHODS.md, research/method/notes.md, research/theses/spinal-rehab/chapters/01-introduction-and-methods.md]
 checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; First of the six-part BMJ GRADE series; summary only."}

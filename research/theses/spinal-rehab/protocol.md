@@ -5,7 +5,7 @@
 | Round | `spinal-rehab` |
 | Issue | #11 |
 | Written | 2026-12-08, by the scheduled research session (step R1) |
-| Approved by the owner | not yet: the owner's merge of the R1 pull request is the approval (searching starts only after this) |
+| Approved by the owner | 2026-12-09, by merging the R1 pull request (#35), before any search |
 | Method | `research/METHODS.md` as of `5216ea1` |
 
 ## 1. Why this round
@@ -268,3 +268,4 @@ Changes after the protocol was approved. Never edit the sections above without a
 |---|---|---|---|
 | 2026-12-10 | 3 | Diagnostic accuracy thresholds now cite their source, Jaeschke 1994 | The protocol asked the chapter 2 search step (R2S) to record one; thresholds unchanged |
 | 2026-12-10 | 3 | Diagnostic accuracy row names the moderate band (LR+ 5 to 10, LR- 0.1 to 0.2) | R2V found the protocol skipped it while several chapter 2 flags fall in it; the band is Jaeschke's, so nothing else changes (step R2W) |
+| 2026-12-11 | header | Approval line filled in: approved 2026-12-09 by the owner's merge of PR #35 | The line still said "not yet"; the reporting checklist needs the approval date (step R1W) |

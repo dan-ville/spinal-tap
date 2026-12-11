@@ -25,5 +25,5 @@ limitations:
   - "A living draft for consultation (version 4); the 2025 position statement of Cochrane, Campbell, JBI and CEE supports an earlier version. Re-check the OSF page before quoting."
   - "RAISE 2 (building and evaluating tools) was not read; it is for tool developers."
 topics: [methods/ai-disclosure]
-cited_in: [research/method/m3-full-texts.md, research/theses/spinal-rehab/protocol.md]
+cited_in: [research/method/m3-full-texts.md, research/theses/spinal-rehab/chapters/01-introduction-and-methods.md, research/theses/spinal-rehab/protocol.md]
 checked: {date: 2026-12-08, by: "research M3", notes: "M3: RAISE 1 (recommendations for evidence synthesists, section 4) and RAISE 3 (section 1) read in full from the OSF files, version 4 of 23 September 2026. Licence from the OSF project (CC BY 4.0)."}
