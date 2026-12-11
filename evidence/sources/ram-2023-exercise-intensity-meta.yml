@@ -16,20 +16,20 @@ population: Adults with chronic LBP in RCTs comparing two or more exercise inten
 sample:
   studies: 4
   participants: 214
-read_level: abstract
+read_level: full-text
 findings:
 - claim: In chronic LBP, higher-intensity exercise may reduce disability slightly more than lower-intensity exercise by the end of treatment, not at 6 months, with no difference in adverse events; the evidence
     is very uncertain.
   effect: Disability SMD -0.39 (95% CI -0.56 to -0.22) end of treatment, very low certainty; 6 months -0.20 (-0.53 to 0.13), very low; pain and quality of life not reliably different; adverse events no
     different
   grade: speculative
-  caveats: Source rates very low certainty; all trials high risk of bias. 'Intensity' is mostly aerobic or general exercise intensity, not barbell effort.
+  caveats: 'Source rates very low certainty; all trials high risk of bias. The end-of-treatment disability effect rests mostly on one trial (Verbrugghe 2019, ODI -8.6; the two lumbar-extension trials show about zero). Indirectness: "higher intensity" was 50% vs 20% of maximal isometric strength on a lumbar extension machine (two trials, one set of 15-20), cycling at >90% vs 40-59% heart rate reserve, or 80% vs 60% 1RM in one set of 10-12 with intervals; none is heavy barbell work or an effort cap.'
 limitations:
-- Four trials; mostly men.
+- Four trials (five reports); mostly men; GRADE applied post hoc; adverse events reported by two trials.
 topics:
 - low-back-pain/exercise
-cited_in: [research/theses/spinal-rehab/notes/return-to-lifting.md]
+cited_in: [research/theses/spinal-rehab/notes/return-to-lifting.md, research/theses/spinal-rehab/verification/return-to-lifting.md]
 checked:
   date: '2026-12-11'
   by: research run R7S
-  notes: Abstract read from PubMed (step R7S, chapter 7 of the spinal rehab round).
+  notes: 'Abstract read from PubMed (step R7S, chapter 7 of the spinal rehab round). R7V (2026-12-11): submitted version read in full (UNSWorks hdl 1959.4/unsworks_82375); pooled numbers match the published abstract; per-trial intensities and the Verbrugghe-driven effect added.'
