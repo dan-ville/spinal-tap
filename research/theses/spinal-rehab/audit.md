@@ -121,3 +121,7 @@ Nothing in this audit changes a chapter claim or grade. Two points for RS:
   the notices are read.
 - 189 of 244 records are abstract only, and 36 have a PubMed Central copy. RF raises the read level of
   the load-bearing ones; RS can run before it, but any RF correction then goes to RC.
+
+## 7. Step RB: searches and checks left by the round
+
+progress: claimed 2026-12-11; in progress.
