@@ -215,7 +215,7 @@ case-control designs, and the evidence is very uncertain (speculative):
 | [@liu-2018-chinese-trunk-endurance] | summed four-hold time | AUC 0.72† |
 | [@ansari-2025-athletes-sorensen] | university athletes, chronic LBP | shorter holds† |
 | [@arab-2007-endurance-test-accuracy] | clinical sample | prone double leg raise beat the Sørensen test† |
-| [@bayartai-2023-sorensen-radicular] | 3385 Finnish adults, population | associated with radicular pain (5% lower odds per 10 s†), not with non-specific LBP† |
+| [@bayartai-2023-sorensen-radicular] | 3385 Finnish adults, population | associated with radicular pain (5% lower odds per 10 s), not clearly with non-specific LBP (OR 0.98-0.99 per 10 s) |
 
 Case-control designs with extreme groups inflate AUCs; the largest and least selected sample found no
 association with non-specific LBP. The only ratio finding is retrospective: workers with a past disabling

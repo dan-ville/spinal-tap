@@ -9,15 +9,20 @@ url: https://pubmed.ncbi.nlm.nih.gov/37046275/
 design: systematic-review
 population: "28 epidemiological studies of injury in resistance training: 17 HIFT/CrossFit, 3 powerlifting, 3 strength training, 3 weightlifting, 1 strongman, 1 mixed"
 sample: {studies: 28, participants: null}
-read_level: abstract
+read_level: full-text
 licence: {spdx: CC-BY-4.0, reuse: copy}
 findings:
   - claim: "Across resistance training styles, injury incidence ranges widely; traditional strength training had the lowest injury rates and strongman the highest."
     effect: "Incidence 0.21 to 18.9 injuries/1000 h; prevalence 10% to 82%; STROBE level A 5, B 21, C 2"
     grade: speculative
-    caveats: "Risk of bias: mostly retrospective surveys, varying injury definitions. Imprecision: one strongman study (probably winwood-2014-strongman-injuries). Inconsistency: rates span two orders of magnitude. The ranking is not adjusted for exposure differences. Abstract only (full text open, CC BY)."
+    caveats: "Risk of bias: mostly retrospective surveys, varying injury definitions. Imprecision: one strongman study. Inconsistency: rates span two orders of magnitude. The ranking is not adjusted for exposure differences. Shoulders and the lumbar region are the commonest sites."
 limitations:
-  - "Most included studies are CrossFit; few in the strength sports."
+  - "17 of 28 studies are CrossFit or HIFT; 3 powerlifting, 3 strength training, 3 weightlifting, 1 strongman (plus one mixed)."
 topics: [injury/strength-sports]
 cited_in: [research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
-checked: {date: '2026-12-11', by: "research run R6V", notes: "Abstract read from PubMed (kept in the R6V re-screen of R6S search row 13). Agrees with tung-2024-weightlifting-powerlifting-injuries and keogh-2017-weight-training-sports-injuries on strongman."}
+checked:
+  date: '2026-12-11'
+  by: research run R6V, RF
+  notes: 'Abstract read from PubMed (kept in the R6V re-screen of R6S search row 13). Agrees with tung-2024-weightlifting-powerlifting-injuries and keogh-2017-weight-training-sports-injuries on strongman.
+    RF (2026-12-11): Full text read (BMC PDF, CC BY 4.0, J Orthop Surg Res 2023;18:296). Abstract numbers confirmed. Added: 17 of 28 studies were HIFT/CrossFit, 3 each powerlifting, strength training and
+    weightlifting, 1 strongman; injury definitions differ across studies (Table); the shoulder and lumbar region are the most injured sites. No conflicts of interest.'

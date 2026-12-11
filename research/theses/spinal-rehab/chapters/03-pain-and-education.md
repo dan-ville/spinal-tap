@@ -174,7 +174,7 @@ downgraded only when most participants came from low-quality trials. The long-te
 active treatment (5.3) is half the 10-point threshold.
 
 Single trials against active comparators range from small to large (all promising, abstracts): against
-group exercise and education, Oswestry 8.65 (3.66 to 13.64)† better at 6 months, pain no different
+group exercise and education, Oswestry 8.65 (3.66 to 13.64) better at 6 months, pain no different
 [@okeeffe-2020-cft-vs-group]; against core exercise and manual therapy, Oswestry -4.75 (-8.38 to
 -1.11)† at 8 weeks, not sustained, pain no different [@castro-2022-cft-vs-core]; against sham, pain -1.8
 (-2.5 to -1.1)† and disability -9.9† at 6 weeks [@de-lira-2025-cft-sham].

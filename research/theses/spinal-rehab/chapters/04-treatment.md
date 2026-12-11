@@ -74,8 +74,10 @@ patients (pain -9.1†, low certainty; function -4.1†, moderate), and no diffe
 (pain 1.0, -3.1 to 5.1†) [@hayden-2021-cochrane] (promising). Adverse effects, mostly muscle soreness,
 were reported in 33% of exercise groups and 29% of comparison groups† (promising).
 
-The WHO's own review of low-risk trials agrees: pain SMD -0.33 (-0.58 to -0.08)† and function SMD -0.31
-(-0.57 to -0.05)†, moderate [@verville-2023-who-exercise-review] (established). WHO's synthesis of all 68
+The WHO's own review of low-risk trials agrees at the end of treatment (about 2 weeks after it): pain SMD
+-0.33 (-0.58 to -0.08) and function SMD -0.31 (-0.57 to -0.05), 8 trials each, moderate
+[@verville-2023-who-exercise-review] (established). At 3 and 12 months its estimates come from one or two
+trials and are very low certainty. WHO's synthesis of all 68
 trials it considered rated the recommendation low certainty [@who-2023-clbp] (section 4.3).
 
 ### Does one mode beat another?
@@ -93,7 +95,7 @@ Network meta-analyses rank modes, and Pilates usually comes first:
 |---|---|---|---|
 | [@hayden-2021-exercise-nma] | 217 | Pilates, McKenzie and functional restoration largest vs minimal treatment: pain -15 to -19†, function -10 to -12† | not stated |
 | [@fernandez-rodriguez-2022-exercise-nma] | network | Pilates first for pain and disability; strength and core next for disability; stretching no better than control for pain† | not stated |
-| [@owen-2020-bjsm-nma] | 89 | Pilates, resistance and motor control highest† | low |
+| [@owen-2020-bjsm-nma] | 89 | Pilates, resistance and motor control highest | low |
 
 A rank is not a demonstrated difference. These rankings rest mostly on indirect comparisons of small
 trials at high risk of bias, overlap widely, and change with each new network; WHO's review of the
@@ -217,16 +219,17 @@ threshold. Loaded training probably improves back-extensor endurance more than u
 ### Posterior-chain and resistance training against other exercise
 
 Posterior-chain resistance training may reduce pain and disability slightly more than general exercise
-(promising): pain SMD -0.61 (-1.21 to 0.00)†, disability -0.53 (-0.97 to -0.09)†, strength 0.67†, adverse
+(promising): pain SMD -0.61 (-1.21 to 0.00), disability -0.53 (-0.97 to -0.09), strength 0.67, adverse
 events no different, in 8 trials and 408 people [@tataryn-2021]. The pain interval reaches zero, so "at
 least as good as" is the safe reading; "better" is not shown.
 
 Other resistance-training reviews are weaker. Resistance training against any comparator gave pain SMD
 -1.15† and disability -2.76†, which is implausibly large for 10 small trials; it is used for direction
 only [@rodriguez-dominguez-2026-rt-meta] (promising). Back-extensor strength work above 60% 1RM, even
-once a week, reduced pain by about 19 points against minimal intervention (low to very low)†
+once a week, reduced pain by about 19 points against minimal intervention (low to very low; the overall
+pain effect was not significant beyond 12 weeks, 2 trials)
 [@mader-de-oliveira-2026-strength-dose] (speculative). Isolated lumbar extension reduced pain (g
--0.63†) but not clearly disability or strength, very low† [@trybulski-2025-ilex-meta] (speculative).
+-0.63, from the 123 people in true-control trials) but not clearly disability or strength, very low [@trybulski-2025-ilex-meta] (speculative).
 
 ### Endurance over strength
 
@@ -256,7 +259,7 @@ what the endurance tests measure.
 Guidelines agree on exercise, education and staying active as first-line care; they mostly treat
 manipulation and massage as optional extras and advise against TENS, traction and braces. Comparisons of
 22 guidelines from 2017-2022 agree on exercise, NSAIDs and manipulation for chronic LBP and differ in
-detail† [@zhou-2024-guideline-comparison] (promising), as the 2018 Lancet series said
+detail [@zhou-2024-guideline-comparison] (promising), as the 2018 Lancet series said
 [@foster-2018-lbp-treatment].
 
 **Strength of a recommendation is not certainty of evidence.** The three guidelines grade differently,
@@ -324,7 +327,7 @@ recorded.
 - **Heat:** a heat wrap may reduce acute and subacute pain a little for days, and adding exercise to heat
   helps further (2 trials, pre-GRADE "moderate")† [@french-2006-cochrane-heat] (promising); the acute
   network agrees at one week [@gianola-2022-acute-lbp-nma]. No review after 2015 pools heat separately.
-- **TENS:** pain against sham at 2 weeks MD -0.90 on 0-10 (-1.54 to -0.26)†, very low, not clinically
+- **TENS:** pain against sham at 2 weeks MD -0.90 on 0-10 (-1.54 to -0.26), very low, not clinically
   important [@verville-2023-who-tens-review] (speculative); WHO and NICE advise against it.
 - **Traction** probably makes no difference against sham in chronic LBP (pain MD -4, -17.7 to 9.7†,
   moderate) [@rizzo-2025-cochrane-overview] (established).

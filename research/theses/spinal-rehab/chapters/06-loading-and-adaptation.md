@@ -73,7 +73,7 @@ Heavy lifts may produce large modelled spinal loads that move by about a third w
 | [@cholewicki-1991-powerlifter-loads] | 13 women, 44 men, national championship | competition deadlift | up to 17 192 N† (L4/L5) | lower in sumo (−8%†) | sumo cut the L4/L5 moment 10%†; extensor line of action set 5° oblique, which lowers shear |
 | [@ramirez-2023-deadlift-model-sensitivity] | one man | 68 kg deadlift | 17.2 kN† (L5-S1) | 4.2 kN† | +40% muscle lever arms: −32%† compression, −36%† shear |
 | [@deadlift-loads-2022] | review of models | heavy deadlifts | 5-18 kN† | 1.3-3.2 kN† | the shear range is exceeded by Ramirez 2023 |
-| [@schafer-2023-sport-spinal-loading] | 200 athletes, 600+ modelled tasks | sport in general | heavy lifting above occupational limits† | — | jumping and landing above 10 × body weight† |
+| [@schafer-2023-sport-spinal-loading] | 200 athletes, 600+ modelled tasks | sport in general; lifting tasks were cleans up to 100 kg, no squat or deadlift | cleans above the 3.4 kN occupational limit (about 75 N per kg lifted) | — | jumping and landing above 10 × body weight |
 | [@mcgill-2009-strongman-events] | EMG-driven model | seven strongman events | super yoke highest† | — | the Atlas stone could not be lifted with a neutral spine† |
 
 Two models give the same 17 kN, one for a 68-kg pull and one for national-class competition lifts several
@@ -329,7 +329,7 @@ Tung's review pooled 17 reports and 3062 lifters and updates [@aasa-2017-weightl
 depend on the injury definition: with a pain-based definition, 70% of subelite Swedish powerlifters were
 training with a current injury and 87% had been injured in the past year, the lumbopelvic region most
 often, and only 16% of the injured had stopped training [@stromback-2018-powerlifting-injuries]. Strongman
-has the highest rates of the resistance-training styles reviewed, on one strongman study†
+has the highest rates of the resistance-training styles reviewed, on one strongman study
 [@serafim-2023-resistance-training-injury-review].
 
 ### Which training factors
@@ -342,7 +342,7 @@ associations that exist are confounded or reversed: injured powerlifters squatte
 reported more lumbar injuries† [@siewe-2011-powerlifting-injuries] (speculative). The only prospective
 cohort of weight trainers (381 followed for 9 months†) found previous injury the strongest predictor (OR
 3.74†), not training variables [@naderi-2026-weight-trainers-cohort]. A scoping review found little direct
-evidence linking training load or the acute:chronic workload ratio to back pain in athletes†
+evidence linking training load or the acute:chronic workload ratio to back pain in athletes
 [@zemkova-2020-workload-back-pain-athletes] (speculative; chapter 7, Q22).
 
 Strongman implement training carried 1.9† times the injury rate of traditional training per exposure

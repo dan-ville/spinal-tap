@@ -19,16 +19,16 @@ population: Adults with chronic LBP in RCTs of isolated lumbar extension (ILEX) 
 sample:
   studies: 8
   participants: 381
-read_level: abstract
+read_level: full-text
 licence:
   spdx: CC-BY-NC-ND-4.0
   reuse: link
 findings:
 - claim: Isolated lumbar extension training reduced pain against true control, but not clearly disability or isometric strength; certainty very low.
-  effect: Pain g -0.633 (P = 0.004); disability g -0.292 (P = 0.190); isometric strength g 0.967 (P = 0.150); GRADE very low
+  effect: Pain g -0.633 (95% CI -1.06 to -0.20; I2 19%; 123 participants); disability g -0.292 (-0.73 to 0.14; 111 participants); isometric strength g 0.967 (P = 0.150); GRADE very low
   grade: speculative
   certainty: very-low
-  caveats: Authors' GRADE; eight small trials.
+  caveats: Authors' GRADE; eight small trials, but the pain estimate pools only the true-control trials (123 of 381 participants).
 topics:
 - low-back-pain/exercise
 cited_in:
@@ -36,6 +36,7 @@ cited_in:
 - research/theses/spinal-rehab/notes/treatment.md
 limitations: []
 checked:
-  date: '2026-12-10'
-  by: research run R4S
-  notes: Abstract read from PubMed 39984628. Open full text (PMC11845604) retrieved, not read.
+  date: '2026-12-11'
+  by: research run R4S, RF
+  notes: 'Abstract read from PubMed 39984628. Open full text (PMC11845604) retrieved, not read. RF (2026-12-11): Full text read (Nature PDF, CC BY-NC-ND 4.0). Abstract numbers confirmed; CIs added. The
+    pain and disability estimates come from the true-control trials only (123 and 111 participants of 381); risk of bias by RoB 2. No competing interests.'

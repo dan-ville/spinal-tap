@@ -9,21 +9,23 @@ url: https://pubmed.ncbi.nlm.nih.gov/37173344/
 design: cross-sectional
 population: 3385 adults aged about 46 from the Northern Finland Birth Cohort 1966, with and without LBP
 sample: {studies: null, participants: 3385}
-read_level: abstract
+read_level: full-text
 licence:
   spdx: CC-BY-4.0
   reuse: copy
 findings:
 - claim: In a large population sample, Biering-Sørensen time was associated with radicular pain but not with non-specific low back pain.
-  effect: Each 10 s longer hold, 5% lower odds of radicular pain; no association with non-specific LBP
+  effect: Each 10 s longer hold, 5% lower odds of radicular pain; non-specific LBP OR per 10 s 0.98 to 0.99 (upper limits 1.00 to 1.01) across adjusted models; hold capped at 240 s
   grade: promising
-  caveats: 'Cross-sectional, so direction unknown; abstract only.'
+  caveats: 'Cross-sectional, so direction unknown; middle-aged general population, not lifters.'
 limitations:
-- Cross-sectional; abstract only.
+- Cross-sectional.
 topics:
 - low-back-pain/assessment
 cited_in: [research/theses/spinal-rehab/chapters/05-trunk-endurance.md, research/theses/spinal-rehab/verification/trunk-endurance.md]
 checked:
-  date: '2026-12-10'
-  by: research run R5V
-  notes: Abstract read from PubMed 37173344. Kept from R5V's re-screen of R5S's excluded titles (search row 3).
+  date: '2026-12-11'
+  by: research run R5V, RF
+  notes: 'Abstract read from PubMed 37173344. Kept from R5V''s re-screen of R5S''s excluded titles (search row 3). RF (2026-12-11): Full text read (Nature PDF, CC BY 4.0). Abstract finding confirmed. Added
+    from Table 2: for non-specific LBP the odds ratio per 10 s of hold was 0.98 (0.97 to 1.00) unadjusted for obesity and 0.99 (0.97 to 1.01) in the adjusted models, so a small association cannot be excluded;
+    the test was stopped at 240 s. Abdominal obesity was the strongest correlate of radicular pain (46% higher odds).'
