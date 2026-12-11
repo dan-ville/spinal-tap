@@ -1,0 +1,22 @@
+id: ganesh-2026-pain-increase-commentary
+title: "Discussing pain increases at the point of exercise prescription: a clinical commentary for persistent musculoskeletal conditions"
+authors: [Ganesh GS]
+year: 2026
+venue: "Physiother Theory Pract (online ahead of print)"
+doi: "10.1080/09593985.2026.2753023"
+pmid: "42912467"
+url: https://pubmed.ncbi.nlm.nih.gov/42912467/
+design: narrative-review
+population: "Clinical commentary on persistent musculoskeletal pain (LBP, osteoarthritis, tendinopathy)"
+sample: {studies: null, participants: null}
+read_level: abstract
+findings:
+  - claim: "No trial evidence gives a universal rule for how much pain increase to allow during exercise; the Achilles pain-monitoring thresholds have not been validated for other conditions, such as low back pain, and should not be transferred by default."
+    effect: "Narrative; no data"
+    grade: convention
+    caveats: "Single-author commentary; agrees with Smith 2017 and Tran 2025. Abstract only."
+limitations:
+  - "Opinion; proposes a conversation with the patient rather than a threshold."
+topics: [low-back-pain/exercise]
+cited_in: [research/theses/spinal-rehab/verification/return-to-lifting.md]
+checked: {date: '2026-12-11', by: "research run R7V", notes: "Abstract read from PubMed (step R7V search for pain-monitoring or symptom-guided rules in LBP). Recorded because it states the gap the plan's next-morning verdict fills by convention."}

@@ -24,18 +24,18 @@ population: Online test-retest study of adults with acute or chronic non-specifi
 sample:
   studies: null
   participants: 298
-read_level: abstract
+read_level: full-text
 findings:
 - claim: In people with LBP, a change on the 0-10 pain NRS must be about 2 to 3 points before it exceeds measurement error, more than the usual minimal important change.
-  effect: ICC 0.75 to 0.94 (NRS), 0.68 to 0.89 (VAS); smallest detectable change 1.6 to 2.8 of 10 (NRS), 20.9 to 36.5 of 100 (VAS)
+  effect: ICC 0.75 to 0.94 (NRS), 0.68 to 0.89 (VAS); NRS smallest detectable change 1.47 to 2.74 of 10 in acute and 1.60 to 2.80 in chronic LBP (the abstract rounds to 1.6 to 2.8), highest for 7-day recall at the 24-hour retest; VAS 20.9 to 36.5 of 100
   grade: promising
-  caveats: 'Not rated down for design (test-retest is the right design). Indirectness: pain intensity, not stiffness; group-level SDC applied to one person''s day-to-day change. Abstract only.'
+  caveats: 'Not rated down for design (test-retest is the right design). Indirectness: pain intensity, not stiffness; group-level SDC applied to one person''s day-to-day change. The 24-hour estimates exclude the 77 people who said their pain had changed, so they are a best case for day-to-day error; the 20-minute retest is a best case for any error. Ratings were of average pain over 24 hours or 7 days, not current pain.'
 limitations:
-- Online administration; 24-hour retest has fewer completers.
+- Online administration; 24-hour retest has fewer completers (the acute group missed its sample-size target); completers were slightly younger and more often male.
 topics:
 - methods/measurement
-cited_in: [research/theses/spinal-rehab/notes/return-to-lifting.md]
+cited_in: [research/theses/spinal-rehab/notes/return-to-lifting.md, research/theses/spinal-rehab/verification/return-to-lifting.md]
 checked:
   date: '2026-12-11'
   by: research run R7S
-  notes: Abstract read from PubMed (step R7S, chapter 7 of the spinal rehab round).
+  notes: 'Abstract read from PubMed (step R7S, chapter 7 of the spinal rehab round). R7V (2026-12-11): accepted manuscript read in full (UNSWorks hdl 1959.4/105821, Word file; tables not included, numbers from the text): SDC by group confirmed; the abstract''s 1.6 is the chronic minimum (acute 1.47); SDC exceeds the 2-point MIC the authors use.'

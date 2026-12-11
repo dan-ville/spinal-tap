@@ -1,0 +1,22 @@
+id: whittaker-2025-fair-spine-prevention
+title: "Prevention strategies and modifiable risk factors for spine, chest, abdominal and/or pelvic injury and pain: a systematic review and meta-analysis for the Female, woman and/or girl Athlete Injury pRevention (FAIR) consensus"
+authors: [Whittaker JL, Schulz JM, Galarneau JM, Moore IS, Ackerman KE, Butler M, Dane K, Dubé MO, Ferraz Pazzinatto M, Gomez CD, Hayden KA, Marmura H, Mizuta R, Mosler AB, Schneider G, Schneider KJ, Sharma S, Trease L, Wilson F, Thornton JS, Crossley KM, Emery CA]
+year: 2025
+venue: "Br J Sports Med 59(21):1515-1528"
+doi: "10.1136/bjsports-2025-109900"
+pmid: "40889819"
+url: https://pubmed.ncbi.nlm.nih.gov/40889819/
+design: systematic-review
+population: "105 studies, 59,833 athletes (23.7% female); meta-analyses only on female-specific estimates; 74 studies with a low-back outcome; no strength-sport subgroup"
+sample: {studies: 105, participants: 59833}
+read_level: abstract
+findings:
+  - claim: "In female athletes, weekly training hours, body mass, BMI and spinal flexion did not differ between those with and without low back pain; the evidence is very uncertain."
+    effect: "Weekly training hours g = 0.15 (95% CI -0.29 to 0.58), I2 45.6%; spinal flexion g = 0.27 (-0.23 to 0.76); body mass g = 0.28 (-0.06 to 0.62); BMI g = 0.22 (-0.25 to 0.69); all very low certainty (source's GRADE)"
+    grade: speculative
+    caveats: "Source rates very low certainty; high risk of confounding in 63% of risk-factor studies. Indirectness: female athletes across sports, mostly cross-sectional comparisons; hours, not load changes. Abstract only."
+limitations:
+  - "Meta-analysed only female-specific estimates; yearly training load, hip motion and strength summarised semiquantitatively."
+topics: [low-back-pain/athletes, injury/training-load]
+cited_in: [research/theses/spinal-rehab/verification/return-to-lifting.md]
+checked: {date: '2026-12-11', by: "research run R7V", notes: "Abstract read from PubMed (step R7V re-screen of R7S search row 9; kept as newer work bearing on Q22's 'high training volume' risk factor)."}

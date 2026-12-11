@@ -9,14 +9,14 @@ url: https://pubmed.ncbi.nlm.nih.gov/41798101/
 design: cohort
 population: "381 recreational weight trainers (mean 31.9 y, 62% women) followed biweekly for 9 months; injury = any musculoskeletal complaint from weight training"
 sample: {studies: null, participants: 381}
-read_level: abstract
+read_level: full-text
 findings:
-  - claim: "In a prospective cohort of weight trainers, the lower back was the most common injury site, and previous injury, not training variables, was the strongest predictor of a new one."
-    effect: "1.86 injuries/1000 training h; 22% injured; lower back 24.2% of injuries; previous injury OR 3.74; obsessive passion +73%, exercise addiction +12%; training with a partner -70%"
+  - claim: "In a prospective cohort of weight trainers, the lower back was the most common injury site and previous injury the strongest predictor of a new one; training frequency and hours predicted injury alone but did not stay in the final model."
+    effect: "1.86 injuries/1000 training h; 22% injured; lower back 24.2% of injuries; previous injury OR 3.74 (P = .006) in the final model; obsessive passion +73%, exercise addiction +12%; training with a partner -70%. Univariable: each extra session a week +35%, each extra hour a week +78%; experience, warm-up and coaching not associated"
     grade: promising
-    caveats: "The only prospective cohort of weight trainers found. Imprecision: CIs not in the abstract; backward selection. Indirectness: recreational trainers, not competitive lifters. Abstract read; full text open (PMC12966513)."
+    caveats: "The only prospective cohort of weight trainers found. Imprecision: 84 injured people; backward selection, so dropped training variables are not shown to be unimportant. Indirectness: recreational trainers in Iran, not competitive lifters; injury is any complaint, not back pain."
 limitations:
   - "Self-reported injuries; online recruitment."
 topics: [injury/strength-sports, low-back-pain/athletes]
-cited_in: [research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/notes/return-to-lifting.md]
-checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round)."}
+cited_in: [research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/notes/return-to-lifting.md, research/theses/spinal-rehab/verification/return-to-lifting.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). R7V (2026-12-11): full text read (PMC12966513): R6S/R7S said training variables were not predictors; frequency and hours were univariable predictors that backward selection dropped. Claim corrected."}

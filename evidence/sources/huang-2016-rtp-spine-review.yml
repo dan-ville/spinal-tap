@@ -15,7 +15,7 @@ population: Clinical review of published return-to-play guidance after spine inj
 sample:
   studies: null
   participants: null
-read_level: abstract
+read_level: full-text
 findings:
 - claim: Return-to-play guidance after spine injury rests almost entirely on expert opinion; no standardised criteria exist, but authors agree an athlete should be pain-free, neurologically intact and have
     full strength and range of motion before returning.
@@ -26,8 +26,8 @@ limitations:
 - Not a systematic review; criteria are not operationalised (no strength numbers).
 topics:
 - low-back-pain/return-to-sport
-cited_in: [research/theses/spinal-rehab/notes/return-to-lifting.md]
+cited_in: [research/theses/spinal-rehab/notes/return-to-lifting.md, research/theses/spinal-rehab/verification/return-to-lifting.md]
 checked:
   date: '2026-12-11'
   by: research run R7S
-  notes: Abstract read from PubMed (step R7S, chapter 7 of the spinal rehab round).
+  notes: 'Abstract read from PubMed (step R7S, chapter 7 of the spinal rehab round). R7V (2026-12-11): full text read (PMC4702157): confirmed; for lumbar disc herniation it cites one case series of professional athletes after discectomy (50% back at 3 months, 72% at 6, 84% at 12; mean 5.3 months) and gives no strength numbers.'

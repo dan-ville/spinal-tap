@@ -1,0 +1,23 @@
+id: kongsted-2021-weekly-pain-monitoring
+title: "Effects of weekly pain monitoring on back pain outcomes: a non-randomised controlled study"
+authors: [Kongsted A, Jensen TS, Doktor K, Hestbæk L]
+year: 2021
+venue: "Chiropr Man Therap 29:37"
+doi: "10.1186/s12998-021-00393-2"
+pmid: "34530882"
+url: https://pubmed.ncbi.nlm.nih.gov/34530882/
+design: cohort
+population: "Danish adults seeking chiropractic care for LBP; 1,623 sent weekly SMS pain questions for 12 months vs 1,269 enrolled later and followed by surveys at 2 weeks, 3 and 12 months"
+sample: {studies: null, participants: 2892}
+read_level: abstract
+licence: {spdx: CC-BY-4.0, reuse: copy}
+findings:
+  - claim: "Weekly self-monitoring of back pain for a year did not worsen outcomes; pain at 12 months was slightly lower than without it, and activity limitation did not differ."
+    effect: "Adjusted 12-month pain difference -0.40 of 10 (95% CI -0.62 to -0.19); activity limitation +1.51 of 100 (-0.83 to 3.85); pain control -0.08 (-0.31 to 0.15)"
+    grade: speculative
+    caveats: "Non-randomised (allocation by enrolment period), adjusted for baseline; the pain difference is well under the MID. Indirectness: weekly SMS ratings of pain, not a daily stiffness check-in. Abstract only; full text open (PMC8444569)."
+limitations:
+  - "Not registered; consecutive-enrolment control group; chiropractic patients."
+topics: [low-back-pain/epidemiology, methods/measurement]
+cited_in: [research/theses/spinal-rehab/verification/return-to-lifting.md]
+checked: {date: '2026-12-11', by: "research run R7V", notes: "Abstract read from PubMed (step R7V search for pain-monitoring studies in LBP). Answers whether routine self-monitoring of pain harms outcomes, a worry about the plan's daily check-in."}

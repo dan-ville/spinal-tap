@@ -9,15 +9,15 @@ url: https://pubmed.ncbi.nlm.nih.gov/41364433/
 design: cohort
 population: "416 US veterans with recent primary-care visits for LBP (mean age 47.5, 75% men), 9757 surveys over 1 year; case-crossover study nested in a cohort"
 sample: {studies: null, participants: 416}
-read_level: abstract
+read_level: full-text
 licence: {spdx: CC-BY-4.0, reuse: copy}
 findings:
   - claim: "In people with LBP, each extra hour that included lifting more than 10 lb, bending, twisting or squatting slightly raised the odds of a flare in the next day, but how much people did these activities was not associated with function a year later."
     effect: "Flare OR per hour lifting > 10 lb 1.05 (95% CI 1.03 to 1.07); bending, pushing/pulling, twisting, squatting also associated; sitting OR 0.96 (0.94 to 0.98); mean activity hours over the first 8 weeks not associated with 1-year functional limitation"
     grade: promising
-    caveats: "Case-crossover controls for fixed personal factors; start low, not rated down further for a short-term flare claim (large, prospective, repeated measures). Indirectness: everyday activity, not barbell training; veterans, mostly men. Abstract only."
+    caveats: "Case-crossover controls for fixed personal factors; start low, not rated down further for a short-term flare claim (large, prospective, repeated measures). Indirectness: everyday activity, not barbell training; veterans, mostly men; the 10 activities come from work-restriction forms and do not include exercise as such."
 limitations:
-  - "Self-reported activity hours and flares; long-term analysis uses the first 8 weeks only."
+  - "Self-reported activity hours and flares; the authors note that people who believe activity causes flares may over-report it before a flare; long-term analysis uses the first 8 weeks only. Same VA cohort as suri-2025-flare-definition-validity."
 topics: [low-back-pain/epidemiology, injury/training-load]
-cited_in: [research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/notes/return-to-lifting.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
-checked: {date: '2026-12-11', by: "research run R6V", notes: "Abstract read from Europe PMC (step R6V verification search for time-of-day and trigger replications). Belongs mainly to chapter 7 (Q21, flare triggers); recorded here because it separates short-term flare risk from long-term harm for lifting and bending."}
+cited_in: [research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/notes/return-to-lifting.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md, research/theses/spinal-rehab/verification/return-to-lifting.md]
+checked: {date: '2026-12-11', by: "research run R6V", notes: "Abstract read from Europe PMC (step R6V verification search for time-of-day and trigger replications). Belongs mainly to chapter 7 (Q21, flare triggers); recorded here because it separates short-term flare risk from long-term harm for lifting and bending. R7V (2026-12-11): full text read (PMC12690428): numbers confirmed; sitting was associated with fewer flares, unlike Suri 2018."}
