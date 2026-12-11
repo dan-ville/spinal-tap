@@ -1,0 +1,44 @@
+id: wilson-2021-rowers-lbp-consensus
+title: 2021 consensus statement for preventing and managing low back pain in elite and subelite adult rowers
+authors:
+- Wilson F
+- Thornton JS
+- Wilkie K
+- Hartvigsen J
+- Vinther A
+- Ackerman KE
+- Caneiro JP
+- Trease L
+- Nugent F
+- Gissane C
+- McDonnell SJ
+- McGregor A
+- Newlands C
+- Ardern CL
+year: 2021
+venue: Br J Sports Med 55:893-899
+doi: 10.1136/bjsports-2020-103385
+pmid: '33685861'
+url: https://pubmed.ncbi.nlm.nih.gov/33685861/
+design: consensus
+population: Elite and subelite adult rowers; expert clinicians and researchers, clinician survey, modified Delphi, athlete and coach input
+sample:
+  studies: null
+  participants: null
+read_level: abstract
+findings:
+- claim: For athletes with LBP, a sport consensus recommends early unloading from aggravating activities, pain control and exercise therapy, then maintaining fitness with load management and progressing
+    back to full training and competition.
+  effect: Consensus recommendations; no criteria or numbers in the abstract
+  grade: convention
+  caveats: Expert consensus informed by evidence summaries; rowing, not lifting. Full text (BJSM, hybrid open access) blocked here by a bot challenge.
+limitations:
+- Rowing-specific; consensus, not outcome data.
+topics:
+- low-back-pain/athletes
+- low-back-pain/return-to-sport
+cited_in: [research/theses/spinal-rehab/notes/return-to-lifting.md]
+checked:
+  date: '2026-12-11'
+  by: research run R7S
+  notes: Abstract read from PubMed (step R7S, chapter 7 of the spinal rehab round).

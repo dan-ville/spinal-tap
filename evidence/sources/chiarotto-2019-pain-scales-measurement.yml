@@ -1,0 +1,33 @@
+id: chiarotto-2019-pain-scales-measurement
+title: 'Measurement Properties of Visual Analogue Scale, Numeric Rating Scale, and Pain Severity Subscale of the Brief Pain Inventory in Patients With Low Back Pain: A Systematic Review'
+authors:
+- Chiarotto A
+- Maxwell LJ
+- Ostelo RW
+- Boers M
+- Tugwell P
+- Terwee CB
+year: 2019
+venue: J Pain 20:245-263
+doi: 10.1016/j.jpain.2018.07.009
+pmid: '30099210'
+url: https://pubmed.ncbi.nlm.nih.gov/30099210/
+design: systematic-review
+population: Studies of measurement properties of pain scales in non-specific LBP (10 VAS, 13 NRS, 4 BPI); COSMIN risk of bias, GRADE-style quality
+sample:
+  studies: null
+  participants: null
+read_level: abstract
+findings:
+- claim: 'High-quality evidence shows the 0-10 pain NRS has insufficient measurement error in LBP: its error is too large relative to the change considered important.'
+  effect: High-quality evidence of insufficient NRS measurement error; moderate evidence of inconsistent responsiveness
+  grade: established
+  caveats: The source rates the quality high (COSMIN with GRADE); abstract only, so the size of the error is not given here.
+limitations: []
+topics:
+- methods/measurement
+cited_in: [research/theses/spinal-rehab/notes/return-to-lifting.md]
+checked:
+  date: '2026-12-11'
+  by: research run R7S
+  notes: Abstract read from PubMed (step R7S, chapter 7 of the spinal rehab round).

@@ -82,7 +82,7 @@ a step is done only when `main`'s copy of this table says `done`.
 | R6S | Chapter 6 (spinal loading and tissue adaptation; Q15-Q19): search and notes. | #11 | R1 | ci | done |
 | R6V | Chapter 6 verification. | #11 | R6S | ci | done |
 | R6W | Chapter 6 writing. | #11 | R6V | ci | done |
-| R7S | Chapter 7 (monitoring, load management, return to lifting; Q20-Q25): search and notes. | #11 | R1 | ci | todo |
+| R7S | Chapter 7 (monitoring, load management, return to lifting; Q20-Q25): search and notes. | #11 | R1 | ci | done |
 | R7V | Chapter 7 verification. | #11 | R7S | ci | todo |
 | R7W | Chapter 7 writing. | #11 | R7V | ci | todo |
 | R1W | Chapter 1 (introduction, methods, AI-use statement, reporting checklist) and the round's README. | #11 | R2W, R3W, R4W, R5W, R6W, R7W | ci | todo |
@@ -125,8 +125,19 @@ Runs add one line here in their PR: date, step, PR, result.
 - 2026-12-11, R6S, PR on `claude/research-R6S`: chapter 6 search logged (18 searches, 995 titles screened, 66 abstracts, 4 full texts: Tung 2024, Jentzsch 2020, Wahlström 2025, Strömbäck 2018) in `research/theses/spinal-rehab/notes/loading-and-adaptation.md`; 45 new records (lifting loads, flexion-compression mechanism, disc adaptation, diurnal change, strength-sport injury). Deadlift loads are model outputs (about 17 kN compression) that move by a third with model assumptions; whether lumbar flexion raises load depends on the model; the flexion-herniation mechanism is consistent in animal and cadaveric tissue but untested in lifters; no evidence that resistance training adapts the disc; one unreplicated 1998 RCT supports avoiding early-morning flexion; strength sports injure the back often but at 1-6 injuries/1000 h, with no training risk factor established.
 - 2026-12-11, R6V, PR on `claude/research-R6V`: 11 load-bearing claims checked (`research/theses/spinal-rehab/verification/loading-and-adaptation.md`); von Arx, Hincapié, Vadalà, Shoji and Newman read in full, Tung re-read. None refuted. Corrected: Vadalà had 13 recreational lifters (under 2 years), not 26; the deadlift review's shear range is exceeded by Ramirez 2023 (4.2 kN), whose model gives competition-level compression for 68 kg; Hincapié's occupational-load finding rests on one case-control study; Gooyers overstated; Shoji's load effect is upper lumbar only. Two newer in vivo studies (Bender 2024 implants, Schmid 2024 bone pins) leave flexion-and-load contested; recreational weight lifting was not associated with disc herniation (Mundt 1993). 6 new records.
 - 2026-12-11, R6W, PR on `claude/research-R6W`: `research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md` written from the R6S notes and R6V report (27 key claims: 14 promising, 1 contested, 10 speculative, 2 convention; 63 records, 11 read in full). Deadlift loads are model outputs that move by a third with one assumption; whether flexion raises them is contested; keeping the load close is the best-supported lever. The flexion-herniation mechanism holds in tissue but is untested in lifters; no evidence that resistance training adapts the disc; "lifting harms the disc" graded `speculative`, not `contested` (studies point mostly one way, tiny and different measures). Regression ladder order and big 3 timing are `convention`. Spinal Tap text that changes is in section 6.8 for RC.
+- 2026-12-11, R7S, PR on `claude/research-R7S`: chapter 7 search logged (18 PubMed searches, 1,936 records, 408 titles screened, 41 abstracts, 3 full texts) in `research/theses/spinal-rehab/notes/return-to-lifting.md`; 23 new records (return to sport, LBP flares, pain-scale measurement error, exercise intensity, stay active vs rest). No study compares criteria- with time-based return, tests a next-day symptom rule or morning stiffness as a load signal, tests a replacement for the ACWR, compares an effort cap, a regression order or modifying vs removing a movement, or validates a bodyweight strength gate: all expected `convention`. Elite athletes with disc herniation mostly return (about 80%) in 4-6 months with or without surgery; a 0-10 pain rating must change 1.6-2.8 points to exceed measurement error, so the verdict's two-point threshold is at or inside the noise; 37% of self-reported flares are under 2 points; higher exercise intensity in chronic LBP is not worse (very low). Europe PMC was down (503), so preprints were not searched.
 
 ## Notes for later steps
+
+- **For R7V (from R7S):** the notes end with a checklist. Europe PMC returned 503 all session, so the preprint and
+  Europe PMC searches (row 20) were not run; run them. Williams 2025 (NRS measurement error) and Ram 2023 (intensity)
+  are load-bearing and abstract-only.
+- **For RC (from R7S):** `rehab/return-to-sport-gates` says RIR tracks failure "poorly in untrained" lifters;
+  `halperin-2022-rir-accuracy` found training status did not moderate accuracy. `self-coaching/daily-decision-tree`'s
+  two-point stiffness threshold sits at or below the measurement error of a 0-10 pain rating.
+- **For RS (from R7S):** every chapter 7 plan rule (verdict, clean-week counts, spike guard, hard-set budget, RPE caps,
+  regression order, 40% cut, strength gates) found no comparative evidence; poor sleep and higher morning pain predict
+  flares better than activity does (Costa 2021), which bears on how the morning check-in is read.
 
 - **For RC (from R6W):** chapter 6 section 6.8 lists the Spinal Tap text it changes (deadlift-loads,
   flexion-compression, diurnal, disc-nutrition and strongman-loading articles; the "trained tissue adapts"

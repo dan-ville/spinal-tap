@@ -1,0 +1,42 @@
+id: suri-2025-flare-definition-validity
+title: Convergent validity of a person-dependent definition of a low back pain flare
+authors:
+- Suri P
+- Korpak AM
+- Timmons AK
+- Tanus AD
+- Brubeck HF
+- Costa N
+- Staab CA
+- Hodges PW
+- Daniels CJ
+- Heagerty PJ
+- Jensen MP
+year: 2025
+venue: Pain 166:2618-2627
+doi: 10.1097/j.pain.0000000000003703
+pmid: '40623243'
+url: https://pubmed.ncbi.nlm.nih.gov/40623243/
+design: cohort
+population: 465 US veterans with LBP (mean age 48, 26% women), up to 36 scheduled and flare-triggered surveys over 1 year; 11,817 surveys
+sample:
+  studies: null
+  participants: 465
+read_level: full-text
+findings:
+- claim: A self-reported LBP flare ('a worsening of your low back pain that lasts from hours to weeks') tracks pain closely on average, but more than a third of the flares people reported were less than
+    2 points above their usual pain.
+  effect: Flare vs non-flare pain +2.8 NRS points (95% CI 2.7 to 2.9), SD of the flare effect 1.2; interference +2.9 (2.8 to 3.1); analgesic use OR 4.2 (3.3 to 5.2); 37% of flare periods < 2 NRS points
+    above the person's non-flare average; 19% rated 'the same' intensity as usual
+  grade: promising
+  caveats: 'Start low (observational validity study); large and precise. Indirectness: veterans, mostly men, LBP of any duration, not lifters; pain, not stiffness.'
+limitations:
+- Post hoc analyses for the 2-point and 'same intensity' findings.
+topics:
+- low-back-pain/flares
+- methods/measurement
+cited_in: [research/theses/spinal-rehab/notes/return-to-lifting.md]
+checked:
+  date: '2026-12-11'
+  by: research run R7S
+  notes: Full text read from PMC (PMC12252584) in step R7S. Companion to suri-2025-activity-flares (same veterans cohort).

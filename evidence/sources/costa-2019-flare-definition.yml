@@ -1,0 +1,56 @@
+id: costa-2019-flare-definition
+title: 'A Definition of "Flare" in Low Back Pain: A Multiphase Process Involving Perspectives of Individuals With Low Back Pain and Expert Consensus'
+authors:
+- Costa N
+- Ferreira ML
+- Setchell J
+- Makovey J
+- Dekroo T
+- Downie A
+- Diwan A
+- Koes B
+- Natvig B
+- Vicenzino B
+- Hunter D
+- Roseen EJ
+- Rasmussen-Barr E
+- Guillemin F
+- Hartvigsen J
+- Bennell K
+- Costa L
+- Macedo L
+- Pinheiro M
+- Underwood M
+- Van Tulder M
+- Johansson M
+- Enthoven P
+- Kent P
+- O'Sullivan P
+- Suri P
+- Genevay S
+- Hodges PW
+year: 2019
+venue: J Pain 20:1267-1275
+doi: 10.1016/j.jpain.2019.03.009
+pmid: '30904517'
+url: https://pubmed.ncbi.nlm.nih.gov/30904517/
+design: consensus
+population: 130 people with LBP (thematic analysis), 19 experts (workshop), 50 experts (2-round Delphi), 16 people with LBP (testing)
+sample:
+  studies: null
+  participants: null
+read_level: abstract
+findings:
+- claim: A consensus definition of an LBP flare is a worsening that lasts from hours to weeks, is difficult to tolerate and generally affects usual activities or emotions; it is defined by the person, not
+    by a fixed pain rise.
+  effect: 'Definition: "A flare-up is a worsening of your condition that lasts from hours to weeks that is difficult to tolerate and generally impacts your usual activities and/or emotions."'
+  grade: convention
+  caveats: Definition by consensus.
+limitations: []
+topics:
+- low-back-pain/flares
+cited_in: [research/theses/spinal-rehab/notes/return-to-lifting.md]
+checked:
+  date: '2026-12-11'
+  by: research run R7S
+  notes: Abstract read from PubMed (step R7S, chapter 7 of the spinal rehab round).

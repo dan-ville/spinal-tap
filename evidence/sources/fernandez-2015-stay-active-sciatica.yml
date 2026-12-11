@@ -1,0 +1,35 @@
+id: fernandez-2015-stay-active-sciatica
+title: 'Advice to Stay Active or Structured Exercise in the Management of Sciatica: A Systematic Review and Meta-analysis'
+authors:
+- Fernandez M
+- Hartvigsen J
+- Ferreira ML
+- Refshauge KM
+- Machado AF
+- Lemes IR
+- Maher CG
+- Ferreira PH
+year: 2015
+venue: Spine 40:1457-1466
+doi: 10.1097/BRS.0000000000001036
+pmid: '26165218'
+url: https://pubmed.ncbi.nlm.nih.gov/26165218/
+design: meta-analysis
+population: Adults with sciatica in RCTs comparing advice to stay active with structured exercise; 5 trials
+sample:
+  studies: 5
+  participants: null
+read_level: abstract
+findings:
+- claim: In sciatica, structured exercise may reduce leg pain a little more than advice to stay active in the short term, with no difference in disability and no difference in either at longer follow-up.
+  effect: Short-term leg pain WMD 11.43 (95% CI 0.71 to 22.16) on 0-100, low; disability 1.45 (-2.86 to 5.76); long term no difference, moderate
+  grade: promising
+  caveats: Source rates short-term pain low and long-term moderate certainty; abstract only, so held at promising.
+limitations: []
+topics:
+- low-back-pain/exercise
+cited_in: [research/theses/spinal-rehab/notes/return-to-lifting.md]
+checked:
+  date: '2026-12-11'
+  by: research run R7S
+  notes: Abstract read from PubMed (step R7S, chapter 7 of the spinal rehab round).
