@@ -1,0 +1,22 @@
+id: sabo-1996-athletes-lumbar-bmd
+title: "Bone quality in the lumbar spine in high-performance athletes"
+authors: [Sabo D, Bernd L, Pfeil J, Reiter A]
+year: 1996
+venue: "Eur Spine J 5(4):258-263"
+doi: "10.1007/BF00301329"
+pmid: "8886738"
+url: https://pubmed.ncbi.nlm.nih.gov/8886738/
+design: cross-sectional
+population: "Internationally top-ranked male weightlifters, boxers and endurance cyclists vs 21 age-matched male controls; lumbar DXA, AP and lateral views (group sizes not in the abstract)"
+sample: {studies: null, participants: null}
+read_level: abstract
+findings:
+  - claim: "Elite weightlifters had about a quarter more lumbar bone density than controls, including on the lateral view that excludes most of the posterior elements; endurance cyclists had less."
+    effect: "Weightlifters vs controls: AP +24% (0.252 g/cm2), lateral +23% (0.200 g/cm2), P < 0.01; boxers +17% and +19%; cyclists -10% and -8% (P > 0.05)"
+    grade: speculative
+    caveats: "Start low (cross-sectional). Risk of bias: selection and body-mass confounding. Imprecision: small groups (sizes not given in the abstract). Abstract only. The lateral view lowers, but does not remove, the chance that the difference is posterior-element or degenerative bone."
+limitations:
+  - "Elite athletes only."
+topics: [connective-tissue/bone, injury/strength-sports]
+cited_in: [research/theses/spinal-rehab/audit.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run RB", notes: "Abstract read from PubMed (step RB, bone and endplate search for chapter 6)."}

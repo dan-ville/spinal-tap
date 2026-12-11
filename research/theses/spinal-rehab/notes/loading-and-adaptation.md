@@ -71,6 +71,46 @@ run them for lifter-specific work. Questions about training dose in healthy lift
 the strength and mobility thesis chapter 08 (connective tissue) already covers disc adaptation to exercise
 ([@samanna-2026-disc-meta], [@owen-2020-disc-rct], [@belavy-2017-running-disc]).
 
+### Step RB additions (2026-12-11): bone and endplate adaptation, SportRxiv
+
+| # | Database | Query as run | Limits | Hits | Screened |
+|---|---|---|---|---|---|
+| RB-1 | PubMed | `(powerlift*[tiab] OR weightlift*[tiab] OR "weight lifting"[tiab] OR "resistance training"[tiab] OR "resistance exercise"[tiab] OR "strength training"[tiab] OR "weight training"[tiab] OR strongman[tiab]) AND (vertebra*[tiab] OR "lumbar spine"[tiab] OR endplate*[tiab] OR "end plate"[tiab] OR "end-plate"[tiab]) AND ("bone mineral density"[tiab] OR BMD[tiab] OR "bone density"[tiab] OR "bone strength"[tiab] OR "Modic"[tiab] OR "Schmorl"[tiab] OR "endplate"[tiab] OR "bone adaptation"[tiab])` | none | 283 | 60 (almost all osteoporosis trials in older women, already covered by the strength thesis chapter 08) |
+| RB-2 | PubMed | `(powerlifter*[tiab] OR weightlifter*[tiab] OR "weight lifters"[tiab] OR bodybuilder*[tiab] OR "strength athletes"[tiab] OR "resistance-trained"[tiab] OR strongman[tiab]) AND ("bone mineral density"[tiab] OR BMD[tiab] OR "bone density"[tiab] OR "bone mineral content"[tiab] OR "bone strength"[tiab]) AND (lumbar[tiab] OR spine[tiab] OR vertebra*[tiab])` | none | 25 | 25 |
+| RB-3 | PubMed | `(powerlift*[tiab] OR weightlift*[tiab] OR "weight lifting"[tiab] OR "weight training"[tiab] OR "resistance training"[tiab] OR "strength training"[tiab] OR athlete*[tiab]) AND (endplate*[tiab] OR "end plate"[tiab] OR "end-plate"[tiab] OR "Schmorl"[tiab] OR "Modic"[tiab] OR "vertebral body"[tiab]) AND (lumbar[tiab] OR spine[tiab]) AND (MRI[tiab] OR "magnetic resonance"[tiab] OR radiograph*[tiab] OR adapt*[tiab])` | none | 50 | 50 |
+| RB-4 | PubMed | `(powerlift*[tiab] OR weightlift*[tiab] OR "weight lifting"[tiab] OR "weight lifters"[tiab] OR "weight training"[tiab] OR "resistance training"[tiab] OR "strength training"[tiab]) AND (endplate*[tiab] OR "end plate"[tiab] OR "end-plate"[tiab] OR Schmorl*[tiab] OR Modic[tiab] OR "vertebral body"[tiab] OR "vertebral strength"[tiab] OR "vertebral size"[tiab] OR "cross-sectional area"[tiab] OR spondylolysis[tiab]) AND (lumbar[tiab] OR spine[tiab] OR vertebra*[tiab])` | none | 53 | 40 |
+| RB-5 | Europe PMC preprints | `SRC:PPR AND (back pain, low back, lumbar or sciatica) AND (return to sport/play/training/lifting, powerlift*, weightlift*, "resistance training", strongman or CrossFit)` in `TITLE_ABS:` syntax (also logged for chapter 7) | none | 8 | 8 (found the preprint of Yoshimizu 2022) |
+| 
+
+**Kept (7 new records, plus `tsuzuku-1998-powerlifters` from the strength thesis):**
+
+- **Lumbar bone density in lifters (all cross-sectional, abstract only, each `speculative`):** competitive
+  weightlifters +13% lumbar BMD against matched non-lifters [@karlsson-1993-weightlifters-bmd]; elite
+  weightlifters +23-24% on AP and lateral views, cyclists -8 to -10% [@sabo-1996-athletes-lumbar-bmd]; elite
+  junior weightlifters above controls and adult norms, with strength explaining 30-65% of the variance
+  [@conroy-1993-junior-weightlifters-bmd]; powerlifters above controls at the spine, tracking performance
+  [@tsuzuku-1998-powerlifters]; adolescent boys graded elite > non-elite > untrained after adjusting for lean
+  mass [@paillard-2022-adolescent-weightlifters-bmd]; masters weightlifters who began as adults above masters
+  runners [@erickson-2020-masters-weightlifters-bmd]; former lifters' advantage gone after 65
+  [@karlsson-1995-former-weightlifters-bmd]. Seven studies agree in direction. All share the same weakness:
+  people with denser skeletons may select into lifting, and most were loaded during growth.
+- **Trials in adults** were not re-searched: the strength thesis (chapter 08) already holds them. Resistance
+  training raises lumbar BMD by about 1% in premenopausal women [@martyn-st-james-2006-rt-bmd] and slightly in
+  men [@mages-2021-bmd-men]; no trial in trained lifters.
+- **Endplate:** no study of endplate adaptation to lifting in living humans was found. Endplate studies in
+  athletes (RB-3) are of skiers, gymnasts, footballers and climbers and describe abnormalities, not adaptation.
+  The only longitudinal MRI study of lifters is 12 child and adolescent weightlifters followed 5 years: disc
+  degeneration in all 12 by year 4, herniation findings in 4, early spondylolysis in 7, no control group, and
+  endplates not assessed [@yoshimizu-2022-young-weightlifters-mri] (full text).
+- **SportRxiv:** none kept (a deadlift-form linkage analysis, a cricket fast-bowling bone stress review and two
+  soccer lumbar-extensor fatigue studies are outside Q15-Q19).
+
+**What this means for Q17 (for RS):** "vertebral bone responds to habitual loading" in lifters has consistent
+cross-sectional support and small trial effects in adults: `promising` for "lifters have denser lumbar
+vertebrae, and adults who start lifting gain a little" (low certainty: observational and selection-prone,
+trials small and not in lifters). "The endplate responds" has no human evidence (`speculative`). Yoshimizu 2022
+adds to the side of Q17 that finds more disc degeneration in lifters (with Videman 1995), in children only.
+
 ### PRISMA-style count
 
 | Stage | n |

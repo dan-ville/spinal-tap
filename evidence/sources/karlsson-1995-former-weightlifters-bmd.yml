@@ -1,0 +1,22 @@
+id: karlsson-1995-former-weightlifters-bmd
+title: "Is bone mineral density advantage maintained long-term in previous weight lifters?"
+authors: [Karlsson MK, Johnell O, Obrant KJ]
+year: 1995
+venue: "Calcif Tissue Int 57(5):325-328"
+doi: "10.1007/BF00302066"
+pmid: "8564793"
+url: https://pubmed.ncbi.nlm.nih.gov/8564793/
+design: cross-sectional
+population: "48 male former weightlifters (mean 64 y, range 50-79; trained about 10 h/week for about 13 years, retired about 30 years earlier) vs 66 age-matched controls; DXA"
+sample: {studies: null, participants: 114}
+read_level: abstract
+findings:
+  - claim: "Former weightlifters aged 50-64 still had higher bone density than controls, but after 65 there was no difference."
+    effect: "BMD greater in ex-lifters 50-64 y; no difference over 65 y (sizes not in the abstract)"
+    grade: speculative
+    caveats: "Start low (cross-sectional). Risk of bias: selection and survivor effects; sites behind 'BMD' (total body, spine, hips) are not separated in the abstract. Imprecision: no sizes given. Abstract only."
+limitations:
+  - "Retrospective training history."
+topics: [connective-tissue/bone, injury/strength-sports]
+cited_in: [research/theses/spinal-rehab/audit.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run RB", notes: "Abstract read from PubMed (step RB, bone and endplate search for chapter 6)."}

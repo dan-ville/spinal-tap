@@ -121,3 +121,47 @@ Nothing in this audit changes a chapter claim or grade. Two points for RS:
   the notices are read.
 - 189 of 244 records are abstract only, and 36 have a PubMed Central copy. RF raises the read level of
   the load-bearing ones; RS can run before it, but any RF correction then goes to RC.
+
+## 7. Step RB: searches and checks left by the round
+
+**Date:** 2026-12-11. **Step:** RB (issue #11). Each search is logged in the chapter's notes under "Step RB
+additions", with the query as run, hits and the number screened.
+
+| Item (section 5) | What was done | Result | Claim or grade that changes |
+|---|---|---|---|
+| Europe PMC preprints, chapter 5 | Two `SRC:PPR` searches (128 and 21 hits) | Nothing new: Shaw 2024's preprint (already met), a narrative review, one more case-control study | None |
+| Europe PMC preprints, chapter 7 | Three `SRC:PPR` searches: return to lifting (8 hits), flares and monitoring (26) and training load and effort (28; ran after several 500, 503 and 504 errors) | Nothing new: the flare-definition preprint is `suri-2025-flare-definition-validity`, already a record; the load hits are occupational | None |
+| SportRxiv, chapters 2-6 | All 573 works under SportRxiv's DOI prefix taken from OpenAlex and screened by keyword (42 topic matches) | None meets protocol section 4: a qualitative study (ch. 3), a feasibility programme without results and an EMG cohort (ch. 4), no endurance-test study (ch. 5), nothing on loading or adaptation (ch. 6) | None |
+| Bone and endplate adaptation to lifting (chapter 6) | Four PubMed searches (283, 25, 50 and 53 hits) | 7 new records: six cross-sectional bone density studies in weightlifters and powerlifters, one 5-year MRI cohort of young weightlifters (full text) | **New claims for RS and RC (below).** |
+| Wood 2019 (chapter 3) | The two repository copies OpenAlex lists | Both returned 403 here | None: still unchecked, and chapter 3 already does not use its numbers |
+| McGill 2003's direction (chapter 5) | Full texts of the 14 open papers that cite it (of 77) | None says which way the ratios differed; one reports a non-significant side-bridge asymmetry trend (secondary) | None: still `speculative`, no direction |
+| Snook 1998's completion count | The 2002 follow-up's abstract (same authors) | Confirmed second-hand: 60 of 85 completed (71%). The per-arm split and the pain scale need the closed 1998 full text | None: chapter 6 can stop calling the count unchecked and call the attrition (29%) unexplained by arm |
+| Wilson 2020's "periods of load increase" | Repository copies (none holds a file); a PubMed search for prospective load-and-back-injury studies in athletes (13 hits) | Still unchecked. The prospective studies found are in adolescent cricket fast bowlers (bowling workload and lumbar bone stress injury) | None: chapter 7's `speculative` grade for load spikes in lifters stands |
+
+### New claims from the bone and endplate search (for RS and RC)
+
+- **Lifters have denser lumbar vertebrae than non-lifters, and adults who start resistance training gain a
+  little: `promising`.** Seven cross-sectional studies agree in direction (+13% in Swedish competitive
+  weightlifters [@karlsson-1993-weightlifters-bmd], +23-24% in elite weightlifters
+  [@sabo-1996-athletes-lumbar-bmd], higher in junior weightlifters [@conroy-1993-junior-weightlifters-bmd],
+  powerlifters [@tsuzuku-1998-powerlifters], and adolescent boys graded by training level
+  [@paillard-2022-adolescent-weightlifters-bmd], masters weightlifters above masters runners
+  [@erickson-2020-masters-weightlifters-bmd]; the advantage is gone after 65 in former lifters
+  [@karlsson-1995-former-weightlifters-bmd]). Each is `speculative` alone: selection, loading during growth,
+  abstract only. Trials in adults show small lumbar gains, about 1% [@martyn-st-james-2006-rt-bmd;
+  @mages-2021-bmd-men]. Low certainty overall, so "may".
+- **The vertebral endplate adapts to lifting: `speculative`** (no study in living humans found).
+- **Young competitive weightlifters show frequent disc degeneration on MRI** (12 of 12 by year 4; no control
+  group) [@yoshimizu-2022-young-weightlifters-mri]: `speculative`, and on the side of chapter 6's Q17 that finds
+  more degeneration in lifters (with Videman 1995). It concerns training during growth.
+- **For RC:** `biomechanics/deadlift-and-squat-spinal-loads` says "Vertebral bone, the endplate and the disc
+  respond to habitual loading". The bone part now has `promising` support (worded "may", with the size: small
+  in adults who start lifting, larger differences in those who trained young); the endplate and disc parts have
+  none for lifting. Chapter 6 section 6.8 already lists the disc part.
+- **For RS:** chapter 6's open question "Do the vertebral endplate and bone adapt to lifting?" is now answered
+  as above.
+
+### Still open after RB
+
+Wood 2019's numbers, McGill 2003's direction, Snook 1998's per-arm attrition and Wilson 2020's load-increase
+studies all need closed full texts (the owner could supply them as PDFs).

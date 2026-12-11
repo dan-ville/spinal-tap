@@ -1,0 +1,22 @@
+id: karlsson-1993-weightlifters-bmd
+title: "Bone mineral density in weight lifters"
+authors: [Karlsson MK, Johnell O, Obrant KJ]
+year: 1993
+venue: "Calcif Tissue Int 52(3):212-215"
+doi: "10.1007/BF00298721"
+pmid: "8481835"
+url: https://pubmed.ncbi.nlm.nih.gov/8481835/
+design: cross-sectional
+population: "40 nationally or internationally ranked Swedish male weightlifters (19 active, 21 retired) vs 52 age- and sex-matched non-lifters; DXA"
+sample: {studies: null, participants: 92}
+read_level: abstract
+findings:
+  - claim: "Competitive weightlifters had higher lumbar spine bone density than matched non-lifters, and the difference did not shrink in older (retired) lifters."
+    effect: "BMD higher in lifters: total body +10%, trochanter +12%, lumbar spine +13% (all P < 0.001); in older lifters the spine difference seemed to increase"
+    grade: speculative
+    caveats: "Start low (cross-sectional). Risk of bias: selection (people with bigger, denser skeletons may choose and succeed in weightlifting) and confounding by body mass and growth-age loading; no adjustment reported in the abstract. Indirectness: elite lifters, bone density not strength or endplate. Abstract only (truncated at 250 words)."
+limitations:
+  - "Lumbar BMD by DXA includes posterior elements and any degenerative change, which raise areal density."
+topics: [connective-tissue/bone, injury/strength-sports]
+cited_in: [research/theses/spinal-rehab/audit.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run RB", notes: "Abstract read from PubMed (step RB, bone and endplate search for chapter 6). PubMed truncates the abstract; full text (Springer) not sought further."}

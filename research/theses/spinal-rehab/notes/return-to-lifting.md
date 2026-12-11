@@ -63,6 +63,24 @@ and mobility thesis (chapters 04 and 08); per protocol section 2 they were not r
 records are cited. **Europe PMC (including preprints) and SportRxiv were not searched** because Europe PMC
 was down; R7V should run row 20.
 
+### Step RB additions (2026-12-11): row 20 run
+
+| # | Database | Query as run | Limits | Hits | Screened |
+|---|---|---|---|---|---|
+| RB-1 | Europe PMC preprints | `SRC:PPR AND (TITLE_ABS:"back pain" OR TITLE_ABS:"low back" OR TITLE_ABS:lumbar OR TITLE_ABS:sciatica) AND (TITLE_ABS:"return to sport" OR TITLE_ABS:"return to play" OR TITLE_ABS:"return to training" OR TITLE_ABS:"return to lifting" OR TITLE_ABS:powerlift* OR TITLE_ABS:weightlift* OR TITLE_ABS:"resistance training" OR TITLE_ABS:strongman OR TITLE_ABS:CrossFit)` | none | 8 | 8 |
+| RB-2 | Europe PMC preprints | same back-pain block `AND (TITLE_ABS:flare* OR TITLE_ABS:exacerbation* OR TITLE_ABS:"morning stiffness" OR TITLE_ABS:"symptom response" OR TITLE_ABS:"pain monitoring")` | none | 26 | 26 |
+| RB-3 | Europe PMC preprints | same back-pain block `AND (TITLE_ABS:"training load" OR TITLE_ABS:workload OR TITLE_ABS:"perceived exertion" OR TITLE_ABS:"repetitions in reserve" OR TITLE_ABS:"load management")` | none | 28 | 28 (first attempts returned 500, 503 and 504; the retry ran). All occupational "workload" or prevalence studies; none on training load, effort ratings or lifting |
+| RB-4 | PubMed | `("back pain"[tiab] OR "low back"[tiab] OR lumbar[tiab]) AND (athlete*[tiab] OR sport*[tiab] OR rowers[tiab] OR cricket*[tiab] OR gymnast*[tiab]) AND ("increase in training"[tiab] OR "training load increase"[tiab] OR "load increase"[tiab] OR "increased training"[tiab] OR "increase in volume"[tiab] OR "change in training"[tiab] OR "spike"[tiab] OR "acute:chronic"[tiab] OR "workload"[tiab]) AND (prospective[tiab] OR cohort[tiab] OR "case-control"[tiab] OR longitudinal[tiab])` (in place of Wilson 2020's closed full text) | none | 13 | 13 |
+| RB-W | Repositories (known item) | Wilson 2020 (`wilson-2020-back-pain-sports`): OpenAlex lists SDU, UTAS figshare and Surrey copies | 2026-12-11 | 3 | none holds a file (figshare record has no files; Unpaywall: not open) |
+
+**Result for chapter 7:** none kept. RB-1 and RB-2's relevant hits were the preprint of
+`suri-2025-flare-definition-validity` (already a record, published in Pain) and a medRxiv smartwatch study
+of episodic-pain phenotypes (`10.64898/2026.09.02.26362006`) that does not test a next-day rule. **Wilson
+2020's "periods of load increase" studies are still unchecked**; RB-4 suggests where they come from: the
+prospective load-and-back-injury studies found are in adolescent cricket fast bowlers, where bowling workload
+and step-ups to senior teams go with lumbar bone stress injuries, not with non-specific LBP in lifters. That
+fits chapter 7's `speculative` grade for load spikes in lifters and changes nothing.
+
 ### PRISMA-style count
 
 | Stage | n |

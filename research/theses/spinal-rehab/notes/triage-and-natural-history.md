@@ -49,6 +49,16 @@ records (treatment reviews; case reports), so rows 4 and 7 narrowed them to titl
 pre-2015 primary studies (Henschke 2009, el Barzouhi 2013, Chou 2009) are included because the
 included reviews rest on them; the protocol allows reference-list sources.
 
+### Step RB additions (2026-12-11)
+
+| # | Database | Query as run | Limits | Hits | Screened |
+|---|---|---|---|---|---|
+| 
+
+**Result for chapter 2:** none kept. The only matches near chapter 2's questions were a single case study of
+lumbar radiculopathy and a case report; no red-flag, natural-history or imaging study. Details in
+`audit.md` section 7.
+
 ### PRISMA-style count
 
 | Stage | n |

@@ -50,6 +50,18 @@ date limit was dropped; French 2006 is included because nothing newer pools heat
 2022 pools the same trials inside a network). The 2015 date window excludes pre-2015 trials, but the
 lifting trial passed on from R3S (Aasa 2015) falls inside it.
 
+### Step RB additions (2026-12-11)
+
+| # | Database | Query as run | Limits | Hits | Screened |
+|---|---|---|---|---|---|
+| 
+
+**Result for chapter 4:** none kept. Matches near Q8-Q11: a stretching-based adapted physical activity
+programme for firefighters with LBP (`10.51224/sportrxiv.974`; no results in the abstract), a machine-based
+core-strengthening cohort reporting surface EMG fatigue, not pain or function (`10.51224/cik.2026.8539`), and a
+narrative piece on deadlift training in older adults (`10.51224/sportrxiv.844`). None is a comparative trial
+with a protocol outcome.
+
 ### PRISMA-style count
 
 | Stage | n |
