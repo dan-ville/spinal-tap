@@ -19,5 +19,5 @@ findings:
 limitations:
   - "Same cohort as the 3-year report (Shimozaki 2018, PLoS One, PMID 30372456: abnormal MRI findings in 11 of 12 at 3 years)."
 topics: [injury/strength-sports, biomechanics/disc]
-cited_in: [research/theses/spinal-rehab/audit.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+cited_in: [research/theses/spinal-rehab/audit.md, research/theses/spinal-rehab/chapters/08-synthesis.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md]
 checked: {date: '2026-12-11', by: "research run RB", notes: "Full text read from Europe PMC (PMC9242517, CC BY) in step RB (bone and endplate search for chapter 6): Table 3 Pfirrmann grades, spondylolysis and LBP counts, limitations section."}

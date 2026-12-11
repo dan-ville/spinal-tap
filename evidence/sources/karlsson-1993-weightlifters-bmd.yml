@@ -18,5 +18,5 @@ findings:
 limitations:
   - "Lumbar BMD by DXA includes posterior elements and any degenerative change, which raise areal density."
 topics: [connective-tissue/bone, injury/strength-sports]
-cited_in: [research/theses/spinal-rehab/audit.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+cited_in: [research/theses/spinal-rehab/audit.md, research/theses/spinal-rehab/chapters/08-synthesis.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md]
 checked: {date: '2026-12-11', by: "research run RB", notes: "Abstract read from PubMed (step RB, bone and endplate search for chapter 6). PubMed truncates the abstract; full text (Springer) not sought further."}
