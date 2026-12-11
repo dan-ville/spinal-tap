@@ -5,10 +5,11 @@ return-to-lifting plan and articles: which of the plan's rules the evidence supp
 conventions with no evidence either way, and which should change. Issue
 [#11](https://github.com/dan-ville/spinal-tap/issues/11).
 
-**Status (2026-12-11):** chapters 1 to 7 written (first drafts). Still to come, in the research queue
-([`.agents/workstreams/research/queue.md`](../../../.agents/workstreams/research/queue.md)): the evidence
-audit (RA), the chapter 8 synthesis (RS, gate `owner`) and the list of Spinal Tap text that changes
-(RC). Start with [chapter 1](chapters/01-introduction-and-methods.md), which has the method, the
+**Status (2026-12-11):** chapters 1 to 7 written (first drafts); evidence audit done
+([`audit.md`](audit.md)). Still to come, in the research queue
+([`.agents/workstreams/research/queue.md`](../../../.agents/workstreams/research/queue.md)): the
+searches the round did not run (RB), open full texts for load-bearing abstract-only records (RF), the
+chapter 8 synthesis (RS, gate `owner`) and the list of Spinal Tap text that changes (RC). Start with [chapter 1](chapters/01-introduction-and-methods.md), which has the method, the
 round's numbers, its departures from the protocol and the AI-use statement.
 
 ## Question and scope

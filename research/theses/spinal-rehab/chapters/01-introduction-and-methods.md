@@ -305,7 +305,8 @@ verification reports, or the protocol change log).
 4. **Databases not searched.** Europe PMC returned HTTP 503 throughout R7S and R7V, so chapter 7's
    preprint search ran through OpenAlex instead. Europe PMC preprints were not searched separately for
    chapter 5, nor in R6S (R6V ran them). SportRxiv has no search API here: it was searched through
-   OpenAlex by DOI prefix for chapter 7 only. Step RA is to retry them.
+   OpenAlex by DOI prefix for chapter 7 only. The audit ([`../audit.md`](../audit.md)) hands them to
+   step RB.
 5. **Sources the protocol named but the round could not read.** The NICE NG59 evidence reviews (HTTP
    403), McGill 1999's full text, and the Cochrane full texts of Hayden 2021 and de Zoete 2026.
 6. **Prognostic start level (chapter 2).** Wallwork 2024 rated its inception cohorts with GRADE's
@@ -398,7 +399,7 @@ METHODS.md's checklist [@page-2021-prisma-2020; @rethlefsen-2021-prisma-s; @arde
 | Risk-of-bias questions and who answered them | done | Section 1.4.4; each chapter's critical appraisal; answered by the AI sessions |
 | Each load-bearing claim with grade, target and downgrade domains | done | Each chapter's key-claims table and caveats in the records |
 | How the narrative synthesis grouped and compared studies | done for chapters 2-7; chapter 8 pending | Section 1.4.7 |
-| Audit: `check`, `doi-audit`, corrections | pending (step RA) | `check` passes in CI on every merged step; the full audit is RA's |
+| Audit: `check`, `doi-audit`, corrections | done, three notices unread | [`../audit.md`](../audit.md) (step RA): `check` passes; no wrong DOI or retraction; 6 of 9 corrections read, Koo 2016, RESTORE and Dionne 2019 notices unread |
 | AI-use statement | done, one choice open | Section 1.8 |
 
 ## 1.10 Limitations
