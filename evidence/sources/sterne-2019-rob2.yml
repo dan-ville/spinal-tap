@@ -28,5 +28,5 @@ limitations:
   - "The review must say whether it wants the effect of assignment (intention to treat) or of adhering to the intervention (per protocol); the questions for deviations differ between them."
   - "Built for clinical trials; training trials rarely blind participants or report a prespecified analysis plan, so 'some concerns' will be common."
 topics: [methods/risk-of-bias, methods/grading]
-cited_in: [research/METHODS.md, research/method/m3-full-texts.md]
+cited_in: [research/METHODS.md, research/method/m3-full-texts.md, research/theses/spinal-rehab/chapters/01-introduction-and-methods.md]
 checked: {date: 2026-12-08, by: "research M3", notes: "M3: full text read (published version, White Rose repository copy). Signalling questions taken from Table 1; the online elaborations (riskofbias.info) were not read."}

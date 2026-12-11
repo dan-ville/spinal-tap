@@ -19,5 +19,5 @@ findings:
 limitations:
   - "Retrospective, self-reported data; the 70% prevalence uses a pain-based definition."
 topics: [injury/strength-sports, low-back-pain/athletes]
-cited_in: [research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+cited_in: [research/theses/spinal-rehab/chapters/01-introduction-and-methods.md, research/theses/spinal-rehab/chapters/06-loading-and-adaptation.md, research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
 checked: {date: '2026-12-11', by: "research run R6S", notes: "Full text read (PMC11624822, CC BY-NC 4.0): results on prevalence, incidence, anatomical localisation (Table 1) and risk factors, and the discussion. Updates aasa-2017-weightlifting-injuries. R6V (2026-12-11): full text re-read: incidence 1.0-4.4 (powerlifting) and 2.4-3.3 (weightlifting) per 1000 h; lower back 30.8% of powerlifting injuries (highest) and 19% of weightlifting injuries (second to the knee, 21%) confirmed. The authors' suggestion that load matters more than movement type is their speculation."}

@@ -18,5 +18,5 @@ findings:
 limitations:
   - "A reporting guideline: it says what to report, not how to judge quality."
 topics: [methods/reporting]
-cited_in: [research/METHODS.md, research/method/notes.md]
+cited_in: [research/METHODS.md, research/method/notes.md, research/theses/spinal-rehab/chapters/01-introduction-and-methods.md]
 checked: {date: 2026-12-07, by: "research M1", notes: "PubMed abstract read; "}
