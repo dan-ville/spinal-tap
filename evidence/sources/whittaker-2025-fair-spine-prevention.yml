@@ -18,5 +18,5 @@ findings:
 limitations:
   - "Meta-analysed only female-specific estimates; yearly training load, hip motion and strength summarised semiquantitatively."
 topics: [low-back-pain/athletes, injury/training-load]
-cited_in: [research/theses/spinal-rehab/verification/return-to-lifting.md]
+cited_in: [research/theses/spinal-rehab/chapters/07-return-to-lifting.md, research/theses/spinal-rehab/verification/return-to-lifting.md]
 checked: {date: '2026-12-11', by: "research run R7V", notes: "Abstract read from PubMed (step R7V re-screen of R7S search row 9; kept as newer work bearing on Q22's 'high training volume' risk factor)."}

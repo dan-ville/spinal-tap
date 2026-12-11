@@ -18,5 +18,5 @@ findings:
 limitations:
   - "Opinion; proposes a conversation with the patient rather than a threshold."
 topics: [low-back-pain/exercise]
-cited_in: [research/theses/spinal-rehab/verification/return-to-lifting.md]
+cited_in: [research/theses/spinal-rehab/chapters/07-return-to-lifting.md, research/theses/spinal-rehab/verification/return-to-lifting.md]
 checked: {date: '2026-12-11', by: "research run R7V", notes: "Abstract read from PubMed (step R7V search for pain-monitoring or symptom-guided rules in LBP). Recorded because it states the gap the plan's next-morning verdict fills by convention."}

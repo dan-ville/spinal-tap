@@ -19,5 +19,5 @@ findings:
 limitations:
   - "Observational studies only; the operative-vs-nonoperative comparison rests on four studies."
 topics: [low-back-pain/return-to-sport]
-cited_in: [apps/spinal-tap/src/content/articles/pathology/radiculopathy.mdx, apps/spinal-tap/src/content/articles/rehab/return-to-sport-gates.mdx, research/theses/spinal-rehab/notes/return-to-lifting.md, research/theses/spinal-rehab/protocol.md, research/theses/spinal-rehab/verification/return-to-lifting.md]
+cited_in: [apps/spinal-tap/src/content/articles/pathology/radiculopathy.mdx, apps/spinal-tap/src/content/articles/rehab/return-to-sport-gates.mdx, research/theses/spinal-rehab/chapters/07-return-to-lifting.md, research/theses/spinal-rehab/notes/return-to-lifting.md, research/theses/spinal-rehab/protocol.md, research/theses/spinal-rehab/verification/return-to-lifting.md]
 checked: {date: 2026-12-07, by: "research runs E1 and E2", notes: "Migrated from Spinal Tap sources.yml, which gave PMID 26571176: that PMID is an unrelated paper (rhBMP-2 in degenerative spondylolisthesis). Corrected to 26641847 by DOI lookup in PubMed. Abstract read from PubMed. E2: evidence card overley-2016 maps to finding 0; card certainty 'low' was Spinal Tap's own judgement; grade 'promising' kept."}
