@@ -1,0 +1,22 @@
+id: steele-2020-ilex-disc-height
+title: "Isolated Lumbar Extension Resistance Training Improves Strength, Pain, and Disability, but Not Spinal Height or Shrinkage (\"Creep\") in Participants with Chronic Low Back Pain"
+authors: [Steele J, Bruce-Low S, Smith D, Jessop D, Osborne N]
+year: 2020
+venue: "Cartilage 11:160-168"
+doi: "10.1177/1947603517695614"
+pmid: "29156985"
+url: https://pubmed.ncbi.nlm.nih.gov/29156985/
+design: crossover
+population: "9 adults with chronic LBP; wait-list controlled quasi-experiment: 12 weeks control, then 12 weeks of isolated lumbar extension training"
+sample: {studies: null, participants: 9}
+read_level: abstract
+findings:
+  - claim: "Twelve weeks of isolated lumbar extension training raised strength and improved pain and disability but did not change spinal height or shrinkage measured by seated stadiometry."
+    effect: "Seated stadiometry: no significant change; strength ES 2.42; pain ES -0.77 (P = 0.064); disability ES -0.92"
+    grade: speculative
+    caveats: "Imprecision: 9 participants. Risk of bias: non-randomised wait-list design; stadiometry is an indirect measure of disc height. Abstract read; full text open (PMC7097984)."
+limitations:
+  - "Indirect disc measure; tiny sample."
+topics: [connective-tissue/disc, low-back-pain/exercise]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Design recorded as crossover (within-person wait-list control); the source calls it quasi-experimental."}

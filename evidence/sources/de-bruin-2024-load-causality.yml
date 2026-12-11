@@ -1,0 +1,22 @@
+id: de-bruin-2024-load-causality
+title: "Insufficient Evidence for Load as the Primary Cause of Nonspecific (Chronic) Low Back Pain. A Scoping Review"
+authors: [de Bruin LJE, Hoegh M, Greve C, Reneman MF]
+year: 2024
+venue: "J Orthop Sports Phys Ther 54:176-189"
+doi: "10.2519/jospt.2024.11314"
+pmid: "38270054"
+url: https://pubmed.ncbi.nlm.nih.gov/38270054/
+design: systematic-review
+population: "22 studies (2010-May 2021) of spinal load and the onset or persistence of non-specific LBP, judged against Bradford-Hill criteria"
+sample: {studies: 22, participants: null}
+read_level: abstract
+findings:
+  - claim: "A scoping review of 22 studies found no consistent support that load causes the onset or persistence of non-specific LBP, and 9 of 10 experimental studies did not show that relieving load reduces it."
+    effect: "No consistent association or biological gradient; half of studies did not support temporality; 9 of 10 experimental studies against"
+    grade: promising
+    caveats: "A scoping review, not a systematic review with appraisal of each study. Indirectness: mostly occupational load. Abstract only."
+limitations:
+  - "Scoping design; operational Bradford-Hill definitions set by the authors."
+topics: [low-back-pain/epidemiology]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Design recorded as systematic-review; the source calls itself a scoping review."}

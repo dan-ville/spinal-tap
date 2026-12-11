@@ -1,0 +1,23 @@
+id: tung-2024-weightlifting-powerlifting-injuries
+title: "Injuries in weightlifting and powerlifting: an updated systematic review"
+authors: [Tung MJ, Lantz GA, Lopes AD, Berglund L]
+year: 2024
+venue: "BMJ Open Sport Exerc Med 10:e001884"
+doi: "10.1136/bmjsem-2023-001884"
+pmid: "39650568"
+url: https://pubmed.ncbi.nlm.nih.gov/39650568/
+design: systematic-review
+population: "17 reports (16 samples, 3062 lifters) on injury in Olympic weightlifting and powerlifting; PROSPERO-registered update of Aasa 2017, searched to February 2024"
+sample: {studies: 17, participants: 3062}
+read_level: full-text
+licence: {spdx: "CC-BY-NC-4.0", reuse: summarise}
+findings:
+  - claim: "Weightlifting and powerlifting injure about 1 to 4 lifters per 1000 training hours, the lower back is among the most common sites in both, and no training risk factor has been established."
+    effect: "Weightlifting 2.4-3.3 and powerlifting 1.0-4.4 injuries/1000 h of training; lower back 19% (weightlifting) and 30.8% (powerlifting) of injuries; one powerlifting point prevalence 70% with a pain-based definition; risk factors examined in 3 powerlifting reports, none established"
+    grade: promising
+    caveats: "Mostly retrospective questionnaires (5 good, 6 fair, 6 poor quality); injury definitions differ (time-loss vs pain), which explains the spread. Imprecision: few prospective data."
+limitations:
+  - "Retrospective, self-reported data; the 70% prevalence uses a pain-based definition."
+topics: [injury/strength-sports, low-back-pain/athletes]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Full text read (PMC11624822, CC BY-NC 4.0): results on prevalence, incidence, anatomical localisation (Table 1) and risk factors, and the discussion. Updates aasa-2017-weightlifting-injuries."}

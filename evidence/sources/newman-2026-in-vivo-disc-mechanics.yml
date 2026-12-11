@@ -1,0 +1,22 @@
+id: newman-2026-in-vivo-disc-mechanics
+title: "Human In Vivo Disc Mechanics in Flexion, Extension, and Diurnal Loading With Aging and Degeneration"
+authors: [Newman HR, Peloquin JM, Vresilovic EJ, Elliott DM]
+year: 2026
+venue: "JOR Spine 9:e70211"
+doi: "10.1002/jsp2.70211"
+pmid: "42577615"
+url: https://pubmed.ncbi.nlm.nih.gov/42577615/
+design: cross-sectional
+population: "84 adults aged 18-83, evenly split by sex and age group; repeated MRI at reference, flexion, extension and after diurnal loading"
+sample: {studies: null, participants: 84}
+read_level: abstract
+findings:
+  - claim: "Over a day of normal activity, living lumbar discs compress in all regions, and younger adults lose more disc height over the day than older adults."
+    effect: "Diurnal loading compressed all disc regions; diurnal height loss age-dependent, greater in younger subjects (values not in the abstract)"
+    grade: promising
+    caveats: "Direct in vivo measurement; cross-sectional. Abstract read; full text open (PMC13454735)."
+limitations:
+  - "No measure of injury or pain."
+topics: [biomechanics/diurnal, connective-tissue/disc]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). A 2023 pilot from the same group (Meadows 2023, PMC10041375) measured young adults only; not recorded separately."}

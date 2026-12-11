@@ -1,0 +1,22 @@
+id: adams-1987-diurnal-stresses
+title: "Diurnal variations in the stresses on the lumbar spine"
+authors: [Adams MA, Dolan P, Hutton WC]
+year: 1987
+venue: "Spine 12:130-137"
+doi: "10.1097/00007632-198703000-00008"
+pmid: "3589804"
+url: https://pubmed.ncbi.nlm.nih.gov/3589804/
+design: mechanistic
+population: "21 living volunteers (lumbar flexion measured early morning and afternoon) plus cadaveric lumbar motion segments creep-loaded to simulate a day's activity"
+sample: {studies: null, participants: 21}
+read_level: abstract
+findings:
+  - claim: "Combining living and cadaveric measurements, forward bending stresses the lumbar discs and ligaments more in the early morning than later in the day."
+    effect: "Living range of lumbar flexion +5\u00b0 over the day; cadaveric creep +12.5\u00b0 flexion; estimated bending stress in early morning about 300% higher for discs and 80% higher for neural-arch ligaments"
+    grade: promising
+    caveats: "A mechanism claim, partly direct (living flexion range) and partly cadaveric; the 300% figure is a calculation combining both. Abstract only. The authors' conclusion that discs are 'at greater risk of injury' in the morning is an inference, not measured injury: speculative as a claim about people."
+limitations:
+  - "Cadaveric creep simulation; bending stress estimated, not measured in vivo."
+topics: [biomechanics/diurnal, biomechanics/disc-injury]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Source of the plan's 'disc is stiffest early in the day' reasoning together with adams-2005-spine-biomechanics."}

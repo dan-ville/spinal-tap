@@ -1,0 +1,22 @@
+id: snook-2002-morning-flexion-follow-up
+title: "The reduction of chronic, nonspecific low back pain through the control of early morning lumbar flexion: 3-year follow-up"
+authors: [Snook SH, Webster BS, McGorry RW]
+year: 2002
+venue: "J Occup Rehabil 12:13-19"
+doi: "10.1023/a:1013542119063"
+pmid: "11837055"
+url: https://pubmed.ncbi.nlm.nih.gov/11837055/
+design: cohort
+population: "50 of the 60 completers of the 1998 trial, surveyed by post 3 years later"
+sample: {studies: null, participants: 50}
+read_level: abstract
+findings:
+  - claim: "Three years after the morning-flexion trial, people who kept restricting morning bending reported fewer pain days, but so did some who had stopped."
+    effect: "Trial: pain days -23% (treatment) vs -2% (sham); follow-up: 31 of 50 still restricting, a further -10.1 pain days per month (51%); some non-compliers also improved"
+    grade: speculative
+    caveats: "Uncontrolled follow-up; self-selected compliance; postal questionnaire. Abstract only."
+limitations:
+  - "No comparison group after the trial ended."
+topics: [low-back-pain/exercise, biomechanics/diurnal]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Gives the trial's completer count (60) and pain-day result."}

@@ -1,0 +1,22 @@
+id: wilke-1999-intradiscal-pressure
+title: "New in vivo measurements of pressures in the intervertebral disc in daily life"
+authors: [Wilke HJ, Neef P, Caimi M, Hoogland T, Claes LE]
+year: 1999
+venue: "Spine 24:755-762"
+doi: "10.1097/00007632-199904150-00005"
+pmid: "10222525"
+url: https://pubmed.ncbi.nlm.nih.gov/10222525/
+design: mechanistic
+population: "One 45-year-old, 70-kg man with a pressure transducer in a non-degenerated L4-L5 nucleus, recorded over about 24 hours"
+sample: {studies: null, participants: 1}
+read_level: abstract
+findings:
+  - claim: "In one man with a pressure sensor in his L4-L5 disc, lifting 20 kg with a rounded back roughly doubled disc pressure compared with lifting it close to the body, and pressure rose overnight while lying down."
+    effect: "Lifting 20 kg with round flexed back 2.3 MPa, with flexed knees 1.7 MPa, close to the body 1.1 MPa; relaxed standing 0.5 MPa; standing flexed 1.1 MPa; overnight 0.1 to 0.24 MPa"
+    grade: speculative
+    caveats: "Direct measurement, but imprecision: one person. Indirectness: 20 kg, not training loads. Abstract only."
+limitations:
+  - "Single subject."
+topics: [biomechanics/spinal-load, biomechanics/diurnal]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round)."}

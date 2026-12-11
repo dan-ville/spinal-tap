@@ -1,0 +1,22 @@
+id: ramirez-2023-deadlift-model-sensitivity
+title: "Trunk muscle forces and spinal loads during heavy deadlift: Effects of personalization, muscle wrapping, muscle lever arm, and lumbopelvic rhythm"
+authors: [Ramirez V, Ghezelbash F, Shirazi-Adl A, Bazrgari B]
+year: 2023
+venue: "Int J Numer Method Biomed Eng 39:e3680"
+doi: "10.1002/cnm.3680"
+pmid: "36606738"
+url: https://pubmed.ncbi.nlm.nih.gov/36606738/
+design: mechanistic
+population: "One volunteer (23 y, 1.82 m, 98.8 kg) deadlifting 68 kg; kinematics-driven musculoskeletal spine model with sensitivity analyses"
+sample: {studies: null, participants: 1}
+read_level: abstract
+findings:
+  - claim: "Modelled L5-S1 loads in a heavy deadlift are large, and plausible changes to the model's muscle lever arms alone change them by about a third."
+    effect: "Peaks: moment 684 N\u00b7m, compression 17.2 kN, shear 4.2 kN; +40% muscle moment arms: compression -32%, shear -36%; earlier muscle wrapping: compression -12%, shear +19%"
+    grade: promising
+    caveats: "A claim about the model (direct for that purpose). Imprecision: one volunteer. The authors' conclusion that loads exceed injury thresholds compares model output with cadaveric tolerance, which METHODS.md worked example 7 does not allow for a claim about lifters."
+limitations:
+  - "One participant and one load (68 kg, well below a trained lifter's maximum)."
+topics: [biomechanics/spinal-load]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Written for US Army deadlift screening."}

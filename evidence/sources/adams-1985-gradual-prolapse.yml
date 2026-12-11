@@ -1,0 +1,22 @@
+id: adams-1985-gradual-prolapse
+title: "Gradual disc prolapse"
+authors: [Adams MA, Hutton WC]
+year: 1985
+venue: "Spine 10:524-531"
+doi: "10.1097/00007632-198507000-00006"
+pmid: "4081867"
+url: https://pubmed.ncbi.nlm.nih.gov/4081867/
+design: mechanistic
+population: "52 cadaveric human lumbar motion segments fatigue-loaded in compression and bending"
+sample: {studies: null, participants: 52}
+read_level: abstract
+findings:
+  - claim: "Under repeated compression with bending, a minority of cadaveric lumbar discs prolapsed gradually, mostly young lower-lumbar discs; older discs with existing ruptures did not leak nucleus."
+    effect: "6 of 52 discs developed gradual prolapse; 10 older discs with pre-existing ruptures stable"
+    grade: promising
+    caveats: "A mechanism claim about cadaveric tissue (start high; METHODS.md worked example 6), rated down for the abstract-only read. For a claim about lifters it is speculative: no muscle, no repair, fatigue protocol unlike training."
+limitations:
+  - "Cadaveric; loading protocol details not in the abstract."
+topics: [biomechanics/disc-injury]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round)."}

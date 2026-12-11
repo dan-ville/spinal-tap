@@ -1,0 +1,22 @@
+id: rajasekaran-2013-anatomy-of-failure
+title: "ISSLS Prize winner: The anatomy of failure in lumbar disc herniation: an in vivo, multimodal, prospective study of 181 subjects"
+authors: [Rajasekaran S, Bajaj N, Tubaki V, Kanna RM, Shetty AP]
+year: 2013
+venue: "Spine 38:1491-1500"
+doi: "10.1097/BRS.0b013e31829a6fa6"
+pmid: "23680832"
+url: https://pubmed.ncbi.nlm.nih.gov/23680832/
+design: cross-sectional
+population: "181 consecutive patients having single-level microdiscectomy; radiographs, thin-slice CT, plain and contrast MRI, intraoperative inspection and histology"
+sample: {studies: null, participants: 181}
+read_level: abstract
+findings:
+  - claim: "In living patients operated on for lumbar disc herniation, about two in three herniations came from failure at the endplate junction rather than a tear through the annulus, matching the failure site that fast flexion-compression produces in animal discs."
+    effect: "Endplate-junction failure 117 of 181 (65%); intact endplate 64 (35%), with an annular high-intensity zone in 21 (11%); endplate-junction failure more common in herniated than control discs (P < 0.0001)"
+    grade: promising
+    caveats: "Direct human evidence for the failure site, but surgical patients only (the most severe herniations). Says where discs fail, not what loading caused it: no exposure data. Abstract only."
+limitations:
+  - "Single centre; surgical cases."
+topics: [biomechanics/disc-injury, low-back-pain/disc-herniation]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Found through OpenAlex forward citations of callaghan-2001-disc-herniation. The link to the ovine 'surprise loading' results (wade-2015-surprise-loading) is the R6S notes' inference."}

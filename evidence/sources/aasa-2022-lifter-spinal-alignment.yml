@@ -1,0 +1,22 @@
+id: aasa-2022-lifter-spinal-alignment
+title: "Variability of lumbar spinal alignment among power- and weightlifters during the deadlift and barbell back squat"
+authors: [Aasa U, Bengtsson V, Berglund L, Öhberg F]
+year: 2022
+venue: "Sports Biomech 21:701-717"
+doi: "10.1080/14763141.2019.1675751"
+pmid: "31718474"
+url: https://pubmed.ncbi.nlm.nih.gov/31718474/
+design: cross-sectional
+population: "24 competitive lifters (14 powerlifters, 10 weightlifters); 3 reps of deadlift and back squat at 70% 1RM; inertial measurement units at T11-L2 and L2-S2"
+sample: {studies: null, participants: 24}
+read_level: abstract
+findings:
+  - claim: "Competitive power- and weightlifters did not hold a fixed lumbar position across three reps of the deadlift and squat at 70% 1RM: their thoracolumbar and lumbopelvic alignment moved in all three planes."
+    effect: "Intra-trial ICC 0.69-0.99 (deadlift), 0.78-0.99 (squat); MDC 1-8\u00b0 (deadlift), 1-6\u00b0 (squat); adjustments in all three planes in all lifters"
+    grade: promising
+    caveats: "Imprecision: 24 lifters. Moderate loads (70% 1RM). Abstract only."
+limitations:
+  - "Sensor-based angles; no load or injury outcome."
+topics: [biomechanics/spinal-load, conditioning/powerlifting]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round)."}

@@ -1,0 +1,22 @@
+id: tyrrell-1985-circadian-stature
+title: "Circadian variation in stature and the effects of spinal loading"
+authors: [Tyrrell AR, Reilly T, Troup JD]
+year: 1985
+venue: "Spine 10:161-164"
+doi: "10.1097/00007632-198503000-00011"
+pmid: "4002039"
+url: https://pubmed.ncbi.nlm.nih.gov/4002039/
+design: cross-sectional
+population: "8 young adults; stature measured to 1 mm over the day and night and under static shoulder loads and repetitive lifting"
+sample: {studies: null, participants: 8}
+read_level: abstract
+findings:
+  - claim: "People lose about 19 mm of height over the day, and over half of that loss happens in the first hour after getting up."
+    effect: "Mean circadian variation 19.3 mm (1.1% of stature); 54% of the daily loss in the first hour after rising; about 70% regained in the first half of the night; repetitive lifting shrank stature more than equivalent static loading"
+    grade: promising
+    caveats: "Direct measurement; imprecision: 8 people. Stature is a proxy for disc height. Abstract only."
+limitations:
+  - "Eight young adults."
+topics: [biomechanics/diurnal]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). The source of the 'first hour after rising' figure; supports the timing of fluid loss, not an injury risk."}

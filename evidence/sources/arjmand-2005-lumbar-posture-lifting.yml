@@ -1,0 +1,22 @@
+id: arjmand-2005-lumbar-posture-lifting
+title: "Biomechanics of changes in lumbar posture in static lifting"
+authors: [Arjmand N, Shirazi-Adl A]
+year: 2005
+venue: "Spine 30:2637-2648"
+doi: "10.1097/01.brs.0000187907.02910.4f"
+pmid: "16319750"
+url: https://pubmed.ncbi.nlm.nih.gov/16319750/
+design: mechanistic
+population: "15 healthy adults in static forward-flexed postures with and without load in the hands, instructed lordotic, kyphotic or freestyle; kinematics-driven finite element model"
+sample: {studies: null, participants: 15}
+read_level: abstract
+findings:
+  - claim: "In a finite element model of static lifting, a lordotic (arched) lumbar posture raised L5-S1 compression and shear compared with a kyphotic (flexed) posture, and the authors favoured a freestyle or moderately flexed posture."
+    effect: "Lordotic vs kyphotic: higher active extensor forces, L5-S1 compression and shear, and stability margin; lower passive forces and flexion moments (values not in the abstract)"
+    grade: promising
+    caveats: "Measurement of model output; static postures with light loads. Disagrees in direction with the McGill-group models (Potvin 1991) on shear, because the two model the extensor line of action differently. Abstract only."
+limitations:
+  - "Static tasks; the posture recommendation weighs model outputs the authors chose."
+topics: [biomechanics/spinal-load]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round)."}

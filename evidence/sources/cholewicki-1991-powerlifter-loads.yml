@@ -1,0 +1,23 @@
+id: cholewicki-1991-powerlifter-loads
+title: "Lumbar spine loads during the lifting of extremely heavy weights"
+authors: [Cholewicki J, McGill SM, Norman RW]
+year: 1991
+venue: "Med Sci Sports Exerc 23:1179-1186"
+doi: null
+pmid: "1758295"
+url: https://pubmed.ncbi.nlm.nih.gov/1758295/
+design: mechanistic
+population: "57 national-championship powerlifters (13 women, 44 men) filmed during competition deadlifts; linked-segment model (WATBAK) with a 6-cm extensor moment arm"
+sample: {studies: null, participants: 57}
+read_level: abstract
+findings:
+  - claim: "Modelled L4/L5 compression in national-class powerlifters' competition deadlifts reached about 17 kN on average, and the sumo style lowered the L4/L5 moment and shear a little compared with the conventional style."
+    effect: "Average L4/L5 compression up to 17 192 N; highest average L4/L5 moment 988 N\u00b7m, hip 1047 N\u00b7m; sumo vs conventional: moment -10%, shear -8%"
+    grade: promising
+    caveats: "A measurement claim about model output (METHODS.md worked example 7): the numbers depend on the model's 6-cm moment arm and 5\u00b0 line of action. Abstract only. Not a claim about tolerance or injury."
+limitations:
+  - "Two-dimensional model with assumed muscle geometry; shear depends on the assumed extensor line of action."
+  - "Competition lifts only; nothing on repeated sets or training volume."
+topics: [biomechanics/spinal-load, conditioning/powerlifting]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). No DOI in PubMed or Crossref was found for this 1991 MSSE article; R6V or RA can try again."}

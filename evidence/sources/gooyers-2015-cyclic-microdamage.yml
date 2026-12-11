@@ -1,0 +1,22 @@
+id: gooyers-2015-cyclic-microdamage
+title: "Characterizing the combined effects of force, repetition and posture on injury pathways and micro-structural damage in isolated functional spinal units from sub-acute-failure magnitudes of cyclic compressive loading"
+authors: [Gooyers CE, McMillan EM, Noguchi M, Quadrilatero J, Callaghan JP]
+year: 2015
+venue: "Clin Biomech 30:953-959"
+doi: "10.1016/j.clinbiomech.2015.07.003"
+pmid: "26209903"
+url: https://pubmed.ncbi.nlm.nih.gov/26209903/
+design: mechanistic
+population: "Porcine functional spinal units cyclically compressed with synchronous flexion-extension for 5000 cycles (three force levels, three rates, two postures); annulus histology in 36 survivors"
+sample: {studies: null, participants: null}
+read_level: abstract
+findings:
+  - claim: "In porcine spinal units, cyclic loading above about 30% of compressive tolerance usually caused fatigue failure within 5000 cycles, and specimens that survived still showed microscopic annular damage."
+    effect: "80% survived 5000 cycles overall; at 40% of tolerance survival probability under 67%; clefts, fissures and delamination in surviving annulus"
+    grade: promising
+    caveats: "Mechanism claim about porcine tissue; abstract only. Speculative for lifters: no remodelling between cycles."
+limitations:
+  - "Animal tissue; total specimen count not in the abstract."
+topics: [biomechanics/disc-injury]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round)."}

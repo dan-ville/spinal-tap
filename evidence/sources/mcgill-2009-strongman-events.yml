@@ -1,0 +1,23 @@
+id: mcgill-2009-strongman-events
+title: "Comparison of different strongman events: trunk muscle activation and lumbar spine motion, load, and stiffness"
+authors: [McGill SM, McDermott A, Fenwick CM]
+year: 2009
+venue: "J Strength Cond Res 23:1148-1161"
+doi: "10.1519/JSC.0b013e318198f8f7"
+pmid: "19528856"
+url: https://pubmed.ncbi.nlm.nih.gov/19528856/
+design: mechanistic
+population: "Strongman athletes (number not in the abstract) performing farmer's walk, super yoke, Atlas stone, suitcase carry, keg walk, tyre flip and log lift; EMG-driven torso model"
+sample: {studies: null, participants: null}
+read_level: abstract
+findings:
+  - claim: "In an EMG-driven model of strongman events, the super yoke carry produced the highest spinal loads, and the Atlas stone could not be lifted with a neutral spine."
+    effect: "Descriptive; super yoke highest compression (values not in the abstract); Atlas stone lifted with a flexed spine"
+    grade: speculative
+    caveats: "Imprecision: few athletes (number not in the abstract). A model of a handful of lifts; the claim that a flexed stone lift is a 'weakened posture' is the authors' interpretation, not measured injury risk. Abstract only."
+limitations:
+  - "Sample size and absolute loads not in the abstract."
+  - "Modelled loads, not measured."
+topics: [biomechanics/spinal-load, conditioning/strongman]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). The authors call the flexed Atlas stone position 'weakened'; that is interpretation, kept out of the claim."}

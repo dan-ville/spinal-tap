@@ -1,0 +1,23 @@
+id: jentzsch-2020-diurnal-t2-weightlifting
+title: "Diurnal T2-changes of the intervertebral discs of the entire spine and the influence of weightlifting"
+authors: [Jentzsch T, Farshad-Amacker NA, Mächler P, Farei-Campagna J, Hoch A, Rosskopf AB, Werner CML]
+year: 2020
+venue: "Sci Rep 10:14395"
+doi: "10.1038/s41598-020-71003-z"
+pmid: "32873838"
+url: https://pubmed.ncbi.nlm.nih.gov/32873838/
+design: cohort
+population: "25 healthy adults (mean 29.6 y): 12 who had weight-trained at least 4 times a week for at least 5 years vs 13 who trained under twice a week; whole-spine T2 mapping at about 7 a.m. and 4 p.m."
+sample: {studies: null, participants: 25}
+read_level: full-text
+licence: {spdx: "CC-BY-4.0", reuse: copy}
+findings:
+  - claim: "Disc T2 (hydration) fell over the day throughout the spine, and long-term weight trainers had the same morning values and the same daily fall as non-trainers, even after a heavy whole-body session between scans."
+    effect: "All discs: morning 95.7 (SD 15.7) vs evening 86.4 (13.9) ms; lumbar 117.0 (23.7) vs 107.5 (21.6) ms (P < 0.001); weight trainers vs non-trainers morning P = 0.635, diurnal change P = 0.681"
+    grade: speculative
+    caveats: "Imprecision: 25 people (the post hoc power figure refers to the diurnal change, not the group comparison). Risk of bias: non-randomised groups, propensity-matched for age and sex only. Indirectness: gym resistance training (3 \u00d7 8-12 to failure of squat, deadlift, presses, sit-ups), not powerlifting."
+limitations:
+  - "Small sample; one day."
+topics: [connective-tissue/disc, biomechanics/diurnal]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Full text read (PMC7462995, CC BY 4.0): methods (groups, between-scan workout), results and limitations."}

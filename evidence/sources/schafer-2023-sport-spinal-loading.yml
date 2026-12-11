@@ -1,0 +1,22 @@
+id: schafer-2023-sport-spinal-loading
+title: "The mechanical loading of the spine in physical activities"
+authors: [Schäfer R, Trompeter K, Fett D, Heinrich K, Funken J, Willwacher S, Brüggemann GP, Platen P]
+year: 2023
+venue: "Eur Spine J 32:2991-3001"
+doi: "10.1007/s00586-023-07733-1"
+pmid: "37166549"
+url: https://pubmed.ncbi.nlm.nih.gov/37166549/
+design: mechanistic
+population: "More than 200 athletes from several sports performing more than 600 tasks; mathematical model of L4/L5 compression and torque normalised to body weight"
+sample: {studies: null, participants: 200}
+read_level: abstract
+findings:
+  - claim: "Across more than 600 modelled sport tasks, heavy lifting and weight training produced L4/L5 compression above occupational guideline limits, and jumping and landing produced the highest compressions, over ten times body weight."
+    effect: "Jumping and landing >10 \u00d7 body weight at L4/L5; heavy lifting and weight training above work-task guideline values (exact values not in the abstract)"
+    grade: promising
+    caveats: "Measurement of model output. The occupational guideline limits come from worker epidemiology and cadaveric tolerance, not from athletes. Abstract only."
+limitations:
+  - "One model; per-task sample sizes and lifting loads not in the abstract."
+topics: [biomechanics/spinal-load, low-back-pain/athletes]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Full author list from PubMed."}

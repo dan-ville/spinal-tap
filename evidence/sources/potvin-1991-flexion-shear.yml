@@ -1,0 +1,22 @@
+id: potvin-1991-flexion-shear
+title: "Trunk muscle and lumbar ligament contributions to dynamic lifts with varying degrees of trunk flexion"
+authors: [Potvin JR, McGill SM, Norman RW]
+year: 1991
+venue: "Spine 16:1099-1107"
+doi: "10.1097/00007632-199109000-00015"
+pmid: "1948399"
+url: https://pubmed.ncbi.nlm.nih.gov/1948399/
+design: mechanistic
+population: "15 participants lifting 150 loads in total with varying trunk flexion; anatomically detailed biomechanical model"
+sample: {studies: null, participants: 15}
+read_level: abstract
+findings:
+  - claim: "In a 1991 model of dynamic lifting, more lumbar flexion raised L4-5 shear while compression changed little."
+    effect: "Shear significantly higher with greater lumbar flexion; compression insensitive to muscle-ligament interplay; ligament contribution generally under 60 N\u00b7m"
+    grade: promising
+    caveats: "Measurement of model output; the shear result depends on the modelled extensor line of action, which later models (Arjmand 2005, Khoddam-Khorasani 2020) treat differently and reach the opposite direction. Abstract only."
+limitations:
+  - "Moderate, constant flexion within each load condition; light occupational loads."
+topics: [biomechanics/spinal-load]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round)."}

@@ -1,0 +1,23 @@
+id: cholewicki-1992-powerlifter-fluoroscopy
+title: "Lumbar posterior ligament involvement during extremely heavy lifts estimated from fluoroscopic measurements"
+authors: [Cholewicki J, McGill SM]
+year: 1992
+venue: "J Biomech 25:17-28"
+doi: "10.1016/0021-9290(92)90242-s"
+pmid: "1733981"
+url: https://pubmed.ncbi.nlm.nih.gov/1733981/
+design: mechanistic
+population: "4 experienced national-class powerlifters; videofluoroscopy of lumbar vertebrae during conventional deadlifts of 183.7-210.9 kg"
+sample: {studies: null, participants: 4}
+read_level: abstract
+findings:
+  - claim: "Powerlifters deadlifting about 184-211 kg kept their lumbar spines short of full flexion, so the posterior ligaments were not stretched enough to carry much of the load; the muscles did."
+    effect: "Lumbar flexion during lifts 1.5-13\u00b0 less than at full flexion; ligament lengths at lift-off 56.1-99.8% of their full-flexion lengths (one trial of one lifter the exception)"
+    grade: speculative
+    caveats: "Imprecision: 4 lifters, 2 lifts each. Indirectness: elite conventional deadlifters; says nothing about injury. Abstract only."
+limitations:
+  - "Four lifters; radiation exposure limited the number of trials."
+  - "Sagittal plane only."
+topics: [biomechanics/spinal-load, conditioning/powerlifting]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round)."}

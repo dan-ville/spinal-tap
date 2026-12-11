@@ -1,0 +1,22 @@
+id: wade-2015-surprise-loading
+title: "\"Surprise\" Loading in Flexion Increases the Risk of Disc Herniation Due to Annulus-Endplate Junction Failure: A Mechanical and Microstructural Investigation"
+authors: [Wade KR, Robertson PA, Thambyah A, Broom ND]
+year: 2015
+venue: "Spine 40:891-901"
+doi: "10.1097/BRS.0000000000000888"
+pmid: "25803222"
+url: https://pubmed.ncbi.nlm.nih.gov/25803222/
+design: mechanistic
+population: "24 healthy mature ovine lumbar motion segments compressed to failure in 10\u00b0 flexion at a 'surprise' rate (about 400 mm/min)"
+sample: {studies: null, participants: 24}
+read_level: abstract
+findings:
+  - claim: "At a very fast, sudden compression rate in flexion, most healthy animal discs failed by annular rupture, mostly where the annulus joins the endplate."
+    effect: "Annulus-endplate junction rupture 58%, midspan annular rupture 25%, endplate fracture 17%"
+    grade: promising
+    caveats: "Mechanism claim about ovine tissue; 24 specimens; abstract only. Speculative as a claim about lifters."
+limitations:
+  - "Ovine; one flexion angle."
+topics: [biomechanics/disc-injury]
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round)."}
