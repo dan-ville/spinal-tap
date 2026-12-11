@@ -18,5 +18,5 @@ findings:
 limitations:
   - "Porcine cervical units as a model of the human lumbar spine."
 topics: [biomechanics/disc-injury]
-cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
-checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Same laboratory as callaghan-2001-disc-herniation."}
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Same laboratory as callaghan-2001-disc-herniation. R6V (2026-12-11): abstract re-read: 50 porcine cervical units; no disc injury above 30% of tolerance; 9000 vs 930 cycles confirmed."}

@@ -1,0 +1,23 @@
+id: serafim-2023-resistance-training-injury-review
+title: "Which resistance training is safest to practice? A systematic review"
+authors: [Serafim TT, de Oliveira ES, Maffulli N, Migliorini F, Okubo R]
+year: 2023
+venue: "J Orthop Surg Res 18:296"
+doi: "10.1186/s13018-023-03781-x"
+pmid: "37046275"
+url: https://pubmed.ncbi.nlm.nih.gov/37046275/
+design: systematic-review
+population: "28 epidemiological studies of injury in resistance training: 17 HIFT/CrossFit, 3 powerlifting, 3 strength training, 3 weightlifting, 1 strongman, 1 mixed"
+sample: {studies: 28, participants: null}
+read_level: abstract
+licence: {spdx: CC-BY-4.0, reuse: copy}
+findings:
+  - claim: "Across resistance training styles, injury incidence ranges widely; traditional strength training had the lowest injury rates and strongman the highest."
+    effect: "Incidence 0.21 to 18.9 injuries/1000 h; prevalence 10% to 82%; STROBE level A 5, B 21, C 2"
+    grade: speculative
+    caveats: "Risk of bias: mostly retrospective surveys, varying injury definitions. Imprecision: one strongman study (probably winwood-2014-strongman-injuries). Inconsistency: rates span two orders of magnitude. The ranking is not adjusted for exposure differences. Abstract only (full text open, CC BY)."
+limitations:
+  - "Most included studies are CrossFit; few in the strength sports."
+topics: [injury/strength-sports]
+cited_in: [research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6V", notes: "Abstract read from PubMed (kept in the R6V re-screen of R6S search row 13). Agrees with tung-2024-weightlifting-powerlifting-injuries and keogh-2017-weight-training-sports-injuries on strongman."}

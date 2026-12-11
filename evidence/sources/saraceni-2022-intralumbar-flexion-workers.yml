@@ -1,0 +1,23 @@
+id: saraceni-2022-intralumbar-flexion-workers
+title: "Does intra-lumbar flexion during lifting differ in manual workers with and without a history of low back pain? A cross-sectional laboratory study"
+authors: [Saraceni N, Campbell A, Kent P, Ng L, Straker L, O'Sullivan P]
+year: 2022
+venue: "Ergonomics 65(10):1380-1396"
+doi: "10.1080/00140139.2022.2036819"
+pmid: "35098885"
+url: https://pubmed.ncbi.nlm.nih.gov/35098885/
+design: cross-sectional
+population: "42 manual workers, 21 with and 21 without a history of LBP, during a repeated box-lifting task (symmetrical and asymmetrical lifts, different loads)"
+sample: {studies: null, participants: 42}
+read_level: abstract
+licence: {spdx: "publisher: abstract free, full text paywalled", reuse: link}
+findings:
+  - claim: "Manual workers with a history of LBP lifted with less, not more, peak intra-lumbar flexion than workers without, and stayed further from end range."
+    effect: "Adjusted difference in peak absolute intra-lumbar flexion -3.7 deg (95% CI -6.9 to -0.6), LBP vs no LBP; both groups flexed more as repetitions went on"
+    grade: speculative
+    caveats: "Cross-sectional, start low: cannot say whether flexion came before pain. Imprecision: 42 workers. Indirectness: box lifting, not barbell training. Abstract only."
+limitations:
+  - "History of LBP, not new onset; laboratory task."
+topics: [biomechanics/spinal-load, low-back-pain/epidemiology]
+cited_in: [research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6V", notes: "Abstract read from PubMed (step R6V verification search). The authors' newer cross-sectional work after saraceni-2020-lumbar-flexion-lifting; the companion PLoS One 2021 paper (PMID 34288926, 41 workers, 100 lifts) found the LBP group lifted slower and more squat-like, with no greater lumbar flexion or force (not recorded separately)."}

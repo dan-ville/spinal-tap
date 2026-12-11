@@ -1,0 +1,23 @@
+id: bender-2024-in-vivo-lifting-techniques
+title: "In vivo load on knee, hip and spine during manual materials handling with two lifting techniques"
+authors: [Bender A, Schmidt H, Wellner DL, Duda GN, Brandl C, Damm P]
+year: 2024
+venue: "J Biomech 163:111963"
+doi: "10.1016/j.jbiomech.2024.111963"
+pmid: "38286711"
+url: https://pubmed.ncbi.nlm.nih.gov/38286711/
+design: mechanistic
+population: "Patients with instrumented telemetric implants (knee 2, hip 8, upper lumbar vertebral body replacement 4) lifting 10 kg in front of the body with stoop or squat technique; retrospective, partly published data"
+sample: {studies: null, participants: 14}
+read_level: abstract
+licence: {spdx: CC-BY-NC-ND-4.0, reuse: summarise}
+findings:
+  - claim: "Forces measured in instrumented upper lumbar implants did not differ in size or direction between stoop and squat lifting of 10 kg."
+    effect: "Upper lumbar spine: load magnitude and vector orientation not different between techniques (SPM paired t test, p > 0.05); hip and knee differed in direction only"
+    grade: speculative
+    caveats: "Direct in vivo measurement, but indirectness: four patients with a vertebral body replaced, upper lumbar level, 10 kg. Imprecision: four spinal patients, probably the same patients as dreischarf-2016-in-vivo-lifting-loads ('partly published'), so not independent confirmation. Abstract only."
+limitations:
+  - "Retrospective pooling of earlier measurement sessions; light load; patients, not lifters."
+topics: [biomechanics/spinal-load]
+cited_in: [research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6V", notes: "Abstract read from PubMed (step R6V verification search, chapter 6 of the spinal rehab round). Same Charité implant programme as Dreischarf 2016 and Damm 2020 (PMID 31767284, which found spinal implant forces peak at intermediate, not maximal, trunk flexion; not recorded separately)."}

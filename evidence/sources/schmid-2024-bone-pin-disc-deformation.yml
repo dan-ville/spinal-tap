@@ -1,0 +1,23 @@
+id: schmid-2024-bone-pin-disc-deformation
+title: "Intervertebral disc deformation in the lower lumbar spine during object lifting measured in vivo using indwelling bone pins"
+authors: [Schmid S, Kramers-de Quervain I, Baumgartner W]
+year: 2024
+venue: "J Biomech 176:112352"
+doi: "10.1016/j.jbiomech.2024.112352"
+pmid: "39357342"
+url: https://pubmed.ncbi.nlm.nih.gov/39357342/
+design: mechanistic
+population: "5 healthy men with Kirschner wires in the L3, L4 and L5 spinous processes; standing, isolated flexion-extension, and squat and stoop object lifting tracked with magnetic and optical systems"
+sample: {studies: null, participants: 5}
+read_level: abstract
+licence: {spdx: CC-BY-4.0, reuse: copy}
+findings:
+  - claim: "In living lumbar discs tracked with bone pins, stoop lifting wedged the discs more than squat lifting, but squat lifting also deformed them substantially; nobody kept a neutral spine."
+    effect: "Stoop vs squat: disc wedging up to 90% greater (L4/L5 p = 0.042; one of five subjects did not follow the pattern); anterior annulus compression 10-40% greater; posterior annulus expansion not different; lever arms about 35% longer in stoop"
+    grade: speculative
+    caveats: "Direct in vivo kinematics (deformation, not force). Imprecision: five men. Indirectness: object lifting, light load, healthy men. Abstract read; full text open (CC BY)."
+limitations:
+  - "Invasive method limits the sample; deformation is not injury."
+topics: [biomechanics/spinal-load]
+cited_in: [research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6V", notes: "Abstract read from PubMed (step R6V verification search, chapter 6 of the spinal rehab round). Last author group overlaps with von-arx-2021-stoop-squat-loads (Schmid S)."}

@@ -20,5 +20,5 @@ limitations:
   - "One longitudinal study carries the risk-factor question; the rest are cross-sectional."
   - "No study of barbell or strongman lifting; loads were light."
 topics: [biomechanics/spinal-load, low-back-pain/epidemiology]
-cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
-checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Full text not open (JOSPT). The study count (11: 4 intralumbar, 7 thoracopelvic) is from the abstract."}
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Full text not open (JOSPT). The study count (11: 4 intralumbar, 7 thoracopelvic) is from the abstract. R6V (2026-12-11): abstract re-read: 1 longitudinal and 3 cross-sectional studies (intralumbar angles): no difference (1.5 deg, -0.7 to 3.7; -0.9 deg, -2.5 to 0.7); 7 cross-sectional (thoracopelvic): LBP 6.0 deg less flexion (-11.2 to -0.9); low quality. The authors' later cross-sectional study agrees (saraceni-2022-intralumbar-flexion-workers); no newer prospective study found."}

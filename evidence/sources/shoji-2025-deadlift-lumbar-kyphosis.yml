@@ -7,16 +7,16 @@ doi: "10.3389/fspor.2025.1682991"
 pmid: "41195113"
 url: https://pubmed.ncbi.nlm.nih.gov/41195113/
 design: cross-sectional
-population: "13 participants deadlifting at 60, 70, 80 and 90% 1RM; optical motion capture with a six-region trunk model"
+population: "13 male university track and field athletes (age 20.6, deadlift 1RM 138 kg, at least two training sessions a week) deadlifting at 60, 70, 80 and 90% 1RM; optical motion capture with a six-region trunk model"
 sample: {studies: null, participants: 13}
-read_level: abstract
+read_level: full-text
 findings:
   - claim: "Lower thoracic and upper lumbar flexion increased as deadlift load rose from 60% to 90% 1RM."
-    effect: "Flexion angle displacement of the lower thoracic and upper lumbar regions increased with load; posterior pelvic tilt accelerated with heavier loads (values not in the abstract)"
+    effect: "Upper lumbar flexion greater at 90% than at 60% 1RM (3-67% of the lift) and than at 70% (23-61%); lower thoracic likewise; lower lumbar: main effect of load in short windows but no significant pairwise difference after Bonferroni correction; hip-to-bar moment arm shorter at 90% 1RM"
     grade: speculative
-    caveats: "Imprecision: 13 participants. Skin markers over spinous processes. The authors' advice to keep lordosis is not tested. Abstract read; full text open (PMC12583097)."
+    caveats: "Imprecision: 13 participants. Skin markers over spinous processes. The authors' advice to keep lordosis is not tested. Indirectness: track and field athletes, not strength athletes. Full text read (PMC12583097)."
 limitations:
-  - "Training status of participants not in the abstract."
+  - "Young trained men, not powerlifters; second repetition of three analysed."
 topics: [biomechanics/spinal-load]
-cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md]
-checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Full text open in PMC (PMC12583097), not read in this step."}
+cited_in: [research/theses/spinal-rehab/notes/loading-and-adaptation.md, research/theses/spinal-rehab/verification/loading-and-adaptation.md]
+checked: {date: '2026-12-11', by: "research run R6S", notes: "Abstract read from PubMed (step R6S, chapter 6 of the spinal rehab round). Full text open in PMC (PMC12583097), not read in this step. R6V (2026-12-11): full text read (PMC12583097): the load effect is in the upper lumbar and lower thoracic regions; the lower lumbar spine showed no significant pairwise difference."}
